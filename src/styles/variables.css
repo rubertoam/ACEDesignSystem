@@ -2,7 +2,7 @@
  * Design tokens - map Figma variables and code primitives here.
  * Import this file from your global stylesheet (see `src/style.css`).
  *
- * Literal colors/sizes are allowed only inside this file as token definitions.
+ * Literal color/sizes are allowed only inside this file as token definitions.
  * Components and lab pages must consume tokens via var(--token-name), not raw hex/px.
  *
  * Typography: see `typography-tokens.css` and `typographyLabData.ts` (Figma Typography page 2:5).
@@ -22,25 +22,20 @@
   --text-base: 1rem;
 
   /* Spacing (--space-*) + radius (--radius-*) primitives live in color-tokens.css (Figma export). */
-  --radius-checkbox: var(--radius-3); /* Figma checkbox control → radius/3 */
+  --radius-checkbox: var(--radius-scale-3); /* Figma checkbox control → radius/scale/3 */
   --checkbox-border-width: var(--border-width-default);
   --checkbox-border-width-lg: var(--border-width-medium); /* Large box stroke 1.5px */
   --lab-shadow-sm: 0 1px 2px rgb(0 0 0 / 0.05);
 
-  /* Drop shadows — Figma Drop Shadows (71:71) / Shadow (XS…XL); single-layer elevation, 10% alpha */
+  /* Drop shadows (--shadow-*) are generated from Shadows/Default.tokens.json in color-tokens.css. */
   /** Space between a subsection label and its content (labs, documentation). */
   --section-label-gap: var(--space-3); /* 12px */
 
   --shadow-none: none;
-  --shadow-xs: 0 4px 8px rgb(0 0 0 / 0.1);
-  --shadow-sm: 0 6px 12px rgb(0 0 0 / 0.1);
-  --shadow-md: 0 8px 16px rgb(0 0 0 / 0.1);
-  --shadow-lg: 0 10px 20px rgb(0 0 0 / 0.1);
-  --shadow-xl: 0 12px 24px rgb(0 0 0 / 0.1);
 
   /* Dialog modal - ACE Dialog Modals (Figma set 6003:293) */
   --dialog-modal-surface: var(--color-surface-primary);
-  --dialog-modal-border: var(--color-bg-secondary); /* colors/bg/secondary */
+  --dialog-modal-border: var(--color-bg-secondary); /* color/bg/secondary */
   --dialog-modal-radius: var(--radius-component-modal);
   --dialog-modal-padding: var(--spacing-24); /* spacing/24 */
   --dialog-modal-body-focus-gutter: 0.25rem; /* room for input focus ring inside scroll body */
@@ -65,8 +60,8 @@
   --dialog-modal-content-max-h: min(85vh, 32rem);
   --dialog-modal-max-width-md: 28rem;
   --dialog-modal-max-width-lg: 38.5rem;
-  --dialog-modal-inline-error-bg: var(--color-badges-inline-messages-red-fill);
-  --dialog-modal-inline-error-border: var(--color-badges-inline-messages-red-border);
+  --dialog-modal-inline-error-bg: var(--color-badges-and-inline-messages-red-fill);
+  --dialog-modal-inline-error-border: var(--color-badges-and-inline-messages-red-border);
 
   /* --- Data table (screening) organism - mapped to Semantic color tokens --- */
   --screening-surface: var(--color-surface-primary);
@@ -106,18 +101,18 @@
   --screening-chip-inactive-border: var(--color-border-default);
   --screening-chip-inactive-hover-bg: var(--color-bg-secondary);
   --screening-chip-inactive-hover-border: var(--color-neutral-500);
-  /* AceBadge purple / New - Semantic colors/badges/* */
-  --screening-pill-new-border: var(--color-badges-inline-messages-purple-border);
-  --screening-pill-new-surface: var(--color-badges-inline-messages-purple-fill);
-  --screening-pill-new-dot: var(--color-badges-inline-messages-purple-border);
-  --screening-pill-new-label: var(--color-badges-inline-messages-purple-border);
+  /* AceBadge purple / New - Semantic color/badges-and-inline-messages/* */
+  --screening-pill-new-border: var(--color-badges-and-inline-messages-purple-border);
+  --screening-pill-new-surface: var(--color-badges-and-inline-messages-purple-fill);
+  --screening-pill-new-dot: var(--color-badges-and-inline-messages-purple-border);
+  --screening-pill-new-label: var(--color-badges-and-inline-messages-purple-border);
   --screening-chip-active-text: var(--color-text-brand);
   --screening-chip-active-border: var(--color-border-brand);
-  /* AceBadge orange / Escalate - Semantic colors/badges/* */
-  --screening-pill-escalated-border: var(--color-badges-inline-messages-orange-border);
-  --screening-pill-escalated-surface: var(--color-badges-inline-messages-orange-fill);
-  --screening-pill-escalated-dot: var(--color-badges-inline-messages-orange-border);
-  --screening-pill-escalated-label: var(--color-badges-inline-messages-orange-border);
+  /* AceBadge orange / Escalate - Semantic color/badges-and-inline-messages/* */
+  --screening-pill-escalated-border: var(--color-badges-and-inline-messages-orange-border);
+  --screening-pill-escalated-surface: var(--color-badges-and-inline-messages-orange-fill);
+  --screening-pill-escalated-dot: var(--color-badges-and-inline-messages-orange-border);
+  --screening-pill-escalated-label: var(--color-badges-and-inline-messages-orange-border);
   --screening-score-high: var(--color-status-error);
   --screening-age-fresh: var(--color-status-success);
   --screening-age-warn: var(--color-status-warning);
@@ -149,7 +144,7 @@
   --dropdown-menu-trigger-border-width: var(--border-width-default);
   --dropdown-menu-trigger-bg: var(--color-surface-primary);
   --dropdown-menu-trigger-text: var(--color-text-primary);
-  --dropdown-menu-trigger-icon: var(--color-text-primary); /* chevron fills colors/text/primary */
+  --dropdown-menu-trigger-icon: var(--color-text-primary); /* chevron fills color/text/primary */
   --dropdown-menu-trigger-active-border: var(--color-border-brand);
   --dropdown-menu-trigger-active-bg: var(--color-bg-brand-hover);
   --dropdown-menu-trigger-focus-ring: var(--color-border-focus);
@@ -161,7 +156,7 @@
   --dropdown-menu-secondary-label-py: var(--spacing-4); /* spacing/4 */
   --dropdown-menu-item-px: var(--spacing-8); /* spacing/8 - menu row / section label pad */
   --dropdown-menu-item-py: var(--spacing-8); /* spacing/8 */
-  /* Secondary Active / FilterChip Selected → colors/bg/brand-subtle + text/primary + action/icon */
+  /* Secondary Active / FilterChip Selected → color/bg/brand-subtle + text/primary + action/icon */
   --dropdown-menu-secondary-active-bg: var(--color-bg-brand-subtle);
   --dropdown-menu-secondary-active-text: var(--color-text-primary);
   --dropdown-menu-secondary-active-icon: var(--color-action-icon);
@@ -173,9 +168,9 @@
   --dropdown-menu-text-secondary: var(--color-text-secondary);
   --dropdown-menu-text-muted: var(--color-text-secondary);
   --dropdown-menu-primary: var(--color-text-brand); /* brand pipe on hover / selected rows */
-  --dropdown-menu-action: var(--color-text-brand); /* Select All / Reset All → colors/text/brand */
-  --dropdown-menu-row-hover: var(--color-bg-secondary); /* colors/bg/secondary */
-  --dropdown-menu-row-selected: var(--color-bg-brand-hover); /* colors/bg/brand-hover */
+  --dropdown-menu-action: var(--color-text-brand); /* Select All / Reset All → color/text/brand */
+  --dropdown-menu-row-hover: var(--color-bg-secondary); /* color/bg/secondary */
+  --dropdown-menu-row-selected: var(--color-bg-brand-hover); /* color/bg/brand-hover */
   --dropdown-menu-row-emphasis: var(--color-bg-brand-hover);
   --dropdown-menu-danger: var(--color-status-error);
   --dropdown-menu-search-placeholder: var(--color-text-placeholder);
@@ -230,11 +225,11 @@
   --sidebar-menu-icon: var(--color-icon-primary);
   /**
    * Iconography icon buttons (Figma Iconography · Icon component set).
-   * Hover fill: colors/icon/hover. Border stroke rest/hover border: colors/border/default.
-   * No-border hover border matches the hover fill. Surface: colors/icon/inverse.
+   * Hover fill: color/icon/hover. Border stroke rest/hover border: color/border/default.
+   * No-border hover border matches the hover fill. Surface: color/icon/inverse.
    */
   --icon-button-icon: var(--color-icon-primary);
-  --icon-button-icon-rest-ghost: var(--color-action-icon); /* colors/action/icon */
+  --icon-button-icon-rest-ghost: var(--color-action-icon); /* color/action/icon */
   --icon-button-icon-disabled: var(--color-icon-disabled);
   --icon-button-surface: var(--color-icon-inverse);
   --icon-button-hover-bg: var(--color-icon-hover);
@@ -316,9 +311,9 @@
 
   /* Tabs (Figma set 5190:1219) */
   --tabs-gap: var(--spacing-12); /* spacing/12 */
-  --tabs-text-active: var(--color-text-brand); /* colors/text/brand */
-  --tabs-text-inactive: var(--color-text-secondary); /* colors/text/secondary */
-  --tabs-indicator-bg: var(--color-bg-brand); /* colors/bg/brand (horizontal locator) */
+  --tabs-text-active: var(--color-text-brand); /* color/text/brand */
+  --tabs-text-inactive: var(--color-text-secondary); /* color/text/secondary */
+  --tabs-indicator-bg: var(--color-bg-brand); /* color/bg/brand (horizontal locator) */
   --tabs-indicator-height: 0.09375rem;
   --tabs-indicator-radius: var(--radius-sm);
   --tabs-vertical-gap: var(--spacing-4); /* spacing/4 - active tab indicator ↔ label */
@@ -350,17 +345,17 @@
   --landing-page-card-min-height: 12.5rem; /* 200px */
   --landing-page-card-radius: var(--radius-component-card);
   --landing-page-card-border: var(--screening-border-row);
-  --landing-page-card-surface: var(--color-surface-primary); /* colors/surface/primary */
+  --landing-page-card-surface: var(--color-surface-primary); /* color/surface/primary */
   --landing-page-card-footer-bg: var(--color-surface-primary);
   --landing-page-card-divider: var(--color-border-default);
   --landing-page-card-shadow: var(--shadow-xs); /* Shadow (XS) */
   --landing-page-card-shadow-hover: var(--shadow-xl); /* Shadow (XL) */
-  --landing-page-card-title-color: var(--color-text-primary); /* colors/text/primary */
+  --landing-page-card-title-color: var(--color-text-primary); /* color/text/primary */
   --landing-page-card-body-color: var(--color-text-primary);
   --landing-page-card-footer-stat-color: var(--color-text-primary);
-  --landing-page-card-link-color: var(--color-action-primary); /* colors/action/primary */
-  --landing-page-card-icon-color: var(--color-icon-primary); /* colors/icon/primary */
-  /* Description tag → AceBadge purple (Figma colors/badges/purple-fill|border) */
+  --landing-page-card-link-color: var(--color-action-primary); /* color/action/primary */
+  --landing-page-card-icon-color: var(--color-icon-primary); /* color/icon/primary */
+  /* Description tag → AceBadge purple (Figma color/badges-and-inline-messages/purple-fill|border) */
   --landing-page-card-tag-bg: var(--badge-purple-surface);
   --landing-page-card-tag-text: var(--badge-purple-label);
   --landing-page-card-tag-border: var(--badge-purple-border);
@@ -433,9 +428,9 @@
   --tooltip-radius: var(--radius-component-tooltip);
   --tooltip-px: var(--spacing-12);
   --tooltip-py: var(--spacing-8);
-  --tooltip-surface: var(--color-surface-primary); /* colors/surface/primary */
+  --tooltip-surface: var(--color-surface-primary); /* color/surface/primary */
   --tooltip-border: var(--color-border-default);
-  --tooltip-text: var(--color-text-primary); /* colors/text/primary */
+  --tooltip-text: var(--color-text-primary); /* color/text/primary */
   --tooltip-shadow: var(--shadow-xs);
   --tooltip-duration: var(--motion-duration-fast);
   --tooltip-ease: ease;
@@ -451,43 +446,43 @@
   --badge-dot-size: 0.5rem; /* 8px */
   --badge-label-size: var(--typography-body-body-secondary);
   --badge-label-leading: 1.65;
-  /* Status pills - Semantic colors/badges/* (fill + border); label/dot use border */
-  --badge-purple-border: var(--color-badges-inline-messages-purple-border);
-  --badge-purple-surface: var(--color-badges-inline-messages-purple-fill);
-  --badge-purple-dot: var(--color-badges-inline-messages-purple-border);
-  --badge-purple-label: var(--color-badges-inline-messages-purple-border);
-  --badge-orange-border: var(--color-badges-inline-messages-orange-border);
-  --badge-orange-surface: var(--color-badges-inline-messages-orange-fill);
-  --badge-orange-dot: var(--color-badges-inline-messages-orange-border);
-  --badge-orange-label: var(--color-badges-inline-messages-orange-border);
-  --badge-green-border: var(--color-badges-inline-messages-green-border);
-  --badge-green-surface: var(--color-badges-inline-messages-green-fill);
-  --badge-green-dot: var(--color-badges-inline-messages-green-border);
-  --badge-green-label: var(--color-badges-inline-messages-green-border);
-  --badge-gray-border: var(--color-badges-inline-messages-gray-border);
-  --badge-gray-surface: var(--color-badges-inline-messages-gray-fill);
-  --badge-gray-dot: var(--color-badges-inline-messages-gray-border);
-  --badge-gray-label: var(--color-badges-inline-messages-gray-border);
-  --badge-blue-border: var(--color-badges-inline-messages-blue-border);
-  --badge-blue-surface: var(--color-badges-inline-messages-blue-fill);
-  --badge-blue-dot: var(--color-badges-inline-messages-blue-border);
-  --badge-blue-label: var(--color-badges-inline-messages-blue-border);
-  --badge-yellow-border: var(--color-badges-inline-messages-yellow-border);
-  --badge-yellow-surface: var(--color-badges-inline-messages-yellow-fill);
-  --badge-yellow-dot: var(--color-badges-inline-messages-yellow-border);
-  --badge-yellow-label: var(--color-badges-inline-messages-yellow-border);
-  --badge-pink-border: var(--color-badges-inline-messages-pink-border);
-  --badge-pink-surface: var(--color-badges-inline-messages-pink-fill);
-  --badge-pink-dot: var(--color-badges-inline-messages-pink-border);
-  --badge-pink-label: var(--color-badges-inline-messages-pink-border);
-  --badge-teal-border: var(--color-badges-inline-messages-teal-border);
-  --badge-teal-surface: var(--color-badges-inline-messages-teal-fill);
-  --badge-teal-dot: var(--color-badges-inline-messages-teal-border);
-  --badge-teal-label: var(--color-badges-inline-messages-teal-border);
-  --badge-red-border: var(--color-badges-inline-messages-red-border);
-  --badge-red-surface: var(--color-badges-inline-messages-red-fill);
-  --badge-red-dot: var(--color-badges-inline-messages-red-border);
-  --badge-red-label: var(--color-badges-inline-messages-red-border);
+  /* Status pills - Semantic color/badges-and-inline-messages/* (fill + border); label/dot use border */
+  --badge-purple-border: var(--color-badges-and-inline-messages-purple-border);
+  --badge-purple-surface: var(--color-badges-and-inline-messages-purple-fill);
+  --badge-purple-dot: var(--color-badges-and-inline-messages-purple-border);
+  --badge-purple-label: var(--color-badges-and-inline-messages-purple-border);
+  --badge-orange-border: var(--color-badges-and-inline-messages-orange-border);
+  --badge-orange-surface: var(--color-badges-and-inline-messages-orange-fill);
+  --badge-orange-dot: var(--color-badges-and-inline-messages-orange-border);
+  --badge-orange-label: var(--color-badges-and-inline-messages-orange-border);
+  --badge-green-border: var(--color-badges-and-inline-messages-green-border);
+  --badge-green-surface: var(--color-badges-and-inline-messages-green-fill);
+  --badge-green-dot: var(--color-badges-and-inline-messages-green-border);
+  --badge-green-label: var(--color-badges-and-inline-messages-green-border);
+  --badge-gray-border: var(--color-badges-and-inline-messages-gray-border);
+  --badge-gray-surface: var(--color-badges-and-inline-messages-gray-fill);
+  --badge-gray-dot: var(--color-badges-and-inline-messages-gray-border);
+  --badge-gray-label: var(--color-badges-and-inline-messages-gray-border);
+  --badge-blue-border: var(--color-badges-and-inline-messages-blue-border);
+  --badge-blue-surface: var(--color-badges-and-inline-messages-blue-fill);
+  --badge-blue-dot: var(--color-badges-and-inline-messages-blue-border);
+  --badge-blue-label: var(--color-badges-and-inline-messages-blue-border);
+  --badge-yellow-border: var(--color-badges-and-inline-messages-yellow-border);
+  --badge-yellow-surface: var(--color-badges-and-inline-messages-yellow-fill);
+  --badge-yellow-dot: var(--color-badges-and-inline-messages-yellow-border);
+  --badge-yellow-label: var(--color-badges-and-inline-messages-yellow-border);
+  --badge-pink-border: var(--color-badges-and-inline-messages-pink-border);
+  --badge-pink-surface: var(--color-badges-and-inline-messages-pink-fill);
+  --badge-pink-dot: var(--color-badges-and-inline-messages-pink-border);
+  --badge-pink-label: var(--color-badges-and-inline-messages-pink-border);
+  --badge-teal-border: var(--color-badges-and-inline-messages-teal-border);
+  --badge-teal-surface: var(--color-badges-and-inline-messages-teal-fill);
+  --badge-teal-dot: var(--color-badges-and-inline-messages-teal-border);
+  --badge-teal-label: var(--color-badges-and-inline-messages-teal-border);
+  --badge-red-border: var(--color-badges-and-inline-messages-red-border);
+  --badge-red-surface: var(--color-badges-and-inline-messages-red-fill);
+  --badge-red-dot: var(--color-badges-and-inline-messages-red-border);
+  --badge-red-label: var(--color-badges-and-inline-messages-red-border);
 
   /* ACE Badge tag - same padding/colors as pills; squared radius */
   --badge-tag-gap: var(--badge-gap);
@@ -497,12 +492,12 @@
   --badge-tag-border: var(--color-border-default);
   --badge-tag-surface: var(--color-bg-primary);
   --badge-tag-label: var(--color-text-secondary);
-  --badge-tag-warning-border: var(--color-badges-inline-messages-orange-border);
-  --badge-tag-warning-surface: var(--color-badges-inline-messages-orange-fill);
-  --badge-tag-warning-label: var(--color-badges-inline-messages-orange-border);
+  --badge-tag-warning-border: var(--color-badges-and-inline-messages-orange-border);
+  --badge-tag-warning-surface: var(--color-badges-and-inline-messages-orange-fill);
+  --badge-tag-warning-label: var(--color-badges-and-inline-messages-orange-border);
   --badge-tag-warning-icon-size: 0.75rem; /* size-3 */
   --badge-tag-warning-icon-text-size: 0.5rem; /* 8px */
-  --badge-tag-warning-icon-bg: var(--color-badges-inline-messages-orange-border);
+  --badge-tag-warning-icon-bg: var(--color-badges-and-inline-messages-orange-border);
   --badge-tag-warning-icon-fg: var(--color-text-inverse);
 
   /* ACE Toast - Figma Toast Messages (2783:5) */
@@ -514,7 +509,7 @@
   --toast-message-body-indent: 2rem;
   --toast-message-action-gap: var(--spacing-16);
   --toast-message-bg: var(--color-surface-primary);
-  --toast-message-border: var(--color-border-subtle); /* Figma Toast → colors/border/subtle */
+  --toast-message-border: var(--color-border-subtle); /* Figma Toast → color/border/subtle */
   --toast-message-shadow: var(--shadow-md);
   --toast-message-text: var(--screening-text-secondary);
   --toast-message-action-text: var(--color-action-primary);
@@ -542,19 +537,19 @@
   --inline-message-py: var(--spacing-component-padding-padding-sm);
   --inline-message-gap: var(--spacing-component-padding-gap-md);
   --inline-message-text: var(--color-text-primary);
-  /* Tones → colors/badges & inline messages (Figma Semantic) */
-  --inline-message-error-bg: var(--color-badges-inline-messages-red-fill);
-  --inline-message-error-border: var(--color-badges-inline-messages-red-border);
-  --inline-message-error-icon: var(--color-badges-inline-messages-red-border);
-  --inline-message-success-bg: var(--color-badges-inline-messages-green-fill);
-  --inline-message-success-border: var(--color-badges-inline-messages-green-border);
-  --inline-message-success-icon: var(--color-badges-inline-messages-green-border);
-  --inline-message-info-bg: var(--color-badges-inline-messages-purple-fill);
-  --inline-message-info-border: var(--color-badges-inline-messages-purple-border);
-  --inline-message-info-icon: var(--color-badges-inline-messages-purple-border);
-  --inline-message-warning-bg: var(--color-badges-inline-messages-orange-fill);
-  --inline-message-warning-border: var(--color-badges-inline-messages-orange-border);
-  --inline-message-warning-icon: var(--color-badges-inline-messages-orange-border);
+  /* Tones → color/badges-and-inline-messages (Figma Semantic) */
+  --inline-message-error-bg: var(--color-badges-and-inline-messages-red-fill);
+  --inline-message-error-border: var(--color-badges-and-inline-messages-red-border);
+  --inline-message-error-icon: var(--color-badges-and-inline-messages-red-border);
+  --inline-message-success-bg: var(--color-badges-and-inline-messages-green-fill);
+  --inline-message-success-border: var(--color-badges-and-inline-messages-green-border);
+  --inline-message-success-icon: var(--color-badges-and-inline-messages-green-border);
+  --inline-message-info-bg: var(--color-badges-and-inline-messages-purple-fill);
+  --inline-message-info-border: var(--color-badges-and-inline-messages-purple-border);
+  --inline-message-info-icon: var(--color-badges-and-inline-messages-purple-border);
+  --inline-message-warning-bg: var(--color-badges-and-inline-messages-orange-fill);
+  --inline-message-warning-border: var(--color-badges-and-inline-messages-orange-border);
+  --inline-message-warning-icon: var(--color-badges-and-inline-messages-orange-border);
 
   /* ACE Timeline - Figma Timeline (4622:1645) */
   --timeline-radius: var(--radius-component-card);
@@ -662,7 +657,7 @@
   --radio-bg-inner: var(--color-surface-primary);
   --radio-border-default: var(--color-icon-primary);
   --radio-border-hover: var(--color-icon-primary);
-  --radio-surface-hover: var(--color-surface-focused); /* colors/surface/focused */
+  --radio-surface-hover: var(--color-surface-focused); /* color/surface/focused */
   --radio-border-selected: var(--color-action-primary);
   --radio-indicator-selected: var(--color-action-primary);
   --radio-border-disabled: var(--color-icon-disabled);
@@ -698,7 +693,7 @@
   --accordion-title: var(--color-text-primary);
   --accordion-tag-bg: var(--color-bg-tertiary);
   --accordion-tag-text: var(--color-text-primary);
-  /* Figma Accordion icons use colors/text/primary */
+  /* Figma Accordion icons use color/text/primary */
   --accordion-icon: var(--color-text-primary);
   --accordion-content-bg: var(--color-surface-primary);
   --accordion-duration: 420ms;
@@ -714,11 +709,11 @@
   --screening-input-px: var(--spacing-8); /* spacing/8 — padding all sides */
   --screening-input-gap: var(--spacing-8);
   --screening-input-border: var(--color-border-default);
-  /* Focus stroke is colors/border/focus + colors/input/focused (Figma Input / Focused) */
+  /* Focus stroke is color/border/focus + color/input/focused (Figma Input / Focused) */
   --screening-input-border-focus: var(--color-border-focus);
   --screening-input-bg-focus: var(--color-input-focused);
   --screening-input-focus-ring: var(--color-border-focus);
-  --screening-input-placeholder: var(--color-text-placeholder); /* colors/text/placeholder */
+  --screening-input-placeholder: var(--color-text-placeholder); /* color/text/placeholder */
 
   /* ACE Input atom - Figma Input Fields artboard bindings */
   --input-label-gap: var(--spacing-8); /* Figma Input stack itemSpacing → spacing/8 */
@@ -729,11 +724,11 @@
   --stepper-gap: var(--spacing-2); /* spacing/2 */
   --stepper-horizontal-px: var(--spacing-component-padding-padding-xs); /* spacing/4 */
   --stepper-vertical-pad: var(--spacing-2); /* spacing/2 */
-  --input-value: var(--color-text-primary); /* colors/text/primary on sample value */
+  --input-value: var(--color-text-primary); /* color/text/primary on sample value */
   --input-error-bg: var(--color-bg-error);
   --input-error-border: var(--color-border-error);
-  --input-error-message: var(--color-text-error-message); /* colors/text/error message */
-  --input-disabled-bg: var(--color-bg-disabled-subtle); /* colors/bg/disabled-subtle */
+  --input-error-message: var(--color-text-error-message); /* color/text/error-message */
+  --input-disabled-bg: var(--color-bg-disabled-subtle); /* color/bg/disabled-subtle */
   --input-disabled-border: var(--color-border-disabled-subtle);
   --input-disabled-text: var(--color-text-disabled);
   --input-icon: var(--color-icon-primary);
@@ -749,7 +744,7 @@
   --progress-indicator-bg-brand: var(--color-action-primary);
   --progress-indicator-bg-surface: var(--screening-surface);
   --progress-indicator-border: var(--color-action-primary);
-  --progress-indicator-text-on-brand: var(--color-progress-foreground); /* colors/progress/foreground */
+  --progress-indicator-text-on-brand: var(--color-progress-foreground); /* color/progress/foreground */
   --progress-indicator-text-on-surface: var(--color-text-brand);
   --progress-indicator-spinner-on-brand: var(--color-progress-foreground);
   --progress-indicator-spinner-on-surface: var(--color-action-primary);
@@ -759,8 +754,8 @@
 
   /* ACE Buttons - Figma Buttons 5996:605 / COMPONENT_SET 5998:27889 */
   --button-radius: var(--radius-component-button); /* radius/component/button → radius/sm */
-  --button-on-solid: var(--color-text-button-label); /* colors/text/button label */
-  --button-label-alt: var(--color-text-button-label-alt); /* colors/text/button label - alt */
+  --button-on-solid: var(--color-text-button-label); /* color/text/button-label */
+  --button-label-alt: var(--color-text-button-label-alt); /* color/text/button-label-alt */
   /* Brand / info scale aliases (shared chrome) → color primitives */
   --button-purple-500: var(--color-primary-500);
   --button-purple-700: var(--color-primary-700);
@@ -774,8 +769,8 @@
   --button-neutral-500: var(--color-neutral-500);
   --button-neutral-600: var(--color-neutral-600);
   /*
-   * Default fills → colors/action/primary* (Button actionTone swaps these).
-   * Pressed uses primary - pressed - subtle; disabled uses colors/action/disabled.
+   * Default fills → color/action/primary* (Button actionTone swaps these).
+   * Pressed uses primary-pressed-subtle; disabled uses color/action/disabled.
    * Height hugs label typography + spacing/8 py / spacing/12 px (no sm/md/lg heights).
    */
   --button-fill: var(--color-action-primary);
@@ -848,10 +843,10 @@
     --screening-primary-soft-bg: var(--color-bg-brand-hover);
     --screening-primary-soft-bg-hover: var(--color-action-primary-hover-subtle);
     --screening-primary-hover-border: var(--color-action-primary-hover);
-    --screening-pill-new-border: var(--color-badges-inline-messages-purple-border);
-    --screening-pill-new-surface: var(--color-badges-inline-messages-purple-fill);
-    --screening-pill-new-dot: var(--color-badges-inline-messages-purple-border);
-    --screening-pill-new-label: var(--color-badges-inline-messages-purple-border);
+    --screening-pill-new-border: var(--color-badges-and-inline-messages-purple-border);
+    --screening-pill-new-surface: var(--color-badges-and-inline-messages-purple-fill);
+    --screening-pill-new-dot: var(--color-badges-and-inline-messages-purple-border);
+    --screening-pill-new-label: var(--color-badges-and-inline-messages-purple-border);
     --screening-chip-active-text: var(--color-text-brand);
     --screening-chip-active-border: var(--color-border-brand);
     /* Checkbox / Toggle colors follow color-tokens.css semantic dark mappings via light aliases above. */
@@ -920,13 +915,8 @@
     --accordion-tag-text: var(--color-text-primary);
     --accordion-icon: var(--color-icon-primary);
     --accordion-content-bg: var(--color-surface-primary);
-    --shadow-xs: 0 4px 8px rgb(0 0 0 / 0.4);
-    --shadow-sm: 0 6px 12px rgb(0 0 0 / 0.4);
-    --shadow-md: 0 8px 16px rgb(0 0 0 / 0.45);
-    --shadow-lg: 0 10px 20px rgb(0 0 0 / 0.45);
-    --shadow-xl: 0 12px 24px rgb(0 0 0 / 0.5);
     --dialog-modal-surface: var(--color-surface-primary);
-    --dialog-modal-border: var(--color-bg-secondary); /* colors/bg/secondary */
+    --dialog-modal-border: var(--color-bg-secondary); /* color/bg/secondary */
     --dialog-modal-title: var(--color-text-primary);
     --dialog-modal-body: var(--color-text-primary);
     --dialog-modal-muted: var(--color-text-secondary);
@@ -945,15 +935,15 @@
     --dialog-modal-danger: var(--color-status-error);
     --dialog-modal-danger-hover: var(--color-action-error-hover);
     --dialog-modal-overlay: rgb(0 0 0 / 0.65);
-    --dialog-modal-inline-error-bg: var(--color-badges-inline-messages-red-fill);
-    --dialog-modal-inline-error-border: var(--color-badges-inline-messages-red-border);
+    --dialog-modal-inline-error-bg: var(--color-badges-and-inline-messages-red-fill);
+    --dialog-modal-inline-error-border: var(--color-badges-and-inline-messages-red-border);
 
-    /* Progress, pills, age - badges already set above from --color-badges-inline-messages-* */
+    /* Progress, pills, age - badges already set above from --color-badges-and-inline-messages-* */
     --screening-progress-fill: var(--screening-primary);
-    --screening-pill-new-dot: var(--color-badges-inline-messages-purple-border);
-    --screening-pill-new-label: var(--color-badges-inline-messages-purple-border);
+    --screening-pill-new-dot: var(--color-badges-and-inline-messages-purple-border);
+    --screening-pill-new-label: var(--color-badges-and-inline-messages-purple-border);
 
-    /* Status / badge pills inherit Semantic dark --color-badges-inline-messages-* from color-tokens.css */
+    /* Status / badge pills inherit Semantic dark --color-badges-and-inline-messages-* from color-tokens.css */
     --screening-age-fresh: var(--color-status-success);
     --screening-age-warn: var(--color-status-warning);
     --screening-age-stale: var(--color-status-error);

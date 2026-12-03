@@ -30,7 +30,7 @@ const aceToggleRootSize: Record<ToggleSize, string> = {
   md: 'h-6 w-11',
 }
 
-const thumbShadow = 'shadow-[0_1px_2px_rgb(35_38_44_/0.12)]'
+const thumbShadow = 'shadow-[var(--shadow-toggle-knob)]'
 
 /** Shared thumb pill - identical for standard and icon variants. */
 const aceToggleThumbClassBase: Record<ToggleSize, string> = {

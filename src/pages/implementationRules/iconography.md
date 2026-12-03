@@ -58,7 +58,7 @@ Prefer the horizontal kebab `more_horiz` for menus.
 | No border stroke | Transparent + transparent border; icon `--icon-button-icon-rest-ghost` | Fill + border `--icon-button-hover-bg`; icon `--icon-button-icon` |
 | Border stroke | `--icon-button-surface` + `--icon-button-border` + `--icon-button-icon` | Same border; fill `--icon-button-hover-bg` |
 
-Figma semantic aliases: `colors/icon/hover` → `--icon-button-hover-bg` (and `--icon-button-hover-bg`); `colors/border/default` → `--icon-button-border`; `colors/icon/primary` → `--icon-button-icon`; `colors/icon/inverse` → `--icon-button-surface`; `colors/text/primary` → `--icon-button-icon-rest-ghost`.
+Figma semantic aliases: `color/icon/hover` → `--icon-button-hover-bg` (and `--icon-button-hover-bg`); `color/border/default` → `--icon-button-border`; `color/icon/primary` → `--icon-button-icon`; `color/icon/inverse` → `--icon-button-surface`; `color/text/primary` → `--icon-button-icon-rest-ghost`.
 
 Sidebar row actions fade in on row or header hover / focus. An open menu keeps the hover look.
 

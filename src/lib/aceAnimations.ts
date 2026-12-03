@@ -124,6 +124,51 @@ export const ACE_ANIMATIONS: AceAnimationEntry[] = [
     notes:
       'Same as Review Assigned ui/tooltip: animate-in fade-in-0 zoom-in-95 + side slide-in-from-* via tw-animate-css.',
   },
+  {
+    id: 'inline-drawer-open-close',
+    name: 'Panel open / close',
+    component: 'InlineDrawer',
+    properties: 'width, opacity, border-color, box-shadow',
+    duration: '200ms',
+    easing: 'ease-out',
+    tokens: ['--inline-drawer-border', '--inline-drawer-shadow'],
+    notes: 'In-flow SideDrawer collapses width to 0 and fades out when closed.',
+  },
+  {
+    id: 'progress-spinner-spin',
+    name: 'Spinner rotate',
+    component: 'ProgressIndicator',
+    properties: 'transform (rotate)',
+    duration: 'var(--progress-spinner-duration)',
+    easing: 'linear',
+    tokens: ['--progress-spinner-duration'],
+    notes: 'Infinite spin on the Figma Loading dot mark.',
+  },
+  {
+    id: 'shadow-hover-elevate',
+    name: 'Shadow hover elevate',
+    component: 'LandingPageCard / DataCard',
+    properties: 'box-shadow',
+    duration: 'var(--motion-duration-fast)',
+    easing: 'var(--motion-ease-standard)',
+    tokens: [
+      '--motion-duration-fast',
+      '--motion-ease-standard',
+      '--landing-page-card-shadow',
+      '--landing-page-card-shadow-hover',
+    ],
+    notes: 'XS → XL drop shadow on hover (elevateOnHover).',
+  },
+  {
+    id: 'button-hover-colors',
+    name: 'Button hover / press colors',
+    component: 'Button',
+    properties: 'background-color, border-color, color',
+    duration: 'browser default (transition-colors)',
+    easing: 'ease',
+    tokens: ['--color-action-primary', '--color-action-primary-hover', '--color-action-primary-pressed'],
+    notes: 'Primary / secondary / tertiary use transition-colors for hover and active fills.',
+  },
 ]
 
 export function getAnimationById(id: string): AceAnimationEntry | undefined {

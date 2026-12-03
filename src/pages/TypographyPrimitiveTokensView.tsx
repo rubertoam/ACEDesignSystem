@@ -6,12 +6,29 @@ function sizePreview(token: PrimitiveTypeToken): CSSProperties | undefined {
   return {
     fontFamily: 'var(--font-noto)',
     fontSize: `var(${token.cssVar}, ${token.cssValue ?? `${token.sizePx / 16}rem`})`,
-    fontWeight: 400,
+    fontWeight: 'var(--typography-weight-regular)',
     lineHeight: 'var(--typography-leading-relaxed)',
   }
 }
 
-function PrimitiveRow({ token, showPreview }: { token: PrimitiveTypeToken; showPreview: boolean }) {
+function weightPreview(token: PrimitiveTypeToken): CSSProperties {
+  return {
+    fontFamily: 'var(--font-noto)',
+    fontSize: '1.25rem',
+    fontWeight: `var(${token.cssVar})`,
+    lineHeight: 'var(--typography-leading-relaxed)',
+  }
+}
+
+function PrimitiveRow({
+  token,
+  showSizePreview,
+  showWeightPreview,
+}: {
+  token: PrimitiveTypeToken
+  showSizePreview: boolean
+  showWeightPreview: boolean
+}) {
   return (
     <div className="flex items-center gap-6 rounded-lg bg-[var(--color-bg-primary,#f9fafb)] px-4 py-3">
       <p className="m-0 w-[12.5rem] shrink-0 text-[10px] text-[var(--screening-text-secondary)]">
@@ -21,8 +38,12 @@ function PrimitiveRow({ token, showPreview }: { token: PrimitiveTypeToken; showP
         {token.value}
       </p>
       <div className="min-w-0 flex-1">
-        {showPreview && token.sizePx != null ? (
+        {showSizePreview && token.sizePx != null ? (
           <span className="text-[var(--screening-text-primary)]" style={sizePreview(token)}>
+            Aa
+          </span>
+        ) : showWeightPreview ? (
+          <span className="text-[var(--screening-text-primary)]" style={weightPreview(token)}>
             Aa
           </span>
         ) : (
@@ -34,7 +55,8 @@ function PrimitiveRow({ token, showPreview }: { token: PrimitiveTypeToken; showP
 }
 
 function PrimitiveGroupSection({ group }: { group: PrimitiveTypeGroup }) {
-  const showPreview = group.id === 'font-size'
+  const showSizePreview = group.id === 'font-size'
+  const showWeightPreview = group.id === 'font-weight'
 
   return (
     <section className="border-b border-[var(--color-border)] py-8 last:border-b-0">
@@ -47,7 +69,12 @@ function PrimitiveGroupSection({ group }: { group: PrimitiveTypeGroup }) {
       </div>
       <div className="mt-1 space-y-2">
         {group.tokens.map((token) => (
-          <PrimitiveRow key={token.tokenPath} token={token} showPreview={showPreview} />
+          <PrimitiveRow
+            key={token.tokenPath}
+            token={token}
+            showSizePreview={showSizePreview}
+            showWeightPreview={showWeightPreview}
+          />
         ))}
       </div>
     </section>

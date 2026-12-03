@@ -32,6 +32,8 @@ const codeBlockClass = cn(
 
 export type ComponentLabPageProps = {
   title: string
+  /** Optional notice rendered above the title, using a design-system component as-is. */
+  banner?: ReactNode
   description?: ReactNode
   examples?: ReactNode
   /** When false, examples render without the outer canvas panel (e.g. nested section containers). Default true. */
@@ -66,6 +68,7 @@ export function ComponentLabCode({ children }: { children: string }) {
 
 export function ComponentLabPage({
   title,
+  banner,
   description,
   examples,
   examplesCanvas = true,
@@ -165,6 +168,7 @@ export function ComponentLabPage({
 
   return (
     <div className="w-full max-w-none space-y-6">
+      {banner}
       <div className={panel}>
         <div className="flex items-start justify-between gap-4">
           <div className="min-w-0 flex-1">

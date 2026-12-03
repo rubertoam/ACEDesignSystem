@@ -52,8 +52,8 @@ export default function App() {
         <Route path="atoms/colors" element={<ColorsLab />} />
         <Route path="atoms/typography" element={<TypographyLab />} />
         <Route path="atoms/iconography" element={<IconographyLab />} />
-        <Route path="atoms/animations" element={<AnimationsLab />} />
-        <Route path="atoms/motion" element={<Navigate to="/lab/atoms/animations" replace />} />
+        <Route path="atoms/motion" element={<AnimationsLab />} />
+        <Route path="atoms/animations" element={<Navigate to="/lab/atoms/motion" replace />} />
         <Route path="atoms/shadows" element={<DropShadowsLab />} />
         <Route path="atoms/drop-shadows" element={<Navigate to="/lab/atoms/shadows" replace />} />
         <Route path="atoms/buttons" element={<ButtonPlaygroundLab />} />

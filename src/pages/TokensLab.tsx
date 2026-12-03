@@ -8,30 +8,32 @@ import {
   TOKEN_COMPONENT_GROUPS,
   TOKEN_PRIMITIVE_GROUPS,
   TOKEN_SEMANTIC_GROUPS,
+  TOKEN_SHADOW_GROUPS,
   type TokenCatalogEntry,
   type TokenCatalogGroup,
 } from './tokensLabData'
 
-type TokensView = 'primitive' | 'semantic' | 'component'
+type TokensView = 'primitive' | 'semantic' | 'component' | 'shadow'
 
 const VIEW_OPTIONS: { value: TokensView; label: string }[] = [
   { value: 'primitive', label: `Primitive (${TOKEN_CATALOG_COUNTS.primitive})` },
   { value: 'semantic', label: `Semantic (${TOKEN_CATALOG_COUNTS.semantic})` },
   { value: 'component', label: `Component (${TOKEN_CATALOG_COUNTS.component})` },
+  { value: 'shadow', label: `Shadow (${TOKEN_CATALOG_COUNTS.shadow})` },
 ]
 
 /** Figma Semantic color group order (Name · Light · Dark). */
 const SEMANTIC_COLOR_ORDER = [
-  'colors/bg',
-  'colors/surface',
-  'colors/text',
-  'colors/border',
-  'colors/action',
-  'colors/status',
-  'colors/icon',
-  'colors/badges & inline messages',
-  'colors/input',
-  'colors/progress',
+  'color/bg',
+  'color/surface',
+  'color/text',
+  'color/border',
+  'color/action',
+  'color/status',
+  'color/icon',
+  'color/badges-and-inline-messages',
+  'color/input',
+  'color/progress',
 ]
 
 function isColorToken(token: TokenCatalogEntry) {
@@ -186,6 +188,7 @@ export function TokensLab() {
   const groups = useMemo(() => {
     if (view === 'primitive') return TOKEN_PRIMITIVE_GROUPS
     if (view === 'component') return TOKEN_COMPONENT_GROUPS
+    if (view === 'shadow') return TOKEN_SHADOW_GROUPS
     return sortSemanticGroups(TOKEN_SEMANTIC_GROUPS)
   }, [view])
 
@@ -196,7 +199,7 @@ export function TokensLab() {
       description={
         <div>
           <p className="m-0 mb-4">
-            Full catalog of Figma-exported Primitive, Semantic, and Component tokens used by the ACE lab.
+            Full catalog of Figma-exported Primitive, Semantic, Component, and Shadow tokens used by the ACE lab.
           </p>
           <ul className="m-0 list-disc space-y-1.5 pb-1 pl-5">
             <li>
@@ -208,8 +211,14 @@ export function TokensLab() {
               <strong className="text-[var(--screening-text-primary)]">Semantic</strong>: same variables as Figma’s
               Semantic collection, with <strong className="text-[var(--screening-text-primary)]">Light</strong> and{' '}
               <strong className="text-[var(--screening-text-primary)]">Dark</strong> mode columns (e.g.{' '}
-              <code className="text-[var(--screening-text-primary)]">colors/bg/primary</code>). Prefer these when
+              <code className="text-[var(--screening-text-primary)]">color/bg/primary</code>). Prefer these when
               styling the product.
+            </li>
+            <li>
+              <strong className="text-[var(--screening-text-primary)]">Shadow</strong>: single-layer elevation from
+              the Shadows collection (<code className="text-[var(--screening-text-primary)]">shadow/xs</code> through{' '}
+              <code className="text-[var(--screening-text-primary)]">shadow/xl</code>, plus{' '}
+              <code className="text-[var(--screening-text-primary)]">shadow/toggle-knob</code>).
             </li>
             <li>
               <strong className="text-[var(--screening-text-primary)]">Component</strong>: values tied to a specific UI
@@ -228,14 +237,14 @@ export function TokensLab() {
           className="w-full max-w-[16rem]"
         />
       }
-      examples={<TokensCatalog groups={groups} showDark={view !== 'primitive'} />}
+      examples={<TokensCatalog groups={groups} showDark={view === 'semantic' || view === 'component'} />}
       code={tokensLabCode}
       usage={tokensLabUsage}
       variables={
         <ul className="m-0 list-disc space-y-2 pl-5 text-[var(--color-text-muted)]">
           <li>
             Figma path → CSS:{' '}
-            <code className="text-[var(--color-text-primary)]">colors/action/primary</code> →{' '}
+            <code className="text-[var(--color-text-primary)]">color/action/primary</code> →{' '}
             <code className="text-[var(--color-text-primary)]">--color-action-primary</code>
           </li>
           <li>

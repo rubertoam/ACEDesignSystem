@@ -77,11 +77,11 @@ export const labNavSections: LabNavSection[] = [
         'Material Symbols catalog, sizes, fill rules, and product usage.',
       ),
       component(
-        'Animations',
-        '/lab/atoms/animations',
-        'Animation catalog, easing/duration tokens, and live demos for developers.',
+        'Motion',
+        '/lab/atoms/motion',
+        'Motion catalog, easing/duration tokens, and live demos for developers.',
       ),
-      component('Shadows', '/lab/atoms/shadows', 'Elevation tokens (Figma Drop Shadows 71-71).'),
+      component('Shadows', '/lab/atoms/shadows', 'Elevation tokens from the Figma Shadows collection.'),
       component('Badges', '/lab/atoms/badges', 'Pills and tags - shared color variants (Review Assigned).'),
       component('Tooltips', '/lab/atoms/tooltips', 'Contextual labels for icon controls - screening toolbar pattern.'),
       component(

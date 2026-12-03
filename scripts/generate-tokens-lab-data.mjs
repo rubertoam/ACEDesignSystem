@@ -16,6 +16,7 @@ const PATHS = {
   primitives: path.join(ROOT, 'tokens/figma/Primitives/Default.tokens.json'),
   light: path.join(ROOT, 'tokens/figma/Semantic/Light.tokens.json'),
   dark: path.join(ROOT, 'tokens/figma/Semantic/Dark.tokens.json'),
+  shadows: path.join(ROOT, 'tokens/figma/Shadows/Default.tokens.json'),
 }
 const OUT = path.join(ROOT, 'src/pages/tokensLabData.ts')
 
@@ -26,10 +27,12 @@ function walk(obj, prefix = [], out = []) {
     let value = raw
     if (raw && typeof raw === 'object' && raw.hex) value = String(raw.hex)
     const alias = obj.$extensions?.['com.figma.aliasData']?.targetVariableName ?? null
+    const alpha = raw && typeof raw === 'object' && raw.alpha != null ? Number(raw.alpha) : null
     out.push({
       path: prefix.join('/'),
       type: obj.$type,
       value,
+      alpha,
       alias,
     })
     return out
@@ -68,7 +71,11 @@ function primitiveCssVarFromPath(tokenPath) {
 
 function formatValue(token) {
   if (token.alias) return `→ ${token.alias}`
-  if (token.type === 'color') return String(token.value).toUpperCase()
+  if (token.type === 'color') {
+    const hex = String(token.value).toUpperCase()
+    if (token.alpha != null && token.alpha < 0.999) return `${hex} / ${Math.round(token.alpha * 100)}%`
+    return hex
+  }
   if (typeof token.value === 'number') {
     if (token.path.includes('line-height') || token.path.includes('leading')) {
       return String(token.value / 100)
@@ -84,8 +91,11 @@ function formatValue(token) {
 function groupKey(tokenPath) {
   const parts = tokenPath.split('/')
   if (parts[0] === 'color' || parts[0] === 'colors') {
+    if (parts[1] === 'palette') return parts.slice(0, 3).join('/')
     return parts.slice(0, 2).join('/')
   }
+  if (parts[0] === 'shadow') return 'shadow'
+  if (parts[0] === 'radius' && parts[1] === 'scale') return 'radius/scale'
   return parts[0]
 }
 
@@ -173,6 +183,11 @@ function withDark(entries) {
   })
 }
 
+const shadowRaw = fs.existsSync(PATHS.shadows)
+  ? walk(JSON.parse(fs.readFileSync(PATHS.shadows, 'utf8')))
+  : []
+const shadowGroups = groupEntries(toEntries(shadowRaw))
+
 const primitiveGroups = groupEntries(prim, { groupCompare: primitiveGroupCompare })
 const semanticGroups = groupEntries(withDark(toEntries(semanticLight)))
 const componentGroups = groupEntries(withDark(toEntries(componentLight)))
@@ -205,10 +220,13 @@ export const TOKEN_SEMANTIC_GROUPS: TokenCatalogGroup[] = ${JSON.stringify(seman
 
 export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = ${JSON.stringify(componentGroups, null, 2)}
 
+export const TOKEN_SHADOW_GROUPS: TokenCatalogGroup[] = ${JSON.stringify(shadowGroups, null, 2)}
+
 export const TOKEN_CATALOG_COUNTS = {
   primitive: ${prim.length},
   semantic: ${semanticLight.length},
   component: ${componentLight.length},
+  shadow: ${shadowRaw.length},
 } as const
 `
 

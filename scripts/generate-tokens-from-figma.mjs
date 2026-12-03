@@ -3,7 +3,7 @@
  *
  * Usage:
  *   node scripts/generate-tokens-from-figma.mjs
- *   node scripts/generate-tokens-from-figma.mjs --primitives "path" --light "path" --dark "path"
+ *   node scripts/generate-tokens-from-figma.mjs --primitives "path" --light "path" --dark "path" --shadows "path"
  */
 import fs from 'node:fs'
 import path from 'node:path'
@@ -15,11 +15,12 @@ const args = Object.fromEntries(
   }, []),
 )
 
-const ROOT = 'c:/Users/anton/OneDrive/Desktop/Token JSON Files'
+const ROOT = 'c:/Users/anton/OneDrive/Desktop'
 const paths = {
   primitives: args.primitives ?? path.join(ROOT, 'Primitives/Default.tokens.json'),
   light: args.light ?? path.join(ROOT, 'Semantic/Light.tokens.json'),
   dark: args.dark ?? path.join(ROOT, 'Semantic/Dark.tokens.json'),
+  shadows: args.shadows ?? path.join(ROOT, 'Shadows/Default.tokens.json'),
 }
 
 function walk(obj, prefix = [], out = []) {
@@ -29,7 +30,8 @@ function walk(obj, prefix = [], out = []) {
     let value = raw
     if (raw && typeof raw === 'object' && raw.hex) value = String(raw.hex).toLowerCase()
     const alias = obj.$extensions?.['com.figma.aliasData']?.targetVariableName ?? null
-    out.push({ path: prefix.join('/'), type: obj.$type, value, alias })
+    const web = obj.$extensions?.['com.figma.codeSyntax']?.WEB ?? null
+    out.push({ path: prefix.join('/'), type: obj.$type, value, raw, alias, web })
     return out
   }
   for (const [k, v] of Object.entries(obj)) {
@@ -69,6 +71,18 @@ function primitiveCssVarFromPath(tokenPath) {
   return name
 }
 
+function formatColor(token) {
+  const raw = token.raw
+  if (raw && typeof raw === 'object' && Array.isArray(raw.components)) {
+    const [r, g, b] = raw.components.map((c) => Math.round(Number(c) * 255))
+    const alpha = raw.alpha == null ? 1 : Number(raw.alpha)
+    if (alpha < 0.999) return `rgb(${r} ${g} ${b} / ${Number(alpha.toFixed(3))})`
+    if (raw.hex) return String(raw.hex).toLowerCase()
+    return `rgb(${r} ${g} ${b})`
+  }
+  return String(token.value).toLowerCase()
+}
+
 function aliasToCssVar(aliasName) {
   if (!aliasName) return null
   if (aliasName.startsWith('color/input/')) {
@@ -86,8 +100,10 @@ function pxToRem(n) {
 
 function resolveCssValue(token) {
   if (token.alias) return aliasToCssVar(token.alias)
-  if (token.type === 'color') return String(token.value).toLowerCase()
+  if (token.type === 'color') return formatColor(token)
   if (token.type === 'number') {
+    // Font weights are unitless (400 / 600 / 700), not pixel sizes.
+    if (token.path.startsWith('typography/weight')) return String(token.value)
     // line-height % stored as 120/150/165 → unitless multipliers
     if (token.path.includes('line-height') || token.path.includes('leading')) {
       return String(token.value / 100)
@@ -133,6 +149,9 @@ function emitBlock(title, tokens, { onlyTypes } = {}) {
 const primitives = walk(JSON.parse(fs.readFileSync(paths.primitives, 'utf8')))
 const light = walk(JSON.parse(fs.readFileSync(paths.light, 'utf8')))
 const dark = walk(JSON.parse(fs.readFileSync(paths.dark, 'utf8')))
+const shadows = fs.existsSync(paths.shadows)
+  ? walk(JSON.parse(fs.readFileSync(paths.shadows, 'utf8')))
+  : []
 
 const primColors = primitives.filter((t) => t.type === 'color')
 const primNumbers = primitives.filter((t) => t.type === 'number')
@@ -153,7 +172,7 @@ const COMPAT_LIGHT = `
 
 let css = `/**
  * ACE color + foundation tokens - generated from Figma token JSON exports.
- * Source: Primitives/Default.tokens.json, Semantic/Light.tokens.json, Semantic/Dark.tokens.json
+ * Source: Primitives, Semantic Light/Dark, and Shadows token JSON exports.
  * Do not hand-edit hex/alias values here; re-run: node scripts/generate-tokens-from-figma.mjs
  */
 
@@ -196,7 +215,12 @@ for (const [family, list] of primByFamily) {
 
 css += `  /* --- Primitives · Spacing / Radius / Border / Type metrics --- */\n`
 for (const t of primNumbers.sort((a, b) => a.path.localeCompare(b.path, undefined, { numeric: true }))) {
-  css += `  ${cssVarFromPath(t.path)}: ${resolveCssValue(t)}; /* ${t.path} = ${t.value} */\n`
+  const name = cssVarFromPath(t.path)
+  css += `  ${name}: ${resolveCssValue(t)}; /* ${t.path} = ${t.value} */\n`
+  const webName = typeof t.web === 'string' ? t.web.match(/^var\((--[a-z0-9-]+)\)$/)?.[1] : null
+  if (webName && webName !== name) {
+    css += `  ${webName}: var(${name}); /* Figma WEB code syntax for ${t.path} */\n`
+  }
 }
 css += `\n`
 
@@ -232,16 +256,38 @@ for (const t of lightColors) {
 }
 css += `\n`
 
-// Short aliases for the renamed badges group (colors/badges → colors/badges & inline messages)
-const badgeColors = lightColors.filter((t) => t.path.startsWith('colors/badges & inline messages/'))
+// Compat for the previous badges path (colors/badges & inline messages → color/badges-and-inline-messages)
+const badgeColors = lightColors.filter((t) => t.path.startsWith('color/badges-and-inline-messages/'))
 if (badgeColors.length) {
-  css += `  /* Compat: --color-badges-* → colors/badges & inline messages */\n`
+  css += `  /* Compat: previous badge CSS names → color/badges-and-inline-messages */\n`
   for (const t of badgeColors) {
     const longName = cssVarFromPath(t.path)
-    const shortName = longName.replace('--color-badges-inline-messages-', '--color-badges-')
-    if (shortName !== longName) {
-      css += `  ${shortName}: var(${longName}); /* → ${t.path} */\n`
-    }
+    const legacy = longName.replace('--color-badges-and-inline-messages-', '--color-badges-inline-messages-')
+    const shortName = longName.replace('--color-badges-and-inline-messages-', '--color-badges-')
+    css += `  ${legacy}: var(${longName}); /* → ${t.path} */\n`
+    css += `  ${shortName}: var(${longName}); /* → ${t.path} */\n`
+  }
+  css += `\n`
+}
+
+if (shadows.length) {
+  css += `  /* --- Shadows (Figma Shadows / Default) --- */\n`
+  for (const t of shadows) {
+    const value = t.type === 'color' ? formatColor(t) : t.type === 'number' ? `${t.value}px` : resolveCssValue(t)
+    css += `  ${cssVarFromPath(t.path)}: ${value}; /* ${t.path} */\n`
+  }
+  const byLevel = new Map()
+  for (const t of shadows) {
+    const [, level, part] = t.path.split('/')
+    if (!level || !part) continue
+    if (!byLevel.has(level)) byLevel.set(level, {})
+    byLevel.get(level)[part] = t
+  }
+  css += `\n  /* Composed single-layer drop shadows */\n`
+  for (const [level, parts] of byLevel) {
+    if (!parts.x || !parts.y || !parts.blur || !parts.spread || !parts.color) continue
+    const box = `${parts.x.value}px ${parts.y.value}px ${parts.blur.value}px ${parts.spread.value}px ${formatColor(parts.color)}`
+    css += `  --shadow-${level}: ${box}; /* shadow/${level} */\n`
   }
   css += `\n`
 }
@@ -299,9 +345,13 @@ console.log('Wrote', outCss)
 const destDir = path.join(process.cwd(), 'tokens/figma')
 fs.mkdirSync(path.join(destDir, 'Primitives'), { recursive: true })
 fs.mkdirSync(path.join(destDir, 'Semantic'), { recursive: true })
+fs.mkdirSync(path.join(destDir, 'Shadows'), { recursive: true })
 fs.copyFileSync(paths.primitives, path.join(destDir, 'Primitives/Default.tokens.json'))
 fs.copyFileSync(paths.light, path.join(destDir, 'Semantic/Light.tokens.json'))
 fs.copyFileSync(paths.dark, path.join(destDir, 'Semantic/Dark.tokens.json'))
+if (fs.existsSync(paths.shadows)) {
+  fs.copyFileSync(paths.shadows, path.join(destDir, 'Shadows/Default.tokens.json'))
+}
 console.log('Copied token JSON → tokens/figma/')
 
 // Emit lab data seed for colors

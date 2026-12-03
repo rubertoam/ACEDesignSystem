@@ -1,11 +1,11 @@
 import type { CSSProperties } from 'react'
 import type { TypographyTokenGroup, TypographyTokenStyle } from './typographyLabData'
 
-function stylePreview(style: TypographyTokenStyle, weightValue: number): CSSProperties {
+function stylePreview(style: TypographyTokenStyle, weightCssVar: string): CSSProperties {
   return {
     fontFamily: 'var(--font-noto)',
     fontSize: `var(${style.sizeCssVar}, ${style.sizeRem})`,
-    fontWeight: weightValue,
+    fontWeight: `var(${weightCssVar})`,
     lineHeight: 'var(--typography-leading-relaxed)',
     letterSpacing: style.trackingCss,
   }
@@ -19,7 +19,7 @@ function TokenStyleCard({ style }: { style: TypographyTokenStyle }) {
       </p>
       <div className="mt-1 flex flex-wrap gap-8 text-[var(--screening-text-primary)]">
         {style.weights.map((w) => (
-          <span key={w.weight} style={stylePreview(style, w.weightValue)}>
+          <span key={w.weight} style={stylePreview(style, w.cssVar)}>
             {w.label}
           </span>
         ))}

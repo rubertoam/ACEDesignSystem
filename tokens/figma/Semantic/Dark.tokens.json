@@ -1,5 +1,5 @@
 {
-  "colors": {
+  "color": {
     "bg": {
       "primary": {
         "$type": "color",
@@ -295,7 +295,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:7f38c71e3285418a99c700605f5923105bc75c5d/-1:-1",
-            "targetVariableName": "color/warning 2/800",
+            "targetVariableName": "color/warning-2/800",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -630,7 +630,7 @@
           }
         }
       },
-      "button label": {
+      "button-label": {
         "$type": "color",
         "$value": {
           "colorSpace": "srgb",
@@ -655,7 +655,7 @@
           }
         }
       },
-      "button label - alt": {
+      "button-label-alt": {
         "$type": "color",
         "$value": {
           "colorSpace": "srgb",
@@ -680,7 +680,7 @@
           }
         }
       },
-      "error message": {
+      "error-message": {
         "$type": "color",
         "$value": {
           "colorSpace": "srgb",
@@ -1009,7 +1009,7 @@
           }
         }
       },
-      "primary - hover - subtle": {
+      "primary-hover-subtle": {
         "$type": "color",
         "$value": {
           "colorSpace": "srgb",
@@ -1059,7 +1059,7 @@
           }
         }
       },
-      "primary - pressed - subtle": {
+      "primary-pressed-subtle": {
         "$type": "color",
         "$value": {
           "colorSpace": "srgb",
@@ -1384,7 +1384,7 @@
           }
         }
       },
-      "warning 2": {
+      "warning-2": {
         "$type": "color",
         "$value": {
           "colorSpace": "srgb",
@@ -1403,13 +1403,13 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:40d4e0c9a8bfbb95e72d3f1a24220592592627d7/-1:-1",
-            "targetVariableName": "color/warning 2/700",
+            "targetVariableName": "color/warning-2/700",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
         }
       },
-      "warning 2-hover": {
+      "warning-2-hover": {
         "$type": "color",
         "$value": {
           "colorSpace": "srgb",
@@ -1428,13 +1428,13 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:4beb5aee9cca59cb97ac4645184266f01d85a9dd/-1:-1",
-            "targetVariableName": "color/warning 2/500",
+            "targetVariableName": "color/warning-2/500",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
         }
       },
-      "warning 2-pressed": {
+      "warning-2-pressed": {
         "$type": "color",
         "$value": {
           "colorSpace": "srgb",
@@ -1453,7 +1453,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:ede86b9a712e7c334a04a61d642f3cbde9b279c3/-1:-1",
-            "targetVariableName": "color/warning 2/200",
+            "targetVariableName": "color/warning-2/200",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -1914,7 +1914,7 @@
         }
       }
     },
-    "badges & inline messages": {
+    "badges-and-inline-messages": {
       "purple-fill": {
         "$type": "color",
         "$value": {
@@ -2184,7 +2184,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:7f38c71e3285418a99c700605f5923105bc75c5d/-1:-1",
-            "targetVariableName": "color/warning 2/800",
+            "targetVariableName": "color/warning-2/800",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -2209,7 +2209,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:ede86b9a712e7c334a04a61d642f3cbde9b279c3/-1:-1",
-            "targetVariableName": "color/warning 2/200",
+            "targetVariableName": "color/warning-2/200",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -2367,32 +2367,6 @@
       }
     },
     "input": {
-      "focused": {
-        "$type": "color",
-        "$value": {
-          "colorSpace": "srgb",
-          "components": [
-            0.10196078568696976,
-            0.0784313753247261,
-            0.23137255012989044
-          ],
-          "alpha": 1,
-          "hex": "#1A143B"
-        },
-        "$description": "Input field focused fill (Figma Input / Focused).",
-        "$extensions": {
-          "com.figma.variableId": "VariableID:6033:5803",
-          "com.figma.scopes": [
-            "ALL_SCOPES"
-          ],
-          "com.figma.aliasData": {
-            "targetVariableId": "VariableID:11d751d8f57b7c783c63f7f7cb11de33d049a978/-1:-1",
-            "targetVariableName": "color/primary/800",
-            "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
-            "targetVariableSetName": "Primitives"
-          }
-        }
-      },
       "placeholder": {
         "$type": "color",
         "$value": {
@@ -2413,7 +2387,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:1895b6a7095d7e4a0324d289ccc4c31371f5f719/-1:-1",
-            "targetVariableName": "color/input/placeholder",
+            "targetVariableName": "color/palette/input/placeholder",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -2439,7 +2413,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:bd716f1f374ad9e056966f5de2e060fa9f7f8e4f/-1:-1",
-            "targetVariableName": "color/input/value",
+            "targetVariableName": "color/palette/input/value",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -2465,7 +2439,32 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:15de95024dde1dc1a1b3ac74d472d0a334ba0750/-1:-1",
-            "targetVariableName": "color/input/error",
+            "targetVariableName": "color/palette/input/error",
+            "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
+            "targetVariableSetName": "Primitives"
+          }
+        }
+      },
+      "focused": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.10196078568696976,
+            0.0784313753247261,
+            0.23137255012989044
+          ],
+          "alpha": 1,
+          "hex": "#1A143B"
+        },
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6033:5803",
+          "com.figma.scopes": [
+            "ALL_SCOPES"
+          ],
+          "com.figma.aliasData": {
+            "targetVariableId": "VariableID:11d751d8f57b7c783c63f7f7cb11de33d049a978/-1:-1",
+            "targetVariableName": "color/primary/800",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -2506,6 +2505,7 @@
       "caption": {
         "$type": "number",
         "$value": 12,
+        "$description": "Unit: px in Figma. For web rem output at a 10px design baseline, divide the pixel value by 10. Keep the original numeric value in Figma.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5157:40",
           "com.figma.scopes": [
@@ -2522,6 +2522,7 @@
       "footnote": {
         "$type": "number",
         "$value": 10,
+        "$description": "Unit: px in Figma. For web rem output at a 10px design baseline, divide the pixel value by 10. Keep the original numeric value in Figma.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5157:41",
           "com.figma.scopes": [
@@ -2538,6 +2539,7 @@
       "micro": {
         "$type": "number",
         "$value": 8,
+        "$description": "Unit: px in Figma. For web rem output at a 10px design baseline, divide the pixel value by 10. Keep the original numeric value in Figma.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5157:42",
           "com.figma.scopes": [
@@ -2556,6 +2558,7 @@
       "tight": {
         "$type": "number",
         "$value": 120,
+        "$description": "Unit: percent of font size (120 means 120%; use a unitless 1.2 on the web). Do not convert to rem.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5157:43",
           "com.figma.scopes": [
@@ -2572,6 +2575,7 @@
       "normal": {
         "$type": "number",
         "$value": 150,
+        "$description": "Unit: percent of font size (120 means 120%; use a unitless 1.2 on the web). Do not convert to rem.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5157:44",
           "com.figma.scopes": [
@@ -2588,6 +2592,7 @@
       "relaxed": {
         "$type": "number",
         "$value": 165,
+        "$description": "Unit: percent of font size (120 means 120%; use a unitless 1.2 on the web). Do not convert to rem.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5157:45",
           "com.figma.scopes": [
@@ -2606,6 +2611,7 @@
       "heading": {
         "$type": "number",
         "$value": 20,
+        "$description": "Unit: px in Figma. For web rem output at a 10px design baseline, divide the pixel value by 10. Keep the original numeric value in Figma.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5239:2",
           "com.figma.scopes": [
@@ -2622,6 +2628,7 @@
       "subheading": {
         "$type": "number",
         "$value": 16,
+        "$description": "Unit: px in Figma. For web rem output at a 10px design baseline, divide the pixel value by 10. Keep the original numeric value in Figma.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5239:3",
           "com.figma.scopes": [
@@ -2640,6 +2647,7 @@
       "body-main": {
         "$type": "number",
         "$value": 14,
+        "$description": "Unit: px in Figma. For web rem output at a 10px design baseline, divide the pixel value by 10. Keep the original numeric value in Figma.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5239:4",
           "com.figma.scopes": [
@@ -2656,6 +2664,7 @@
       "body-secondary": {
         "$type": "number",
         "$value": 12,
+        "$description": "Unit: px in Figma. For web rem output at a 10px design baseline, divide the pixel value by 10. Keep the original numeric value in Figma.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5239:5",
           "com.figma.scopes": [
@@ -2672,10 +2681,11 @@
     }
   },
   "spacing": {
-    "component padding": {
+    "component-padding": {
       "padding-xs": {
         "$type": "number",
         "$value": 4,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:70",
           "com.figma.scopes": [
@@ -2692,6 +2702,7 @@
       "padding-sm": {
         "$type": "number",
         "$value": 8,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:71",
           "com.figma.scopes": [
@@ -2708,6 +2719,7 @@
       "padding-md": {
         "$type": "number",
         "$value": 12,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:72",
           "com.figma.scopes": [
@@ -2724,6 +2736,7 @@
       "padding-lg": {
         "$type": "number",
         "$value": 16,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:73",
           "com.figma.scopes": [
@@ -2740,6 +2753,7 @@
       "padding-xl": {
         "$type": "number",
         "$value": 24,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:74",
           "com.figma.scopes": [
@@ -2756,6 +2770,7 @@
       "gap-xs": {
         "$type": "number",
         "$value": 4,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:75",
           "com.figma.scopes": [
@@ -2772,6 +2787,7 @@
       "gap-sm": {
         "$type": "number",
         "$value": 8,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:76",
           "com.figma.scopes": [
@@ -2788,6 +2804,7 @@
       "gap-md": {
         "$type": "number",
         "$value": 12,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:77",
           "com.figma.scopes": [
@@ -2804,6 +2821,7 @@
       "gap-lg": {
         "$type": "number",
         "$value": 16,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:78",
           "com.figma.scopes": [
@@ -2820,6 +2838,7 @@
       "radio-inset": {
         "$type": "number",
         "$value": 3,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5963:1292",
           "com.figma.scopes": [
@@ -2836,6 +2855,7 @@
       "slider-centered-inset": {
         "$type": "number",
         "$value": 36,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5964:133",
           "com.figma.scopes": [
@@ -2854,6 +2874,7 @@
       "section-gap": {
         "$type": "number",
         "$value": 32,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:79",
           "com.figma.scopes": [
@@ -2870,6 +2891,7 @@
       "page-margin": {
         "$type": "number",
         "$value": 64,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:80",
           "com.figma.scopes": [
@@ -2886,6 +2908,7 @@
       "card-gap": {
         "$type": "number",
         "$value": 24,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:81",
           "com.figma.scopes": [
@@ -2902,6 +2925,7 @@
       "stack-gap": {
         "$type": "number",
         "$value": 16,
+        "$description": "Unit: px in Figma (spacing, gap or padding). For web rem output at a 10px design baseline, divide the pixel value by 10.",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:82",
           "com.figma.scopes": [
@@ -2921,7 +2945,7 @@
     "none": {
       "$type": "number",
       "$value": 0,
-      "$description": "No rounding — sharp corners",
+      "$description": "No rounding — sharp corners\n\nUnit: px (corner radius).",
       "$extensions": {
         "com.figma.variableId": "VariableID:5407:32",
         "com.figma.scopes": [
@@ -2929,7 +2953,7 @@
         ],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:a50e0039b16366cc3eb54a7ac07c254a64352f3d/-1:-1",
-          "targetVariableName": "radius/none",
+          "targetVariableName": "radius/scale/0",
           "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
           "targetVariableSetName": "Primitives"
         }
@@ -2938,7 +2962,7 @@
     "sm": {
       "$type": "number",
       "$value": 4,
-      "$description": "Subtle rounding — inputs, buttons, chips",
+      "$description": "Subtle rounding — inputs, buttons, chips\n\nUnit: px (corner radius).",
       "$extensions": {
         "com.figma.variableId": "VariableID:5407:33",
         "com.figma.scopes": [
@@ -2946,7 +2970,7 @@
         ],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:74268dcd44265e41929a56cb6ce2a46964bcc610/-1:-1",
-          "targetVariableName": "radius/sm",
+          "targetVariableName": "radius/scale/4",
           "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
           "targetVariableSetName": "Primitives"
         }
@@ -2955,7 +2979,7 @@
     "md": {
       "$type": "number",
       "$value": 8,
-      "$description": "Default rounding — cards, dropdowns, modals",
+      "$description": "Default rounding — cards, dropdowns, modals\n\nUnit: px (corner radius).",
       "$extensions": {
         "com.figma.variableId": "VariableID:5407:34",
         "com.figma.scopes": [
@@ -2963,7 +2987,7 @@
         ],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:2bff936118121284f6aab700e07ab67128275c66/-1:-1",
-          "targetVariableName": "radius/lg",
+          "targetVariableName": "radius/scale/8",
           "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
           "targetVariableSetName": "Primitives"
         }
@@ -2972,7 +2996,7 @@
     "lg": {
       "$type": "number",
       "$value": 12,
-      "$description": "Pronounced rounding — large cards, sections",
+      "$description": "Pronounced rounding — large cards, sections\n\nUnit: px (corner radius).",
       "$extensions": {
         "com.figma.variableId": "VariableID:5407:35",
         "com.figma.scopes": [
@@ -2980,7 +3004,7 @@
         ],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:4d90c53b928d11608666938a13e1156ba8e2df43/-1:-1",
-          "targetVariableName": "radius/xl",
+          "targetVariableName": "radius/scale/12",
           "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
           "targetVariableSetName": "Primitives"
         }
@@ -2989,7 +3013,7 @@
     "full": {
       "$type": "number",
       "$value": 100,
-      "$description": "Pill shape — badges, tags, avatars",
+      "$description": "Pill shape — badges, tags, avatars\n\nUnit: px (corner radius).",
       "$extensions": {
         "com.figma.variableId": "VariableID:5407:36",
         "com.figma.scopes": [
@@ -2997,7 +3021,7 @@
         ],
         "com.figma.aliasData": {
           "targetVariableId": "VariableID:7a5307eb7eee66960208d7f813be5a254e75ed57/-1:-1",
-          "targetVariableName": "radius/pill",
+          "targetVariableName": "radius/scale/100",
           "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
           "targetVariableSetName": "Primitives"
         }
@@ -3007,6 +3031,7 @@
       "button": {
         "$type": "number",
         "$value": 4,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:83",
           "com.figma.scopes": [
@@ -3014,7 +3039,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:74268dcd44265e41929a56cb6ce2a46964bcc610/-1:-1",
-            "targetVariableName": "radius/sm",
+            "targetVariableName": "radius/scale/4",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -3023,6 +3048,7 @@
       "input": {
         "$type": "number",
         "$value": 6,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:84",
           "com.figma.scopes": [
@@ -3030,7 +3056,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:25283adc520d047337b8f3d82f00e4b390d8de64/-1:-1",
-            "targetVariableName": "radius/md",
+            "targetVariableName": "radius/scale/6",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -3039,6 +3065,7 @@
       "card": {
         "$type": "number",
         "$value": 8,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:85",
           "com.figma.scopes": [
@@ -3046,7 +3073,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:2bff936118121284f6aab700e07ab67128275c66/-1:-1",
-            "targetVariableName": "radius/lg",
+            "targetVariableName": "radius/scale/8",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -3055,6 +3082,7 @@
       "badge": {
         "$type": "number",
         "$value": 9999,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:86",
           "com.figma.scopes": [
@@ -3062,7 +3090,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:c98a9d90ae44b3e28fc8d213ab6368bb0df3ce85/-1:-1",
-            "targetVariableName": "radius/full",
+            "targetVariableName": "radius/scale/9999",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -3071,6 +3099,7 @@
       "modal": {
         "$type": "number",
         "$value": 4,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:87",
           "com.figma.scopes": [
@@ -3078,7 +3107,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:74268dcd44265e41929a56cb6ce2a46964bcc610/-1:-1",
-            "targetVariableName": "radius/sm",
+            "targetVariableName": "radius/scale/4",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -3087,6 +3116,7 @@
       "tooltip": {
         "$type": "number",
         "$value": 4,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:88",
           "com.figma.scopes": [
@@ -3094,15 +3124,16 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:74268dcd44265e41929a56cb6ce2a46964bcc610/-1:-1",
-            "targetVariableName": "radius/sm",
+            "targetVariableName": "radius/scale/4",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
         }
       },
-      "inline message": {
+      "inline-message": {
         "$type": "number",
         "$value": 4,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5863:481",
           "com.figma.scopes": [
@@ -3110,7 +3141,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:74268dcd44265e41929a56cb6ce2a46964bcc610/-1:-1",
-            "targetVariableName": "radius/sm",
+            "targetVariableName": "radius/scale/4",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -3119,6 +3150,7 @@
       "toggle-track": {
         "$type": "number",
         "$value": 10,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5963:1171",
           "com.figma.scopes": [
@@ -3126,7 +3158,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:3d34680f2c0d6af3d8d7c1069e364d2419d3182b/-1:-1",
-            "targetVariableName": "radius/10",
+            "targetVariableName": "radius/scale/10",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -3135,6 +3167,7 @@
       "radio-compact": {
         "$type": "number",
         "$value": 13,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5963:1284",
           "com.figma.scopes": [
@@ -3142,7 +3175,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:15dfa6088cadff75d69ea3dc01e1fede0414f654/-1:-1",
-            "targetVariableName": "radius/13",
+            "targetVariableName": "radius/scale/13",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -3151,6 +3184,7 @@
       "radio-inner": {
         "$type": "number",
         "$value": 15,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5963:1286",
           "com.figma.scopes": [
@@ -3158,7 +3192,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:85e8ab00924976c5d202a7109b083bc9b37c8249/-1:-1",
-            "targetVariableName": "radius/15",
+            "targetVariableName": "radius/scale/15",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -3167,6 +3201,7 @@
       "radio-ring": {
         "$type": "number",
         "$value": 27,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5963:1288",
           "com.figma.scopes": [
@@ -3174,7 +3209,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:e7e88a1d18c238658da7ca6966a609f4c82b1376/-1:-1",
-            "targetVariableName": "radius/27",
+            "targetVariableName": "radius/scale/27",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -3183,6 +3218,7 @@
       "radio-container": {
         "$type": "number",
         "$value": 30,
+        "$description": "Unit: px (corner radius).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5963:1290",
           "com.figma.scopes": [
@@ -3190,7 +3226,7 @@
           ],
           "com.figma.aliasData": {
             "targetVariableId": "VariableID:a532b28a6cbaf70497a90861b53f65e3430f50ac/-1:-1",
-            "targetVariableName": "radius/30",
+            "targetVariableName": "radius/scale/30",
             "targetVariableSetId": "VariableCollectionId:f115a1b9fa40a007087b464afd0755755706df94/-1:-1",
             "targetVariableSetName": "Primitives"
           }
@@ -3203,6 +3239,7 @@
       "default": {
         "$type": "number",
         "$value": 1,
+        "$description": "Unit: px (stroke width).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:89",
           "com.figma.scopes": [
@@ -3219,6 +3256,7 @@
       "strong": {
         "$type": "number",
         "$value": 2,
+        "$description": "Unit: px (stroke width).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:90",
           "com.figma.scopes": [
@@ -3235,6 +3273,7 @@
       "subtle": {
         "$type": "number",
         "$value": 0.5,
+        "$description": "Unit: px (stroke width).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5364:91",
           "com.figma.scopes": [
@@ -3251,6 +3290,7 @@
       "toggle-icon-small": {
         "$type": "number",
         "$value": 0.875,
+        "$description": "Unit: px (stroke width).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5963:1173",
           "com.figma.scopes": [
@@ -3267,6 +3307,7 @@
       "toggle-icon-medium": {
         "$type": "number",
         "$value": 1.1666667461395264,
+        "$description": "Unit: px (stroke width).",
         "$extensions": {
           "com.figma.variableId": "VariableID:5963:1175",
           "com.figma.scopes": [

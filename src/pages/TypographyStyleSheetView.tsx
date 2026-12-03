@@ -54,8 +54,9 @@ export function TypographyStyleSheetView({ families }: { families: StyleSheetFam
     <div className="rounded-[var(--radius-lg)] border border-[var(--color-border)] bg-[var(--color-surface)] px-6 py-2 shadow-[var(--lab-shadow-sm)] sm:px-8">
       <p className="m-0 border-b border-[var(--color-border)] py-6 text-sm text-[var(--screening-text-muted)]">
         Manage all your typefaces in here. All typefaces are in Noto Sans. Specimens use composed{' '}
-        <code className="text-[var(--screening-text-primary)]">--type-*</code> styles backed by semantic
-        Desktop JSON tokens.
+        <code className="text-[var(--screening-text-primary)]">--type-*</code> styles. Size comes from semantic
+        Desktop JSON tokens and weight comes from{' '}
+        <code className="text-[var(--screening-text-primary)]">typography/weight/*</code>.
       </p>
       {families.map((family) => (
         <StyleSheetFamilySection key={family.id} family={family} />

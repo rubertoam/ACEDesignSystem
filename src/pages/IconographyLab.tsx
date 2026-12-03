@@ -43,7 +43,7 @@ const iconButtonStrokeClass = screeningToolbarIconButtonClass
 
 type IconHoverChrome = 'ghost' | 'stroke'
 
-/** Forced hover fill (Hover column) - Figma colors/icon/hover. */
+/** Forced hover fill (Hover column) - Figma color/icon/hover. */
 function iconButtonForcedHoverClass(chrome: IconHoverChrome): string {
   if (chrome === 'ghost') {
     return cn(
@@ -196,7 +196,7 @@ function IconHoverSection() {
       </div>
       <IconHoverVariant
         title="No border stroke"
-        description="Sidebar icons - transparent at rest. Hover fill and border use --icon-button-hover-bg (colors/icon/hover)."
+        description="Sidebar icons - transparent at rest. Hover fill and border use --icon-button-hover-bg (color/icon/hover)."
         restClass={iconButtonGhostClass}
         chrome="ghost"
         surface={surface}
@@ -205,7 +205,7 @@ function IconHoverSection() {
       />
       <IconHoverVariant
         title="Border stroke"
-        description="Data table toolbar / row actions - colors/icon/inverse at rest with colors/border/default; hover fill is --icon-button-hover-bg (colors/icon/hover)."
+        description="Data table toolbar / row actions - color/icon/inverse at rest with color/border/default; hover fill is --icon-button-hover-bg (color/icon/hover)."
         restClass={iconButtonStrokeClass}
         chrome="stroke"
         surface={surface}
@@ -955,7 +955,7 @@ export function IconographyLab() {
                 <code className="text-[var(--screening-text-primary)]">sidebarRowActionButtonClass</code>
                 ). Transparent at rest; hover fill and border use{' '}
                 <code className="text-[var(--screening-text-primary)]">--icon-button-hover-bg</code> →{' '}
-                <code className="text-[var(--screening-text-primary)]">colors/icon/hover</code>. Sizes use{' '}
+                <code className="text-[var(--screening-text-primary)]">color/icon/hover</code>. Sizes use{' '}
                 <code className="text-[var(--screening-text-primary)]">icon/size/*</code> →{' '}
                 <code className="text-[var(--screening-text-primary)]">--icon-size-*</code>.
               </li>
@@ -964,11 +964,11 @@ export function IconographyLab() {
                 and row menus (
                 <code className="text-[var(--screening-text-primary)]">screeningToolbarIconButtonClass</code>). Resting
                 fill is <code className="text-[var(--screening-text-primary)]">--icon-button-surface</code> →{' '}
-                <code className="text-[var(--screening-text-primary)]">colors/icon/inverse</code> with{' '}
+                <code className="text-[var(--screening-text-primary)]">color/icon/inverse</code> with{' '}
                 <code className="text-[var(--screening-text-primary)]">--icon-button-border</code> →{' '}
-                <code className="text-[var(--screening-text-primary)]">colors/border/default</code>; hover fill is{' '}
+                <code className="text-[var(--screening-text-primary)]">color/border/default</code>; hover fill is{' '}
                 <code className="text-[var(--screening-text-primary)]">--icon-button-hover-bg</code> →{' '}
-                <code className="text-[var(--screening-text-primary)]">colors/icon/hover</code>.
+                <code className="text-[var(--screening-text-primary)]">color/icon/hover</code>.
               </li>
             </ul>
           </section>

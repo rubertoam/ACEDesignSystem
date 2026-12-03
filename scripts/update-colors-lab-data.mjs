@@ -8,7 +8,9 @@ const filePath = 'src/pages/colorsLabData.ts'
 let src = fs.readFileSync(filePath, 'utf8')
 
 function familyFromPath(tokenPath) {
-  return tokenPath.replace(/^colors\//, 'color/').split('/')[1]
+  const parts = tokenPath.replace(/^colors\//, 'color/').split('/')
+  if (parts[1] === 'palette' && parts[2]) return `${parts[1]}/${parts[2]}`
+  return parts[1]
 }
 function shadeFromPath(tokenPath) {
   return tokenPath.split('/').pop()
@@ -22,10 +24,10 @@ const families = [
   'teal',
   'success',
   'warning',
-  'warning 2',
+  'warning-2',
   'error',
   'dark',
-  'input',
+  'palette/input',
   'shades',
 ]
 const paletteFamilies = []
@@ -40,7 +42,12 @@ for (const fam of families) {
   if (!swatches.length) continue
   paletteFamilies.push({
     id: fam.replace(/\s+/g, '-'),
-    title: fam === 'warning 2' ? 'Warning 2 (Notice / Yellow)' : fam.charAt(0).toUpperCase() + fam.slice(1),
+    title:
+      fam === 'warning-2'
+        ? 'Warning 2 (Notice / Yellow)'
+        : fam === 'palette/input'
+          ? 'Palette / Input'
+          : fam.charAt(0).toUpperCase() + fam.slice(1),
     swatches: swatches.map((s) => {
       const hex = s.hex.toUpperCase()
       const entry = {
@@ -66,14 +73,14 @@ const semanticGroupsOrder = [
   'action',
   'status',
   'icon',
-  'badges & inline messages',
+  'badges-and-inline-messages',
   'input',
   'progress',
 ]
 const semanticGroups = []
 for (const g of semanticGroupsOrder) {
   const tokens = seed.light
-    .filter((t) => t.tokenPath.startsWith(`colors/${g}/`))
+    .filter((t) => t.tokenPath.startsWith(`color/${g}/`) || t.tokenPath.startsWith(`colors/${g}/`))
     .map((t) => {
       const hex = t.hex.toUpperCase()
       const dark = darkByPath.get(t.tokenPath)
@@ -92,7 +99,7 @@ for (const g of semanticGroupsOrder) {
     })
   if (tokens.length) {
     const title =
-      g === 'badges & inline messages'
+      g === 'badges-and-inline-messages'
         ? 'Badges & inline messages'
         : g.charAt(0).toUpperCase() + g.slice(1)
     semanticGroups.push({

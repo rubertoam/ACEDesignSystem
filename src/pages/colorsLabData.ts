@@ -722,61 +722,61 @@ export const COLOR_PRIMITIVE_FAMILIES: ColorPaletteFamily[] = [
       {
         "shade": "50",
         "hex": "#FFFCF3",
-        "tokenPath": "color/warning 2/50",
+        "tokenPath": "color/warning-2/50",
         "cssVar": "--color-warning-2-50"
       },
       {
         "shade": "100",
         "hex": "#FFF2CE",
-        "tokenPath": "color/warning 2/100",
+        "tokenPath": "color/warning-2/100",
         "cssVar": "--color-warning-2-100"
       },
       {
         "shade": "200",
         "hex": "#FFE8AA",
-        "tokenPath": "color/warning 2/200",
+        "tokenPath": "color/warning-2/200",
         "cssVar": "--color-warning-2-200"
       },
       {
         "shade": "300",
         "hex": "#FFDF85",
-        "tokenPath": "color/warning 2/300",
+        "tokenPath": "color/warning-2/300",
         "cssVar": "--color-warning-2-300"
       },
       {
         "shade": "400",
         "hex": "#FFD560",
-        "tokenPath": "color/warning 2/400",
+        "tokenPath": "color/warning-2/400",
         "cssVar": "--color-warning-2-400"
       },
       {
         "shade": "500",
         "hex": "#FFBE0B",
-        "tokenPath": "color/warning 2/500",
+        "tokenPath": "color/warning-2/500",
         "cssVar": "--color-warning-2-500"
       },
       {
         "shade": "600",
         "hex": "#C89200",
-        "tokenPath": "color/warning 2/600",
+        "tokenPath": "color/warning-2/600",
         "cssVar": "--color-warning-2-600"
       },
       {
         "shade": "700",
         "hex": "#C89200",
-        "tokenPath": "color/warning 2/700",
+        "tokenPath": "color/warning-2/700",
         "cssVar": "--color-warning-2-700"
       },
       {
         "shade": "800",
         "hex": "#856200",
-        "tokenPath": "color/warning 2/800",
+        "tokenPath": "color/warning-2/800",
         "cssVar": "--color-warning-2-800"
       },
       {
         "shade": "900",
         "hex": "#423100",
-        "tokenPath": "color/warning 2/900",
+        "tokenPath": "color/warning-2/900",
         "cssVar": "--color-warning-2-900"
       }
     ]
@@ -926,26 +926,26 @@ export const COLOR_PRIMITIVE_FAMILIES: ColorPaletteFamily[] = [
     ]
   },
   {
-    "id": "input",
-    "title": "Input",
+    "id": "palette/input",
+    "title": "Palette / Input",
     "swatches": [
       {
         "shade": "error",
         "hex": "#EF4444",
-        "tokenPath": "color/input/error",
-        "cssVar": "--primitive-color-input-error"
+        "tokenPath": "color/palette/input/error",
+        "cssVar": "--color-palette-input-error"
       },
       {
         "shade": "placeholder",
         "hex": "#BCBCCA",
-        "tokenPath": "color/input/placeholder",
-        "cssVar": "--primitive-color-input-placeholder"
+        "tokenPath": "color/palette/input/placeholder",
+        "cssVar": "--color-palette-input-placeholder"
       },
       {
         "shade": "value",
         "hex": "#22222B",
-        "tokenPath": "color/input/value",
-        "cssVar": "--primitive-color-input-value"
+        "tokenPath": "color/palette/input/value",
+        "cssVar": "--color-palette-input-value"
       }
     ]
   },
@@ -979,7 +979,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
     "title": "Bg",
     "tokens": [
       {
-        "tokenPath": "colors/bg/primary",
+        "tokenPath": "color/bg/primary",
         "cssVar": "--color-bg-primary",
         "alias": "color/neutral/50",
         "hex": "#FAFAFB",
@@ -988,7 +988,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "bordered": true
       },
       {
-        "tokenPath": "colors/bg/secondary",
+        "tokenPath": "color/bg/secondary",
         "cssVar": "--color-bg-secondary",
         "alias": "color/neutral/100",
         "hex": "#EFF0F2",
@@ -996,7 +996,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#22272B"
       },
       {
-        "tokenPath": "colors/bg/tertiary",
+        "tokenPath": "color/bg/tertiary",
         "cssVar": "--color-bg-tertiary",
         "alias": "color/neutral/200",
         "hex": "#E4E6EA",
@@ -1004,7 +1004,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#596773"
       },
       {
-        "tokenPath": "colors/bg/inverse",
+        "tokenPath": "color/bg/inverse",
         "cssVar": "--color-bg-inverse",
         "alias": "color/neutral/900",
         "hex": "#121316",
@@ -1013,7 +1013,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkBordered": true
       },
       {
-        "tokenPath": "colors/bg/brand",
+        "tokenPath": "color/bg/brand",
         "cssVar": "--color-bg-brand",
         "alias": "color/primary/400",
         "hex": "#523EB9",
@@ -1021,7 +1021,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#3D2E8A"
       },
       {
-        "tokenPath": "colors/bg/brand-subtle",
+        "tokenPath": "color/bg/brand-subtle",
         "cssVar": "--color-bg-brand-subtle",
         "alias": "color/primary/100",
         "hex": "#CBC5EC",
@@ -1029,7 +1029,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#A296DC"
       },
       {
-        "tokenPath": "colors/bg/brand-hover",
+        "tokenPath": "color/bg/brand-hover",
         "cssVar": "--color-bg-brand-hover",
         "alias": "color/primary/50",
         "hex": "#EFEEF9",
@@ -1037,7 +1037,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#523EB9"
       },
       {
-        "tokenPath": "colors/bg/disabled",
+        "tokenPath": "color/bg/disabled",
         "cssVar": "--color-bg-disabled",
         "alias": "color/neutral/600",
         "hex": "#6A7285",
@@ -1045,7 +1045,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#949BAA"
       },
       {
-        "tokenPath": "colors/bg/disabled-subtle",
+        "tokenPath": "color/bg/disabled-subtle",
         "cssVar": "--color-bg-disabled-subtle",
         "alias": "color/neutral/100",
         "hex": "#EFF0F2",
@@ -1053,7 +1053,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#282E33"
       },
       {
-        "tokenPath": "colors/bg/success",
+        "tokenPath": "color/bg/success",
         "cssVar": "--color-bg-success",
         "alias": "color/success/50",
         "hex": "#F8FBF1",
@@ -1061,7 +1061,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#111706"
       },
       {
-        "tokenPath": "colors/bg/warning",
+        "tokenPath": "color/bg/warning",
         "cssVar": "--color-bg-warning",
         "alias": "color/warning/50",
         "hex": "#FDF3EA",
@@ -1069,15 +1069,15 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#391E06"
       },
       {
-        "tokenPath": "colors/bg/warning-alternate",
+        "tokenPath": "color/bg/warning-alternate",
         "cssVar": "--color-bg-warning-alternate",
-        "alias": "color/warning 2/50",
+        "alias": "color/warning-2/50",
         "hex": "#FFFCF3",
-        "darkAlias": "color/warning 2/800",
+        "darkAlias": "color/warning-2/800",
         "darkHex": "#856200"
       },
       {
-        "tokenPath": "colors/bg/error",
+        "tokenPath": "color/bg/error",
         "cssVar": "--color-bg-error",
         "alias": "color/error/50",
         "hex": "#FDF4F6",
@@ -1091,7 +1091,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
     "title": "Surface",
     "tokens": [
       {
-        "tokenPath": "colors/surface/primary",
+        "tokenPath": "color/surface/primary",
         "cssVar": "--color-surface-primary",
         "alias": "color/shades/0",
         "hex": "#FFFFFF",
@@ -1100,7 +1100,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "bordered": true
       },
       {
-        "tokenPath": "colors/surface/page-layout",
+        "tokenPath": "color/surface/page-layout",
         "cssVar": "--color-surface-page-layout",
         "alias": "color/neutral/50",
         "hex": "#FAFAFB",
@@ -1109,7 +1109,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "bordered": true
       },
       {
-        "tokenPath": "colors/surface/elevated",
+        "tokenPath": "color/surface/elevated",
         "cssVar": "--color-surface-elevated",
         "alias": "color/shades/0",
         "hex": "#FFFFFF",
@@ -1118,7 +1118,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "bordered": true
       },
       {
-        "tokenPath": "colors/surface/focused",
+        "tokenPath": "color/surface/focused",
         "cssVar": "--color-surface-focused",
         "alias": "color/primary/50",
         "hex": "#EFEEF9",
@@ -1126,7 +1126,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#EFEEF9"
       },
       {
-        "tokenPath": "colors/surface/disabled",
+        "tokenPath": "color/surface/disabled",
         "cssVar": "--color-surface-disabled",
         "alias": "color/neutral/100",
         "hex": "#EFF0F2",
@@ -1140,7 +1140,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
     "title": "Text",
     "tokens": [
       {
-        "tokenPath": "colors/text/primary",
+        "tokenPath": "color/text/primary",
         "cssVar": "--color-text-primary",
         "alias": "color/neutral/800",
         "hex": "#23262C",
@@ -1149,7 +1149,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkBordered": true
       },
       {
-        "tokenPath": "colors/text/secondary",
+        "tokenPath": "color/text/secondary",
         "cssVar": "--color-text-secondary",
         "alias": "color/neutral/700",
         "hex": "#464C59",
@@ -1157,7 +1157,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#DADCE1"
       },
       {
-        "tokenPath": "colors/text/disabled",
+        "tokenPath": "color/text/disabled",
         "cssVar": "--color-text-disabled",
         "alias": "color/neutral/600",
         "hex": "#6A7285",
@@ -1165,7 +1165,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#596773"
       },
       {
-        "tokenPath": "colors/text/placeholder",
+        "tokenPath": "color/text/placeholder",
         "cssVar": "--color-text-placeholder",
         "alias": "color/neutral/400",
         "hex": "#CFD2D9",
@@ -1173,7 +1173,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#6A7285"
       },
       {
-        "tokenPath": "colors/text/inverse",
+        "tokenPath": "color/text/inverse",
         "cssVar": "--color-text-inverse",
         "alias": "color/shades/0",
         "hex": "#FFFFFF",
@@ -1182,7 +1182,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "bordered": true
       },
       {
-        "tokenPath": "colors/text/brand",
+        "tokenPath": "color/text/brand",
         "cssVar": "--color-text-brand",
         "alias": "color/primary/400",
         "hex": "#523EB9",
@@ -1190,7 +1190,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#7868CD"
       },
       {
-        "tokenPath": "colors/text/link",
+        "tokenPath": "color/text/link",
         "cssVar": "--color-text-link",
         "alias": "color/blue/500",
         "hex": "#0672A3",
@@ -1198,7 +1198,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#31BAF7"
       },
       {
-        "tokenPath": "colors/text/button label",
+        "tokenPath": "color/text/button-label",
         "cssVar": "--color-text-button-label",
         "alias": "color/shades/0",
         "hex": "#FFFFFF",
@@ -1207,7 +1207,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "bordered": true
       },
       {
-        "tokenPath": "colors/text/button label - alt",
+        "tokenPath": "color/text/button-label-alt",
         "cssVar": "--color-text-button-label-alt",
         "alias": "color/primary/400",
         "hex": "#523EB9",
@@ -1215,7 +1215,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#7868CD"
       },
       {
-        "tokenPath": "colors/text/error message",
+        "tokenPath": "color/text/error-message",
         "cssVar": "--color-text-error-message",
         "alias": "color/error/500",
         "hex": "#DC264B",
@@ -1229,7 +1229,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
     "title": "Border",
     "tokens": [
       {
-        "tokenPath": "colors/border/default",
+        "tokenPath": "color/border/default",
         "cssVar": "--color-border-default",
         "alias": "color/neutral/400",
         "hex": "#CFD2D9",
@@ -1237,7 +1237,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#38414A"
       },
       {
-        "tokenPath": "colors/border/subtle",
+        "tokenPath": "color/border/subtle",
         "cssVar": "--color-border-subtle",
         "alias": "color/neutral/200",
         "hex": "#E4E6EA",
@@ -1245,7 +1245,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#2C333A"
       },
       {
-        "tokenPath": "colors/border/brand",
+        "tokenPath": "color/border/brand",
         "cssVar": "--color-border-brand",
         "alias": "color/primary/400",
         "hex": "#523EB9",
@@ -1253,7 +1253,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#7868CD"
       },
       {
-        "tokenPath": "colors/border/focus",
+        "tokenPath": "color/border/focus",
         "cssVar": "--color-border-focus",
         "alias": "color/primary/300",
         "hex": "#7868CD",
@@ -1261,7 +1261,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#A296DC"
       },
       {
-        "tokenPath": "colors/border/disabled",
+        "tokenPath": "color/border/disabled",
         "cssVar": "--color-border-disabled",
         "alias": "color/neutral/600",
         "hex": "#6A7285",
@@ -1269,7 +1269,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#949BAA"
       },
       {
-        "tokenPath": "colors/border/disabled-subtle",
+        "tokenPath": "color/border/disabled-subtle",
         "cssVar": "--color-border-disabled-subtle",
         "alias": "color/neutral/300",
         "hex": "#DADCE1",
@@ -1277,7 +1277,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#464C59"
       },
       {
-        "tokenPath": "colors/border/inverse",
+        "tokenPath": "color/border/inverse",
         "cssVar": "--color-border-inverse",
         "alias": "color/shades/0",
         "hex": "#FFFFFF",
@@ -1286,7 +1286,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "bordered": true
       },
       {
-        "tokenPath": "colors/border/success",
+        "tokenPath": "color/border/success",
         "cssVar": "--color-border-success",
         "alias": "color/success/500",
         "hex": "#87B531",
@@ -1294,7 +1294,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#A1CF4C"
       },
       {
-        "tokenPath": "colors/border/warning",
+        "tokenPath": "color/border/warning",
         "cssVar": "--color-border-warning",
         "alias": "color/warning/500",
         "hex": "#E67E23",
@@ -1302,7 +1302,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#EB974D"
       },
       {
-        "tokenPath": "colors/border/error",
+        "tokenPath": "color/border/error",
         "cssVar": "--color-border-error",
         "alias": "color/error/500",
         "hex": "#DC264B",
@@ -1316,7 +1316,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
     "title": "Action",
     "tokens": [
       {
-        "tokenPath": "colors/action/primary",
+        "tokenPath": "color/action/primary",
         "cssVar": "--color-action-primary",
         "alias": "color/primary/400",
         "hex": "#523EB9",
@@ -1324,7 +1324,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#7868CD"
       },
       {
-        "tokenPath": "colors/action/primary-hover",
+        "tokenPath": "color/action/primary-hover",
         "cssVar": "--color-action-primary-hover",
         "alias": "color/primary/600",
         "hex": "#312570",
@@ -1332,7 +1332,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#312570"
       },
       {
-        "tokenPath": "colors/action/primary - hover - subtle",
+        "tokenPath": "color/action/primary-hover-subtle",
         "cssVar": "--color-action-primary-hover-subtle",
         "alias": "color/primary/100",
         "hex": "#CBC5EC",
@@ -1340,7 +1340,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#EFEEF9"
       },
       {
-        "tokenPath": "colors/action/primary-pressed",
+        "tokenPath": "color/action/primary-pressed",
         "cssVar": "--color-action-primary-pressed",
         "alias": "color/primary/700",
         "hex": "#261C55",
@@ -1348,7 +1348,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#3D2E8A"
       },
       {
-        "tokenPath": "colors/action/primary - pressed - subtle",
+        "tokenPath": "color/action/primary-pressed-subtle",
         "cssVar": "--color-action-primary-pressed-subtle",
         "alias": "color/primary/300",
         "hex": "#7868CD",
@@ -1356,7 +1356,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#A296DC"
       },
       {
-        "tokenPath": "colors/action/secondary",
+        "tokenPath": "color/action/secondary",
         "cssVar": "--color-action-secondary",
         "alias": "color/secondary/500",
         "hex": "#92278F",
@@ -1364,7 +1364,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#D258CF"
       },
       {
-        "tokenPath": "colors/action/secondary-hover",
+        "tokenPath": "color/action/secondary-hover",
         "cssVar": "--color-action-secondary-hover",
         "alias": "color/secondary/600",
         "hex": "#6D1D6B",
@@ -1372,7 +1372,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#DD7FDA"
       },
       {
-        "tokenPath": "colors/action/secondary-pressed",
+        "tokenPath": "color/action/secondary-pressed",
         "cssVar": "--color-action-secondary-pressed",
         "alias": "color/secondary/700",
         "hex": "#491447",
@@ -1380,7 +1380,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#E7A5E5"
       },
       {
-        "tokenPath": "colors/action/success",
+        "tokenPath": "color/action/success",
         "cssVar": "--color-action-success",
         "alias": "color/success/500",
         "hex": "#87B531",
@@ -1388,7 +1388,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#435B18"
       },
       {
-        "tokenPath": "colors/action/success-hover",
+        "tokenPath": "color/action/success-hover",
         "cssVar": "--color-action-success-hover",
         "alias": "color/success/600",
         "hex": "#658825",
@@ -1396,7 +1396,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#A1CF4C"
       },
       {
-        "tokenPath": "colors/action/success-pressed",
+        "tokenPath": "color/action/success-pressed",
         "cssVar": "--color-action-success-pressed",
         "alias": "color/success/700",
         "hex": "#435B18",
@@ -1404,7 +1404,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#CCE59F"
       },
       {
-        "tokenPath": "colors/action/error",
+        "tokenPath": "color/action/error",
         "cssVar": "--color-action-error",
         "alias": "color/error/500",
         "hex": "#DC264B",
@@ -1412,7 +1412,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#8B162E"
       },
       {
-        "tokenPath": "colors/action/error-hover",
+        "tokenPath": "color/action/error-hover",
         "cssVar": "--color-action-error-hover",
         "alias": "color/error/600",
         "hex": "#C21F40",
@@ -1420,7 +1420,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#EA7D93"
       },
       {
-        "tokenPath": "colors/action/error-pressed",
+        "tokenPath": "color/action/error-pressed",
         "cssVar": "--color-action-error-pressed",
         "alias": "color/error/700",
         "hex": "#8B162E",
@@ -1428,7 +1428,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#F5BEC9"
       },
       {
-        "tokenPath": "colors/action/warning",
+        "tokenPath": "color/action/warning",
         "cssVar": "--color-action-warning",
         "alias": "color/warning/500",
         "hex": "#E67E23",
@@ -1436,7 +1436,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#934E11"
       },
       {
-        "tokenPath": "colors/action/warning-hover",
+        "tokenPath": "color/action/warning-hover",
         "cssVar": "--color-action-warning-hover",
         "alias": "color/warning/600",
         "hex": "#C16616",
@@ -1444,7 +1444,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#EB974D"
       },
       {
-        "tokenPath": "colors/action/warning-pressed",
+        "tokenPath": "color/action/warning-pressed",
         "cssVar": "--color-action-warning-pressed",
         "alias": "color/warning/700",
         "hex": "#934E11",
@@ -1452,31 +1452,31 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#F4C8A1"
       },
       {
-        "tokenPath": "colors/action/warning 2",
+        "tokenPath": "color/action/warning-2",
         "cssVar": "--color-action-warning-2",
-        "alias": "color/warning 2/500",
+        "alias": "color/warning-2/500",
         "hex": "#FFBE0B",
-        "darkAlias": "color/warning 2/700",
+        "darkAlias": "color/warning-2/700",
         "darkHex": "#C89200"
       },
       {
-        "tokenPath": "colors/action/warning 2-hover",
+        "tokenPath": "color/action/warning-2-hover",
         "cssVar": "--color-action-warning-2-hover",
-        "alias": "color/warning 2/600",
+        "alias": "color/warning-2/600",
         "hex": "#C89200",
-        "darkAlias": "color/warning 2/500",
+        "darkAlias": "color/warning-2/500",
         "darkHex": "#FFBE0B"
       },
       {
-        "tokenPath": "colors/action/warning 2-pressed",
+        "tokenPath": "color/action/warning-2-pressed",
         "cssVar": "--color-action-warning-2-pressed",
-        "alias": "color/warning 2/700",
+        "alias": "color/warning-2/700",
         "hex": "#C89200",
-        "darkAlias": "color/warning 2/200",
+        "darkAlias": "color/warning-2/200",
         "darkHex": "#FFE8AA"
       },
       {
-        "tokenPath": "colors/action/disabled",
+        "tokenPath": "color/action/disabled",
         "cssVar": "--color-action-disabled",
         "alias": "color/neutral/600",
         "hex": "#6A7285",
@@ -1484,7 +1484,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#444E59"
       },
       {
-        "tokenPath": "colors/action/disabled-button",
+        "tokenPath": "color/action/disabled-button",
         "cssVar": "--color-action-disabled-button",
         "alias": "color/neutral/200",
         "hex": "#E4E6EA",
@@ -1492,7 +1492,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#2C333A"
       },
       {
-        "tokenPath": "colors/action/icon",
+        "tokenPath": "color/action/icon",
         "cssVar": "--color-action-icon",
         "alias": "color/neutral/900",
         "hex": "#121316",
@@ -1506,7 +1506,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
     "title": "Status",
     "tokens": [
       {
-        "tokenPath": "colors/status/success",
+        "tokenPath": "color/status/success",
         "cssVar": "--color-status-success",
         "alias": "color/success/500",
         "hex": "#87B531",
@@ -1514,7 +1514,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#A1CF4C"
       },
       {
-        "tokenPath": "colors/status/success-subtle",
+        "tokenPath": "color/status/success-subtle",
         "cssVar": "--color-status-success-subtle",
         "alias": "color/success/50",
         "hex": "#F8FBF1",
@@ -1522,7 +1522,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#111706"
       },
       {
-        "tokenPath": "colors/status/warning",
+        "tokenPath": "color/status/warning",
         "cssVar": "--color-status-warning",
         "alias": "color/warning/500",
         "hex": "#E67E23",
@@ -1530,7 +1530,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#EB974D"
       },
       {
-        "tokenPath": "colors/status/warning-subtle",
+        "tokenPath": "color/status/warning-subtle",
         "cssVar": "--color-status-warning-subtle",
         "alias": "color/warning/50",
         "hex": "#FDF3EA",
@@ -1538,7 +1538,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#391E06"
       },
       {
-        "tokenPath": "colors/status/error",
+        "tokenPath": "color/status/error",
         "cssVar": "--color-status-error",
         "alias": "color/error/500",
         "hex": "#DC264B",
@@ -1546,7 +1546,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#EA7D93"
       },
       {
-        "tokenPath": "colors/status/error-subtle",
+        "tokenPath": "color/status/error-subtle",
         "cssVar": "--color-status-error-subtle",
         "alias": "color/error/50",
         "hex": "#FDF4F6",
@@ -1554,7 +1554,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#380912"
       },
       {
-        "tokenPath": "colors/status/info",
+        "tokenPath": "color/status/info",
         "cssVar": "--color-status-info",
         "alias": "color/blue/500",
         "hex": "#0672A3",
@@ -1562,7 +1562,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#089DE1"
       },
       {
-        "tokenPath": "colors/status/info-subtle",
+        "tokenPath": "color/status/info-subtle",
         "cssVar": "--color-status-info-subtle",
         "alias": "color/blue/50",
         "hex": "#EAF8FE",
@@ -1576,7 +1576,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
     "title": "Icon",
     "tokens": [
       {
-        "tokenPath": "colors/icon/primary",
+        "tokenPath": "color/icon/primary",
         "cssVar": "--color-icon-primary",
         "alias": "color/neutral/800",
         "hex": "#23262C",
@@ -1585,7 +1585,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkBordered": true
       },
       {
-        "tokenPath": "colors/icon/secondary",
+        "tokenPath": "color/icon/secondary",
         "cssVar": "--color-icon-secondary",
         "alias": "color/neutral/600",
         "hex": "#6A7285",
@@ -1593,7 +1593,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#CFD2D9"
       },
       {
-        "tokenPath": "colors/icon/disabled",
+        "tokenPath": "color/icon/disabled",
         "cssVar": "--color-icon-disabled",
         "alias": "color/neutral/500",
         "hex": "#949BAA",
@@ -1601,7 +1601,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#596773"
       },
       {
-        "tokenPath": "colors/icon/hover",
+        "tokenPath": "color/icon/hover",
         "cssVar": "--color-icon-hover",
         "alias": "color/primary/50",
         "hex": "#EFEEF9",
@@ -1609,7 +1609,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#261C55"
       },
       {
-        "tokenPath": "colors/icon/brand",
+        "tokenPath": "color/icon/brand",
         "cssVar": "--color-icon-brand",
         "alias": "color/primary/400",
         "hex": "#523EB9",
@@ -1617,7 +1617,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "darkHex": "#7868CD"
       },
       {
-        "tokenPath": "colors/icon/inverse",
+        "tokenPath": "color/icon/inverse",
         "cssVar": "--color-icon-inverse",
         "alias": "color/shades/0",
         "hex": "#FFFFFF",
@@ -1626,7 +1626,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
         "bordered": true
       },
       {
-        "tokenPath": "colors/icon/remove",
+        "tokenPath": "color/icon/remove",
         "cssVar": "--color-icon-remove",
         "alias": "color/error/500",
         "hex": "#DC264B",
@@ -1636,148 +1636,148 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
     ]
   },
   {
-    "id": "badges & inline messages",
+    "id": "badges-and-inline-messages",
     "title": "Badges & inline messages",
     "tokens": [
       {
-        "tokenPath": "colors/badges & inline messages/purple-fill",
-        "cssVar": "--color-badges-inline-messages-purple-fill",
+        "tokenPath": "color/badges-and-inline-messages/purple-fill",
+        "cssVar": "--color-badges-and-inline-messages-purple-fill",
         "alias": "color/primary/50",
         "hex": "#EFEEF9",
         "darkAlias": "color/primary/800",
         "darkHex": "#1A143B"
       },
       {
-        "tokenPath": "colors/badges & inline messages/purple-border",
-        "cssVar": "--color-badges-inline-messages-purple-border",
+        "tokenPath": "color/badges-and-inline-messages/purple-border",
+        "cssVar": "--color-badges-and-inline-messages-purple-border",
         "alias": "color/primary/400",
         "hex": "#523EB9",
         "darkAlias": "color/primary/200",
         "darkHex": "#A296DC"
       },
       {
-        "tokenPath": "colors/badges & inline messages/orange-fill",
-        "cssVar": "--color-badges-inline-messages-orange-fill",
+        "tokenPath": "color/badges-and-inline-messages/orange-fill",
+        "cssVar": "--color-badges-and-inline-messages-orange-fill",
         "alias": "color/warning/50",
         "hex": "#FDF3EA",
         "darkAlias": "color/warning/800",
         "darkHex": "#66360C"
       },
       {
-        "tokenPath": "colors/badges & inline messages/orange-border",
-        "cssVar": "--color-badges-inline-messages-orange-border",
+        "tokenPath": "color/badges-and-inline-messages/orange-border",
+        "cssVar": "--color-badges-and-inline-messages-orange-border",
         "alias": "color/warning/500",
         "hex": "#E67E23",
         "darkAlias": "color/warning/200",
         "darkHex": "#F4C8A1"
       },
       {
-        "tokenPath": "colors/badges & inline messages/green-fill",
-        "cssVar": "--color-badges-inline-messages-green-fill",
+        "tokenPath": "color/badges-and-inline-messages/green-fill",
+        "cssVar": "--color-badges-and-inline-messages-green-fill",
         "alias": "color/success/50",
         "hex": "#F8FBF1",
         "darkAlias": "color/success/800",
         "darkHex": "#222D0C"
       },
       {
-        "tokenPath": "colors/badges & inline messages/green-border",
-        "cssVar": "--color-badges-inline-messages-green-border",
+        "tokenPath": "color/badges-and-inline-messages/green-border",
+        "cssVar": "--color-badges-and-inline-messages-green-border",
         "alias": "color/success/500",
         "hex": "#87B531",
         "darkAlias": "color/success/200",
         "darkHex": "#CCE59F"
       },
       {
-        "tokenPath": "colors/badges & inline messages/gray-fill",
-        "cssVar": "--color-badges-inline-messages-gray-fill",
+        "tokenPath": "color/badges-and-inline-messages/gray-fill",
+        "cssVar": "--color-badges-and-inline-messages-gray-fill",
         "alias": "color/neutral/200",
         "hex": "#E4E6EA",
         "darkAlias": "color/neutral/800",
         "darkHex": "#23262C"
       },
       {
-        "tokenPath": "colors/badges & inline messages/gray-border",
-        "cssVar": "--color-badges-inline-messages-gray-border",
+        "tokenPath": "color/badges-and-inline-messages/gray-border",
+        "cssVar": "--color-badges-and-inline-messages-gray-border",
         "alias": "color/neutral/700",
         "hex": "#464C59",
         "darkAlias": "color/neutral/300",
         "darkHex": "#DADCE1"
       },
       {
-        "tokenPath": "colors/badges & inline messages/blue-fill",
-        "cssVar": "--color-badges-inline-messages-blue-fill",
+        "tokenPath": "color/badges-and-inline-messages/blue-fill",
+        "cssVar": "--color-badges-and-inline-messages-blue-fill",
         "alias": "color/blue/50",
         "hex": "#EAF8FE",
         "darkAlias": "color/blue/800",
         "darkHex": "#021C29"
       },
       {
-        "tokenPath": "colors/badges & inline messages/blue-border",
-        "cssVar": "--color-badges-inline-messages-blue-border",
+        "tokenPath": "color/badges-and-inline-messages/blue-border",
+        "cssVar": "--color-badges-and-inline-messages-blue-border",
         "alias": "color/blue/400",
         "hex": "#089DE1",
         "darkAlias": "color/blue/200",
         "darkHex": "#6FCEFA"
       },
       {
-        "tokenPath": "colors/badges & inline messages/yellow-fill",
-        "cssVar": "--color-badges-inline-messages-yellow-fill",
-        "alias": "color/warning 2/50",
+        "tokenPath": "color/badges-and-inline-messages/yellow-fill",
+        "cssVar": "--color-badges-and-inline-messages-yellow-fill",
+        "alias": "color/warning-2/50",
         "hex": "#FFFCF3",
-        "darkAlias": "color/warning 2/800",
+        "darkAlias": "color/warning-2/800",
         "darkHex": "#856200"
       },
       {
-        "tokenPath": "colors/badges & inline messages/yellow-border",
-        "cssVar": "--color-badges-inline-messages-yellow-border",
-        "alias": "color/warning 2/500",
+        "tokenPath": "color/badges-and-inline-messages/yellow-border",
+        "cssVar": "--color-badges-and-inline-messages-yellow-border",
+        "alias": "color/warning-2/500",
         "hex": "#FFBE0B",
-        "darkAlias": "color/warning 2/200",
+        "darkAlias": "color/warning-2/200",
         "darkHex": "#FFE8AA"
       },
       {
-        "tokenPath": "colors/badges & inline messages/pink-fill",
-        "cssVar": "--color-badges-inline-messages-pink-fill",
+        "tokenPath": "color/badges-and-inline-messages/pink-fill",
+        "cssVar": "--color-badges-and-inline-messages-pink-fill",
         "alias": "color/secondary/50",
         "hex": "#FCF2FB",
         "darkAlias": "color/secondary/800",
         "darkHex": "#250A24"
       },
       {
-        "tokenPath": "colors/badges & inline messages/pink-border",
-        "cssVar": "--color-badges-inline-messages-pink-border",
+        "tokenPath": "color/badges-and-inline-messages/pink-border",
+        "cssVar": "--color-badges-and-inline-messages-pink-border",
         "alias": "color/secondary/500",
         "hex": "#92278F",
         "darkAlias": "color/secondary/200",
         "darkHex": "#E7A5E5"
       },
       {
-        "tokenPath": "colors/badges & inline messages/teal-fill",
-        "cssVar": "--color-badges-inline-messages-teal-fill",
+        "tokenPath": "color/badges-and-inline-messages/teal-fill",
+        "cssVar": "--color-badges-and-inline-messages-teal-fill",
         "alias": "color/teal/50",
         "hex": "#F0FBFC",
         "darkAlias": "color/teal/800",
         "darkHex": "#092B2E"
       },
       {
-        "tokenPath": "colors/badges & inline messages/teal-border",
-        "cssVar": "--color-badges-inline-messages-teal-border",
+        "tokenPath": "color/badges-and-inline-messages/teal-border",
+        "cssVar": "--color-badges-and-inline-messages-teal-border",
         "alias": "color/teal/500",
         "hex": "#22ADB6",
         "darkAlias": "color/teal/200",
         "darkHex": "#93E5EB"
       },
       {
-        "tokenPath": "colors/badges & inline messages/red-fill",
-        "cssVar": "--color-badges-inline-messages-red-fill",
+        "tokenPath": "color/badges-and-inline-messages/red-fill",
+        "cssVar": "--color-badges-and-inline-messages-red-fill",
         "alias": "color/error/50",
         "hex": "#FDF4F6",
         "darkAlias": "color/error/800",
         "darkHex": "#530D1C"
       },
       {
-        "tokenPath": "colors/badges & inline messages/red-border",
-        "cssVar": "--color-badges-inline-messages-red-border",
+        "tokenPath": "color/badges-and-inline-messages/red-border",
+        "cssVar": "--color-badges-and-inline-messages-red-border",
         "alias": "color/error/500",
         "hex": "#DC264B",
         "darkAlias": "color/error/200",
@@ -1790,36 +1790,36 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
     "title": "Input",
     "tokens": [
       {
-        "tokenPath": "colors/input/focused",
+        "tokenPath": "color/input/placeholder",
+        "cssVar": "--color-input-placeholder",
+        "alias": "color/palette/input/placeholder",
+        "hex": "#BCBCCA",
+        "darkAlias": "color/palette/input/placeholder",
+        "darkHex": "#BCBCCA"
+      },
+      {
+        "tokenPath": "color/input/value",
+        "cssVar": "--color-input-value",
+        "alias": "color/palette/input/value",
+        "hex": "#22222B",
+        "darkAlias": "color/palette/input/value",
+        "darkHex": "#22222B"
+      },
+      {
+        "tokenPath": "color/input/error",
+        "cssVar": "--color-input-error",
+        "alias": "color/palette/input/error",
+        "hex": "#EF4444",
+        "darkAlias": "color/palette/input/error",
+        "darkHex": "#EF4444"
+      },
+      {
+        "tokenPath": "color/input/focused",
         "cssVar": "--color-input-focused",
         "alias": "color/primary/50",
         "hex": "#EFEEF9",
         "darkAlias": "color/primary/800",
         "darkHex": "#1A143B"
-      },
-      {
-        "tokenPath": "colors/input/placeholder",
-        "cssVar": "--color-input-placeholder",
-        "alias": "color/input/placeholder",
-        "hex": "#BCBCCA",
-        "darkAlias": "color/input/placeholder",
-        "darkHex": "#BCBCCA"
-      },
-      {
-        "tokenPath": "colors/input/value",
-        "cssVar": "--color-input-value",
-        "alias": "color/input/value",
-        "hex": "#22222B",
-        "darkAlias": "color/input/value",
-        "darkHex": "#22222B"
-      },
-      {
-        "tokenPath": "colors/input/error",
-        "cssVar": "--color-input-error",
-        "alias": "color/input/error",
-        "hex": "#EF4444",
-        "darkAlias": "color/input/error",
-        "darkHex": "#EF4444"
       }
     ]
   },
@@ -1828,7 +1828,7 @@ export const COLOR_SEMANTIC_GROUPS: SemanticTokenGroup[] = [
     "title": "Progress",
     "tokens": [
       {
-        "tokenPath": "colors/progress/foreground",
+        "tokenPath": "color/progress/foreground",
         "cssVar": "--color-progress-foreground",
         "alias": "color/neutral/50",
         "hex": "#FAFAFB",

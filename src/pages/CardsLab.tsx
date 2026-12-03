@@ -69,13 +69,13 @@ function CardsChangelog() {
           </li>
           <li>
             Footer no longer uses the soft purple strip - Status row is{' '}
-            <code className="text-[var(--color-text-primary)]">colors/surface/primary</code> like the card body
+            <code className="text-[var(--color-text-primary)]">color/surface/primary</code> like the card body
             (Figma Status frame).
           </li>
           <li>
             Description tag switched from solid purple/white pill to{' '}
             <code className="text-[var(--color-text-primary)]">Badge</code> purple pill (
-            <code className="text-[var(--color-text-primary)]">colors/badges/purple-fill</code> /{' '}
+            <code className="text-[var(--color-text-primary)]">color/badges-and-inline-messages/purple-fill</code> /{' '}
             <code className="text-[var(--color-text-primary)]">purple-border</code>).
           </li>
           <li>
@@ -215,7 +215,7 @@ export function CardsLab() {
           </li>
           <li>
             Badge: <code className="text-[var(--color-text-primary)]">--badge-purple-*</code> (Figma{' '}
-            <code className="text-[var(--color-text-primary)]">colors/badges/purple-*</code>).
+            <code className="text-[var(--color-text-primary)]">color/badges-and-inline-messages/purple-*</code>).
           </li>
         </ul>
       }

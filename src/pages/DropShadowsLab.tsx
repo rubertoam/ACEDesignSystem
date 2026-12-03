@@ -9,12 +9,13 @@ type ShadowRow = {
 }
 
 const SHADOW_ROWS: ShadowRow[] = [
-  { title: 'Shadow (None)', spec: 'Blur: 0, Y: 0, A: 0%', cssVar: '--shadow-none' },
-  { title: 'Shadow (XS)', spec: 'Blur: 8, Y: 4, A: 10%', cssVar: '--shadow-xs' },
-  { title: 'Shadow (SM)', spec: 'Blur: 12, Y: 6, A: 10%', cssVar: '--shadow-sm' },
-  { title: 'Shadow (MD)', spec: 'Blur: 16, Y: 8, A: 10%', cssVar: '--shadow-md' },
-  { title: 'Shadow (LG)', spec: 'Blur: 20, Y: 10, A: 10%', cssVar: '--shadow-lg' },
-  { title: 'Shadow (XL)', spec: 'Blur: 24, Y: 12, A: 10%', cssVar: '--shadow-xl' },
+  { title: 'Shadow (None)', spec: 'No elevation', cssVar: '--shadow-none' },
+  { title: 'Toggle knob', spec: 'X: 0, Y: 1, Blur: 2, Spread: 0, #23262C / 12%', cssVar: '--shadow-toggle-knob' },
+  { title: 'Shadow (XS)', spec: 'X: 0, Y: 4, Blur: 8, Spread: 0, #000 / 10%', cssVar: '--shadow-xs' },
+  { title: 'Shadow (SM)', spec: 'X: 0, Y: 6, Blur: 12, Spread: 0, #000 / 10%', cssVar: '--shadow-sm' },
+  { title: 'Shadow (MD)', spec: 'X: 0, Y: 8, Blur: 16, Spread: 0, #000 / 10%', cssVar: '--shadow-md' },
+  { title: 'Shadow (LG)', spec: 'X: 0, Y: 10, Blur: 20, Spread: 0, #000 / 10%', cssVar: '--shadow-lg' },
+  { title: 'Shadow (XL)', spec: 'X: 0, Y: 12, Blur: 24, Spread: 0, #000 / 10%', cssVar: '--shadow-xl' },
 ]
 
 function ShadowDemoCard({ cssVar }: { cssVar: string }) {
@@ -32,7 +33,7 @@ export function DropShadowsLab() {
     <ComponentLabPage
       qa={dropShadowsLabQa}
       title="Shadows"
-      description="Figma Shadow (XS…XL) elevation tokens for single-layer drop shadows. Add via box-shadow using the --shadow-* variables in variables.css. Use the lab Theme control (top bar) for light vs dark surfaces."
+      description="Figma Shadows collection (toggle knob and XS…XL). Each level is a single-layer box-shadow composed from shadow/{level}/{x,y,blur,spread,color} in color-tokens.css. The same values apply in light and dark."
       examples={
         <div className="space-y-8">
           {SHADOW_ROWS.map((row) => (
@@ -60,9 +61,11 @@ export function DropShadowsLab() {
       variables={
         <ul className="m-0 list-disc space-y-2 pl-5 leading-relaxed text-[var(--color-text-muted)]">
           <li>
-            <code className="text-[var(--color-text-primary)]">--shadow-none</code> through{' '}
-            <code className="text-[var(--color-text-primary)]">--shadow-xl</code> - defined in{' '}
-            <code className="text-[var(--color-text-primary)]">src/styles/variables.css</code>; dark theme bumps alpha for legibility on dark surfaces.
+            <code className="text-[var(--color-text-primary)]">--shadow-toggle-knob</code> and{' '}
+            <code className="text-[var(--color-text-primary)]">--shadow-xs</code> through{' '}
+            <code className="text-[var(--color-text-primary)]">--shadow-xl</code> are generated from{' '}
+            <code className="text-[var(--color-text-primary)]">tokens/figma/Shadows/Default.tokens.json</code>.{' '}
+            <code className="text-[var(--color-text-primary)]">--shadow-none</code> stays a local none value.
           </li>
           <li>
             Lab shell <code className="text-[var(--color-text-primary)]">--lab-shadow-sm</code> is separate (lighter chrome); prefer Figma <code className="text-[var(--color-text-primary)]">--shadow-*</code> tokens for product elevation.

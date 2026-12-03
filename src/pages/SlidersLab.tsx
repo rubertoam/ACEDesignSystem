@@ -188,10 +188,10 @@ export function SlidersLab() {
         <ul className="m-0 list-disc space-y-2 pl-5 text-[var(--screening-text-muted)]">
           <li>
             Inactive track: <code className="text-[var(--screening-text-primary)]">--slider-track-inactive</code>{' '}
-            → <code className="text-[var(--screening-text-primary)]">colors/bg/brand-hover</code> →{' '}
+            → <code className="text-[var(--screening-text-primary)]">color/bg/brand-hover</code> →{' '}
             <code className="text-[var(--screening-text-primary)]">--color-bg-brand-hover</code>; range / handle{' '}
             <code className="text-[var(--screening-text-primary)]">--slider-range</code> →{' '}
-            <code className="text-[var(--screening-text-primary)]">colors/action/primary</code> →{' '}
+            <code className="text-[var(--screening-text-primary)]">color/action/primary</code> →{' '}
             <code className="text-[var(--screening-text-primary)]">--color-action-primary</code>.
           </li>
           <li>

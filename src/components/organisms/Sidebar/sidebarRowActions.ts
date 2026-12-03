@@ -5,8 +5,8 @@ const motionReduce = 'motion-reduce:transition-none motion-reduce:duration-0'
 
 /**
  * Iconography “No border stroke” (Figma Iconography · NoBorder).
- * Rest: transparent + transparent border (avoids layout shift); icon colors/text/primary.
- * Hover: fill + border colors/icon/hover; icon colors/icon/primary. Radius md.
+ * Rest: transparent + transparent border (avoids layout shift); icon color/text/primary.
+ * Hover: fill + border color/icon/hover; icon color/icon/primary. Radius md.
  */
 export const sidebarIconButtonClass = cn(
   'relative z-[1] inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-[var(--radius-md)]',
@@ -23,8 +23,8 @@ export const sidebarIconButtonClass = cn(
 
 /**
  * Iconography “Border stroke” (Figma Iconography · Border).
- * Rest: colors/icon/inverse + colors/border/default + colors/icon/primary.
- * Hover: same border; fill colors/icon/hover. Radius md.
+ * Rest: color/icon/inverse + color/border/default + color/icon/primary.
+ * Hover: same border; fill color/icon/hover. Radius md.
  */
 export const sidebarIconButtonBorderedClass = cn(
   'relative z-[1] inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-[var(--radius-md)] border border-solid',

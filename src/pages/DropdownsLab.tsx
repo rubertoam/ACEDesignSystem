@@ -84,14 +84,14 @@ function DropdownsChangelog() {
         <ul className="m-0 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[var(--color-text-muted)]">
           <li>
             Secondary Active / FilterChip Selected →{' '}
-            <code className="text-[var(--color-text-primary)]">colors/bg/brand-subtle</code> +{' '}
-            <code className="text-[var(--color-text-primary)]">colors/text/primary</code> +{' '}
-            <code className="text-[var(--color-text-primary)]">colors/action/icon</code> (no longer solid brand +
+            <code className="text-[var(--color-text-primary)]">color/bg/brand-subtle</code> +{' '}
+            <code className="text-[var(--color-text-primary)]">color/text/primary</code> +{' '}
+            <code className="text-[var(--color-text-primary)]">color/action/icon</code> (no longer solid brand +
             inverse).
           </li>
           <li>
             Select All / Reset actions →{' '}
-            <code className="text-[var(--color-text-primary)]">colors/text/brand</code> (
+            <code className="text-[var(--color-text-primary)]">color/text/brand</code> (
             <code className="text-[var(--color-text-primary)]">--dropdown-menu-action</code>).
           </li>
           <li>
@@ -596,12 +596,12 @@ export function DropdownsLab() {
           <p className="m-0 leading-relaxed text-[var(--color-text-muted)]">
             Tokens (Figma set <code className="text-[var(--color-text-primary)]">2277:136</code> / Menus{' '}
             <code className="text-[var(--color-text-primary)]">5318:1634</code>): Primary open →{' '}
-            <code className="text-[var(--color-text-primary)]">colors/border/brand</code> +{' '}
-            <code className="text-[var(--color-text-primary)]">colors/bg/brand-hover</code>; Secondary / FilterChip
-            active → <code className="text-[var(--color-text-primary)]">colors/bg/brand-subtle</code> +{' '}
-            <code className="text-[var(--color-text-primary)]">colors/text/primary</code> +{' '}
-            <code className="text-[var(--color-text-primary)]">colors/action/icon</code>; menu actions →{' '}
-            <code className="text-[var(--color-text-primary)]">colors/text/brand</code>; type →{' '}
+            <code className="text-[var(--color-text-primary)]">color/border/brand</code> +{' '}
+            <code className="text-[var(--color-text-primary)]">color/bg/brand-hover</code>; Secondary / FilterChip
+            active → <code className="text-[var(--color-text-primary)]">color/bg/brand-subtle</code> +{' '}
+            <code className="text-[var(--color-text-primary)]">color/text/primary</code> +{' '}
+            <code className="text-[var(--color-text-primary)]">color/action/icon</code>; menu actions →{' '}
+            <code className="text-[var(--color-text-primary)]">color/text/brand</code>; type →{' '}
             <code className="text-[var(--color-text-primary)]">typography/body/body-secondary</code> on triggers,{' '}
             <code className="text-[var(--color-text-primary)]">body-main</code> on menu items.
           </p>

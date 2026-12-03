@@ -71,11 +71,11 @@ border-color: var(--color-border-default);`}</ComponentLabCode>
             <strong className="text-[var(--screening-text-primary)]">Semantic Tokens</strong> mirror Figma’s
             Semantic collection with the same{' '}
             <strong className="text-[var(--screening-text-primary)]">Name · Light · Dark</strong> columns (
-            <code className="text-[var(--screening-text-primary)]">colors/bg/*</code>,{' '}
-            <code className="text-[var(--screening-text-primary)]">colors/surface/*</code>,{' '}
-            <code className="text-[var(--screening-text-primary)]">colors/badges &amp; inline messages/*</code>,{' '}
-            <code className="text-[var(--screening-text-primary)]">colors/input/*</code>,{' '}
-            <code className="text-[var(--screening-text-primary)]">colors/progress/*</code>, …). Runtime theme
+            <code className="text-[var(--screening-text-primary)]">color/bg/*</code>,{' '}
+            <code className="text-[var(--screening-text-primary)]">color/surface/*</code>,{' '}
+            <code className="text-[var(--screening-text-primary)]">color/badges-and-inline-messages/*</code>,{' '}
+            <code className="text-[var(--screening-text-primary)]">color/input/*</code>,{' '}
+            <code className="text-[var(--screening-text-primary)]">color/progress/*</code>, …). Runtime theme
             switches via{' '}
             <code className="text-[var(--screening-text-primary)]">[data-theme=&apos;dark&apos;]</code>.
           </p>

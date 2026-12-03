@@ -164,13 +164,13 @@ const sectionHeaderClass = cn(
   '[font:var(--type-caption-bold)] [letter-spacing:var(--type-caption-bold-tracking)]',
 )
 
-/** Figma Select All / Deselect All - Footnote/Regular · colors/text/primary */
+/** Figma Select All / Deselect All - Footnote/Regular · color/text/primary */
 const sectionActionClass = cn(
   'text-[var(--dropdown-menu-action,var(--color-text-primary))] hover:underline',
   '[font:var(--type-footnote-regular)] [letter-spacing:var(--type-footnote-regular-tracking)]',
 )
 
-/** Figma Reset / Reset All - Caption/Regular · colors/text/primary */
+/** Figma Reset / Reset All - Caption/Regular · color/text/primary */
 const footerActionClass = cn(
   'text-[var(--dropdown-menu-action,var(--color-text-primary))] hover:underline',
   '[font:var(--type-caption-regular)] [letter-spacing:var(--type-caption-regular-tracking)]',
@@ -214,7 +214,7 @@ const assignmentCheckboxRow = cn(
   'group flex cursor-pointer select-none items-center gap-0 px-0 text-[var(--color-text-primary)]',
 )
 
-/** Brand pipe - Figma Menus hover / selected (colors/text/brand · 3px) */
+/** Brand pipe - Figma Menus hover / selected (color/text/brand · 3px) */
 function MenuRowPipe({ active }: { active?: boolean }) {
   return (
     <span

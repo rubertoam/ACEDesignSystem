@@ -122,7 +122,7 @@ export function InlineMessagesLab() {
             Tones - <code className="text-[var(--color-text-primary)]">--inline-message-*-bg/border/icon</code>{' '}
             map to{' '}
             <code className="text-[var(--color-text-primary)]">
-              colors/badges &amp; inline messages/&#123;red|green|purple|orange&#125;-*
+              color/badges-and-inline-messages/&#123;red|green|purple|orange&#125;-*
             </code>
           </li>
           <li>

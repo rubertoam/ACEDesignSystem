@@ -9,7 +9,7 @@ import { cn } from '../../lib/cn'
 import { MaterialSymbol } from '../molecules/Accordion/MaterialSymbol'
 
 export type ButtonVariant = 'primary' | 'secondary' | 'tertiary'
-/** Action token family for default / hover / pressed fills. Disabled always uses colors/action/disabled. */
+/** Action token family for default / hover / pressed fills. Disabled always uses color/action/disabled. */
 export type ButtonActionTone = 'primary' | 'secondary' | 'success' | 'error' | 'warning' | 'warning2'
 /** @deprecated Size is typography-driven (label typography + spacing/8 · spacing/12). Kept for API compatibility. */
 export type ButtonSize = 'sm' | 'md' | 'lg'

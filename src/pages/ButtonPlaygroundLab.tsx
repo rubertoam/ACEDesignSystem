@@ -146,14 +146,14 @@ function ButtonsChangelog() {
           </li>
           <li>
             Pressed fill uses{' '}
-            <code className="text-[var(--color-text-primary)]">colors/action/primary - pressed - subtle</code> →{' '}
+            <code className="text-[var(--color-text-primary)]">color/action/primary-pressed-subtle</code> →{' '}
             <code className="text-[var(--color-text-primary)]">--color-action-primary-pressed-subtle</code>; disabled
-            uses <code className="text-[var(--color-text-primary)]">colors/action/disabled</code> with{' '}
-            <code className="text-[var(--color-text-primary)]">colors/text/button label</code> (all variants solid).
+            uses <code className="text-[var(--color-text-primary)]">color/action/disabled</code> with{' '}
+            <code className="text-[var(--color-text-primary)]">color/text/button-label</code> (all variants solid).
           </li>
           <li>
             Secondary/tertiary default labels use{' '}
-            <code className="text-[var(--color-text-primary)]">colors/text/button label - alt</code>;{' '}
+            <code className="text-[var(--color-text-primary)]">color/text/button-label-alt</code>;{' '}
             <code className="text-[var(--color-text-primary)]">size</code> prop kept as a deprecated no-op shim.
           </li>
         </ul>

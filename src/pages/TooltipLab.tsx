@@ -113,7 +113,7 @@ export function TooltipLab() {
                 Transform origin uses{' '}
                 <code className="text-[var(--screening-text-primary)]">--radix-tooltip-content-transform-origin</code>.
                 Catalog entry: <code className="text-[var(--screening-text-primary)]">tooltip-enter-exit</code> on the
-                Animations lab.
+                Motion lab.
               </li>
             </ul>
           </section>

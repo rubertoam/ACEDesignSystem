@@ -61,9 +61,9 @@ These pieces are UI only. The host owns the actual filter logic.
 
 | State | Appearance |
 |-------|------------|
-| Rest | `colors/surface/primary` + `colors/border/default` |
-| Hover / pressed / selected | Transparent border, `colors/bg/brand-subtle`, `colors/text/primary`, icons `colors/action/icon` |
-| Clear icon at rest | `colors/icon/primary`; follows selected icon color on chip hover |
+| Rest | `color/surface/primary` + `color/border/default` |
+| Hover / pressed / selected | Transparent border, `color/bg/brand-subtle`, `color/text/primary`, icons `color/action/icon` |
+| Clear icon at rest | `color/icon/primary`; follows selected icon color on chip hover |
 | Search width | `--filter-search-width` (12.5rem) |
 
 ---

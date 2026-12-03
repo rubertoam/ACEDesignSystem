@@ -351,7 +351,7 @@ export function DialogModalLab() {
           <ul className="m-0 list-disc space-y-2 pl-5 text-[var(--color-text-muted)]">
             <li>
               Modal chrome - border{' '}
-              <code className="text-[var(--color-text-primary)]">colors/bg/secondary</code>, pad/gap{' '}
+              <code className="text-[var(--color-text-primary)]">color/bg/secondary</code>, pad/gap{' '}
               <code className="text-[var(--color-text-primary)]">spacing/24</code>, footer gap{' '}
               <code className="text-[var(--color-text-primary)]">spacing/12</code> via{' '}
               <code className="text-[var(--color-text-primary)]">--dialog-modal-*</code>.
@@ -360,7 +360,7 @@ export function DialogModalLab() {
               Inline strip -{' '}
               <code className="text-[var(--color-text-primary)]">DialogModalInlineMessage</code> /{' '}
               <code className="text-[var(--color-text-primary)]">--dialog-modal-inline-error-*</code> →{' '}
-              <code className="text-[var(--color-text-primary)]">colors/badges &amp; inline messages/red-fill</code> +{' '}
+              <code className="text-[var(--color-text-primary)]">color/badges-and-inline-messages/red-fill</code> +{' '}
               <code className="text-[var(--color-text-primary)]">red-border</code>.
             </li>
             <li>

@@ -2,8 +2,8 @@ import { cn } from '../../../lib/cn'
 
 /**
  * Iconography “Border stroke” (Figma Iconography · Border).
- * Rest: colors/icon/inverse + colors/border/default + colors/icon/primary.
- * Hover: same border; fill colors/icon/hover. Disabled: action/disabled-button + border/disabled-subtle.
+ * Rest: color/icon/inverse + color/border/default + color/icon/primary.
+ * Hover: same border; fill color/icon/hover. Disabled: action/disabled-button + border/disabled-subtle.
  */
 export const screeningToolbarIconButtonClass = cn(
   'inline-flex size-8 shrink-0 cursor-pointer items-center justify-center rounded-[var(--radius-md)] border border-solid',

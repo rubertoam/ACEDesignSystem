@@ -89,15 +89,15 @@ function InputsChangelog() {
           </li>
           <li>
             Focused fill uses{' '}
-            <code className="text-[var(--color-text-primary)]">colors/input/focused</code> →{' '}
+            <code className="text-[var(--color-text-primary)]">color/input/focused</code> →{' '}
             <code className="text-[var(--color-text-primary)]">--color-input-focused</code> (light{' '}
             <code className="text-[var(--color-text-primary)]">color/primary/50</code>, dark{' '}
             <code className="text-[var(--color-text-primary)]">color/primary/800</code>) instead of{' '}
-            <code className="text-[var(--color-text-primary)]">colors/bg/brand-hover</code>.
+            <code className="text-[var(--color-text-primary)]">color/bg/brand-hover</code>.
           </li>
           <li>
             Error helper uses{' '}
-            <code className="text-[var(--color-text-primary)]">colors/text/error message</code> →{' '}
+            <code className="text-[var(--color-text-primary)]">color/text/error-message</code> →{' '}
             <code className="text-[var(--color-text-primary)]">--color-text-error-message</code> and{' '}
             <code className="text-[var(--color-text-primary)]">typography/ui/footnote</code>.
           </li>
@@ -221,9 +221,9 @@ export function InputPlaygroundLab() {
             <code className="text-[var(--color-text-primary)]">--type-body-regular</code>) plus{' '}
             <code className="text-[var(--color-text-primary)]">spacing/8</code> padding — not fixed sm/md/lg
             heights. Focused fill binds to{' '}
-            <code className="text-[var(--color-text-primary)]">colors/input/focused</code> (
+            <code className="text-[var(--color-text-primary)]">color/input/focused</code> (
             <code className="text-[var(--color-text-primary)]">--color-input-focused</code>) with stroke{' '}
-            <code className="text-[var(--color-text-primary)]">colors/border/focus</code>. Pass{' '}
+            <code className="text-[var(--color-text-primary)]">color/border/focus</code>. Pass{' '}
             <code className="text-[var(--color-text-primary)]">error</code> /{' '}
             <code className="text-[var(--color-text-primary)]">errorMessage</code> for validation;{' '}
             <code className="text-[var(--color-text-primary)]">icon</code> toggles an optional search layer. Reserve{' '}
@@ -242,7 +242,7 @@ export function InputPlaygroundLab() {
           <li>
             Focus: <code className="text-[var(--color-text-primary)]">--color-border-focus</code>,{' '}
             <code className="text-[var(--color-text-primary)]">--color-input-focused</code> (
-            <code className="text-[var(--color-text-primary)]">colors/input/focused</code>).
+            <code className="text-[var(--color-text-primary)]">color/input/focused</code>).
           </li>
           <li>
             Geometry: the typography token drives field size — hug height from{' '}

@@ -142,7 +142,7 @@ function TogglesChangelog() {
           <li>
             Labels use Caption/Regular (
             <code className="text-[var(--color-text-primary)]">--type-caption-regular</code>) for Small and Large;
-            Descriptive YES/NO uses <code className="text-[var(--color-text-primary)]">colors/text/brand</code>.
+            Descriptive YES/NO uses <code className="text-[var(--color-text-primary)]">color/text/brand</code>.
           </li>
           <li>
             Dark theme toggle hex overrides removed; colors follow{' '}

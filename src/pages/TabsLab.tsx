@@ -164,9 +164,9 @@ import { TabCards } from '../components/atoms/Tabs/TabCards'
           <section className={labUsageSectionClass}>
             <h4 className="m-0 text-sm font-semibold text-[var(--color-text-primary)]">Tokens</h4>
             <p className="m-0 text-[var(--color-text-secondary)]">
-              Active label <code className="text-[var(--color-text-primary)]">colors/text/brand</code>, inactive{' '}
-              <code className="text-[var(--color-text-primary)]">colors/text/secondary</code>, horizontal indicator{' '}
-              <code className="text-[var(--color-text-primary)]">colors/bg/brand</code>, list gap{' '}
+              Active label <code className="text-[var(--color-text-primary)]">color/text/brand</code>, inactive{' '}
+              <code className="text-[var(--color-text-primary)]">color/text/secondary</code>, horizontal indicator{' '}
+              <code className="text-[var(--color-text-primary)]">color/bg/brand</code>, list gap{' '}
               <code className="text-[var(--color-text-primary)]">spacing/12</code> (Figma set{' '}
               <code className="text-[var(--color-text-primary)]">5190:1219</code>).
             </p>
@@ -179,11 +179,11 @@ import { TabCards } from '../components/atoms/Tabs/TabCards'
               <li>Subtitle - Caption Regular (12, optional)</li>
               <li>Description - Caption Regular (12)</li>
               <li>
-                States - default (<code className="text-[var(--color-text-primary)]">colors/surface/primary</code>{' '}
-                + <code className="text-[var(--color-text-primary)]">colors/border/default</code>), hover (
-                <code className="text-[var(--color-text-primary)]">colors/bg/brand-hover</code> →{' '}
+                States - default (<code className="text-[var(--color-text-primary)]">color/surface/primary</code>{' '}
+                + <code className="text-[var(--color-text-primary)]">color/border/default</code>), hover (
+                <code className="text-[var(--color-text-primary)]">color/bg/brand-hover</code> →{' '}
                 <code className="text-[var(--color-text-primary)]">--color-bg-brand-hover</code> + XL drop shadow),
-                selected (brand-hover fill + <code className="text-[var(--color-text-primary)]">colors/border/brand</code>{' '}
+                selected (brand-hover fill + <code className="text-[var(--color-text-primary)]">color/border/brand</code>{' '}
                 → <code className="text-[var(--color-text-primary)]">--color-border-brand</code>)
               </li>
             </ul>
@@ -205,18 +205,18 @@ import { TabCards } from '../components/atoms/Tabs/TabCards'
         <ul className="m-0 list-disc space-y-2 pl-5 text-[var(--color-text-secondary)]">
           <li>
             Standard - active{' '}
-            <code className="text-[var(--color-text-primary)]">colors/text/brand</code> →{' '}
+            <code className="text-[var(--color-text-primary)]">color/text/brand</code> →{' '}
             <code className="text-[var(--color-text-primary)]">--tabs-text-active</code>; inactive{' '}
-            <code className="text-[var(--color-text-primary)]">colors/text/secondary</code>; indicator{' '}
-            <code className="text-[var(--color-text-primary)]">colors/bg/brand</code>; gap{' '}
+            <code className="text-[var(--color-text-primary)]">color/text/secondary</code>; indicator{' '}
+            <code className="text-[var(--color-text-primary)]">color/bg/brand</code>; gap{' '}
             <code className="text-[var(--color-text-primary)]">spacing/12</code>
           </li>
           <li>
             Tab Card - radius{' '}
             <code className="text-[var(--color-text-primary)]">radius/md</code>, pad/gap{' '}
             <code className="text-[var(--color-text-primary)]">spacing/12</code>; hover/selected fill{' '}
-            <code className="text-[var(--color-text-primary)]">colors/bg/brand-hover</code>; selected stroke{' '}
-            <code className="text-[var(--color-text-primary)]">colors/border/brand</code>
+            <code className="text-[var(--color-text-primary)]">color/bg/brand-hover</code>; selected stroke{' '}
+            <code className="text-[var(--color-text-primary)]">color/border/brand</code>
           </li>
         </ul>
       }

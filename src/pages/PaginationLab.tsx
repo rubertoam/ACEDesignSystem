@@ -180,7 +180,7 @@ const totalItems = 2487
           </li>
           <li>
             Active page: <code className="text-[var(--color-text-primary)]">--screening-primary</code> →{' '}
-            <code className="text-[var(--color-text-primary)]">colors/action/primary</code> →{' '}
+            <code className="text-[var(--color-text-primary)]">color/action/primary</code> →{' '}
             <code className="text-[var(--color-text-primary)]">--color-action-primary</code>; on-fill text{' '}
             <code className="text-[var(--color-text-primary)]">--screening-text-on-primary</code> →{' '}
             <code className="text-[var(--color-text-primary)]">--color-text-inverse</code>

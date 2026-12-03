@@ -1,0 +1,493 @@
+{
+  "shadow": {
+    "toggle-knob": {
+      "x": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Subtle separation for the circular knob on a toggle switch. Not a general container elevation. Units: px. Horizontal offset; positive moves right.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6052:411",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-toggle-knob-x)"
+          }
+        }
+      },
+      "y": {
+        "$type": "number",
+        "$value": 1,
+        "$description": "Subtle separation for the circular knob on a toggle switch. Not a general container elevation. Units: px. Vertical offset; positive moves down.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6052:412",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-toggle-knob-y)"
+          }
+        }
+      },
+      "blur": {
+        "$type": "number",
+        "$value": 2,
+        "$description": "Subtle separation for the circular knob on a toggle switch. Not a general container elevation. Units: px. Blur radius; keep nonnegative.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6052:413",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-toggle-knob-blur)"
+          }
+        }
+      },
+      "spread": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Subtle separation for the circular knob on a toggle switch. Not a general container elevation. Units: px. Spread; positive expands and negative contracts the shadow.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6052:414",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-toggle-knob-spread)"
+          }
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0.13725490868091583,
+            0.14901961386203766,
+            0.1725490242242813
+          ],
+          "alpha": 0.11999999731779099,
+          "hex": "#23262C"
+        },
+        "$description": "Subtle separation for the circular knob on a toggle switch. Not a general container elevation. Shadow color, including opacity in its alpha channel. Do not apply opacity twice.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6052:415",
+          "com.figma.scopes": [
+            "EFFECT_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-toggle-knob-color)"
+          }
+        }
+      }
+    },
+    "xs": {
+      "x": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Suggested use: the lightest container elevation, for small raised surfaces. Use None for flat surfaces. Units: px. Horizontal offset; positive moves right.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:2",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-xs-x)"
+          }
+        }
+      },
+      "y": {
+        "$type": "number",
+        "$value": 4,
+        "$description": "Suggested use: the lightest container elevation, for small raised surfaces. Use None for flat surfaces. Units: px. Vertical offset; positive moves down.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:3",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-xs-y)"
+          }
+        }
+      },
+      "blur": {
+        "$type": "number",
+        "$value": 8,
+        "$description": "Suggested use: the lightest container elevation, for small raised surfaces. Use None for flat surfaces. Units: px. Blur radius; keep nonnegative.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:4",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-xs-blur)"
+          }
+        }
+      },
+      "spread": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Suggested use: the lightest container elevation, for small raised surfaces. Use None for flat surfaces. Units: px. Spread; positive expands and negative contracts the shadow.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:5",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-xs-spread)"
+          }
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.10000000149011612,
+          "hex": "#000000"
+        },
+        "$description": "Suggested use: the lightest container elevation, for small raised surfaces. Use None for flat surfaces. Shadow color, including opacity in its alpha channel. Do not apply opacity twice.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:6",
+          "com.figma.scopes": [
+            "EFFECT_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-xs-color)"
+          }
+        }
+      }
+    },
+    "sm": {
+      "x": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Suggested use: small floating surfaces such as compact menus and tooltips. Units: px. Horizontal offset; positive moves right.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:7",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-sm-x)"
+          }
+        }
+      },
+      "y": {
+        "$type": "number",
+        "$value": 6,
+        "$description": "Suggested use: small floating surfaces such as compact menus and tooltips. Units: px. Vertical offset; positive moves down.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:8",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-sm-y)"
+          }
+        }
+      },
+      "blur": {
+        "$type": "number",
+        "$value": 12,
+        "$description": "Suggested use: small floating surfaces such as compact menus and tooltips. Units: px. Blur radius; keep nonnegative.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:9",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-sm-blur)"
+          }
+        }
+      },
+      "spread": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Suggested use: small floating surfaces such as compact menus and tooltips. Units: px. Spread; positive expands and negative contracts the shadow.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:10",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-sm-spread)"
+          }
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.10000000149011612,
+          "hex": "#000000"
+        },
+        "$description": "Suggested use: small floating surfaces such as compact menus and tooltips. Shadow color, including opacity in its alpha channel. Do not apply opacity twice.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:11",
+          "com.figma.scopes": [
+            "EFFECT_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-sm-color)"
+          }
+        }
+      }
+    },
+    "md": {
+      "x": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Suggested use: medium floating surfaces such as popovers and dropdown panels. Units: px. Horizontal offset; positive moves right.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:12",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-md-x)"
+          }
+        }
+      },
+      "y": {
+        "$type": "number",
+        "$value": 8,
+        "$description": "Suggested use: medium floating surfaces such as popovers and dropdown panels. Units: px. Vertical offset; positive moves down.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:13",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-md-y)"
+          }
+        }
+      },
+      "blur": {
+        "$type": "number",
+        "$value": 16,
+        "$description": "Suggested use: medium floating surfaces such as popovers and dropdown panels. Units: px. Blur radius; keep nonnegative.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:14",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-md-blur)"
+          }
+        }
+      },
+      "spread": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Suggested use: medium floating surfaces such as popovers and dropdown panels. Units: px. Spread; positive expands and negative contracts the shadow.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:15",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-md-spread)"
+          }
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.10000000149011612,
+          "hex": "#000000"
+        },
+        "$description": "Suggested use: medium floating surfaces such as popovers and dropdown panels. Shadow color, including opacity in its alpha channel. Do not apply opacity twice.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:16",
+          "com.figma.scopes": [
+            "EFFECT_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-md-color)"
+          }
+        }
+      }
+    },
+    "lg": {
+      "x": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Suggested use: prominent floating surfaces such as dialogs and drawers. Units: px. Horizontal offset; positive moves right.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:17",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-lg-x)"
+          }
+        }
+      },
+      "y": {
+        "$type": "number",
+        "$value": 10,
+        "$description": "Suggested use: prominent floating surfaces such as dialogs and drawers. Units: px. Vertical offset; positive moves down.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:18",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-lg-y)"
+          }
+        }
+      },
+      "blur": {
+        "$type": "number",
+        "$value": 20,
+        "$description": "Suggested use: prominent floating surfaces such as dialogs and drawers. Units: px. Blur radius; keep nonnegative.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:19",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-lg-blur)"
+          }
+        }
+      },
+      "spread": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Suggested use: prominent floating surfaces such as dialogs and drawers. Units: px. Spread; positive expands and negative contracts the shadow.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:20",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-lg-spread)"
+          }
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.10000000149011612,
+          "hex": "#000000"
+        },
+        "$description": "Suggested use: prominent floating surfaces such as dialogs and drawers. Shadow color, including opacity in its alpha channel. Do not apply opacity twice.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:21",
+          "com.figma.scopes": [
+            "EFFECT_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-lg-color)"
+          }
+        }
+      }
+    },
+    "xl": {
+      "x": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Suggested use: the highest elevation for large modal surfaces. Reserve for a clear hierarchy need. Units: px. Horizontal offset; positive moves right.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:22",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-xl-x)"
+          }
+        }
+      },
+      "y": {
+        "$type": "number",
+        "$value": 12,
+        "$description": "Suggested use: the highest elevation for large modal surfaces. Reserve for a clear hierarchy need. Units: px. Vertical offset; positive moves down.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:23",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-xl-y)"
+          }
+        }
+      },
+      "blur": {
+        "$type": "number",
+        "$value": 24,
+        "$description": "Suggested use: the highest elevation for large modal surfaces. Reserve for a clear hierarchy need. Units: px. Blur radius; keep nonnegative.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:24",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-xl-blur)"
+          }
+        }
+      },
+      "spread": {
+        "$type": "number",
+        "$value": 0,
+        "$description": "Suggested use: the highest elevation for large modal surfaces. Reserve for a clear hierarchy need. Units: px. Spread; positive expands and negative contracts the shadow.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:25",
+          "com.figma.scopes": [
+            "EFFECT_FLOAT"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-xl-spread)"
+          }
+        }
+      },
+      "color": {
+        "$type": "color",
+        "$value": {
+          "colorSpace": "srgb",
+          "components": [
+            0,
+            0,
+            0
+          ],
+          "alpha": 0.10000000149011612,
+          "hex": "#000000"
+        },
+        "$description": "Suggested use: the highest elevation for large modal surfaces. Reserve for a clear hierarchy need. Shadow color, including opacity in its alpha channel. Do not apply opacity twice.",
+        "$extensions": {
+          "com.figma.variableId": "VariableID:6053:26",
+          "com.figma.scopes": [
+            "EFFECT_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "WEB": "var(--shadow-xl-color)"
+          }
+        }
+      }
+    }
+  },
+  "$extensions": {
+    "com.figma.modeName": "Default"
+  }
+}

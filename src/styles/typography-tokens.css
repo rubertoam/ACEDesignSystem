@@ -2,57 +2,58 @@
   /*
    * Composed typography styles — Figma Typography style sheet (Heading → Micro)
    * sized from Semantic Desktop JSON aliases; leading from typography/leading/relaxed;
+   * weight from typography/weight/* (regular, semibold, bold);
    * tracking from typography/letter-spacing/* primitives (only tight | normal exist).
    * Pair each --type-* shorthand with its *-tracking token.
    */
   --font-noto: "Noto Sans", var(--font-sans);
 
   /* typography/heading/heading → --type-heading-* */
-  --type-heading-regular: 400 var(--typography-heading-heading)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-heading-regular: var(--typography-weight-regular) var(--typography-heading-heading)/var(--typography-leading-relaxed) var(--font-noto);
   --type-heading-regular-tracking: var(--typography-letter-spacing-tight);
-  --type-heading-semi-bold: 600 var(--typography-heading-heading)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-heading-semi-bold: var(--typography-weight-semibold) var(--typography-heading-heading)/var(--typography-leading-relaxed) var(--font-noto);
   --type-heading-semi-bold-tracking: var(--typography-letter-spacing-tight);
-  --type-heading-bold: 700 var(--typography-heading-heading)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-heading-bold: var(--typography-weight-bold) var(--typography-heading-heading)/var(--typography-leading-relaxed) var(--font-noto);
   --type-heading-bold-tracking: var(--typography-letter-spacing-tight);
 
   /* typography/heading/subheading → --type-subheading-* */
-  --type-subheading-regular: 400 var(--typography-heading-subheading)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-subheading-regular: var(--typography-weight-regular) var(--typography-heading-subheading)/var(--typography-leading-relaxed) var(--font-noto);
   --type-subheading-regular-tracking: var(--typography-letter-spacing-normal);
-  --type-subheading-semi-bold: 600 var(--typography-heading-subheading)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-subheading-semi-bold: var(--typography-weight-semibold) var(--typography-heading-subheading)/var(--typography-leading-relaxed) var(--font-noto);
   --type-subheading-semi-bold-tracking: var(--typography-letter-spacing-normal);
-  --type-subheading-bold: 700 var(--typography-heading-subheading)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-subheading-bold: var(--typography-weight-bold) var(--typography-heading-subheading)/var(--typography-leading-relaxed) var(--font-noto);
   --type-subheading-bold-tracking: var(--typography-letter-spacing-normal);
 
   /* typography/body/body-main → --type-body-* */
-  --type-body-regular: 400 var(--typography-body-body-main)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-body-regular: var(--typography-weight-regular) var(--typography-body-body-main)/var(--typography-leading-relaxed) var(--font-noto);
   --type-body-regular-tracking: var(--typography-letter-spacing-normal);
-  --type-body-semi-bold: 600 var(--typography-body-body-main)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-body-semi-bold: var(--typography-weight-semibold) var(--typography-body-body-main)/var(--typography-leading-relaxed) var(--font-noto);
   --type-body-semi-bold-tracking: var(--typography-letter-spacing-normal);
-  --type-body-bold: 700 var(--typography-body-body-main)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-body-bold: var(--typography-weight-bold) var(--typography-body-body-main)/var(--typography-leading-relaxed) var(--font-noto);
   --type-body-bold-tracking: var(--typography-letter-spacing-normal);
 
   /* typography/body/body-secondary → --type-caption-* */
-  --type-caption-regular: 400 var(--typography-body-body-secondary)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-caption-regular: var(--typography-weight-regular) var(--typography-body-body-secondary)/var(--typography-leading-relaxed) var(--font-noto);
   --type-caption-regular-tracking: var(--typography-letter-spacing-normal);
-  --type-caption-semi-bold: 600 var(--typography-body-body-secondary)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-caption-semi-bold: var(--typography-weight-semibold) var(--typography-body-body-secondary)/var(--typography-leading-relaxed) var(--font-noto);
   --type-caption-semi-bold-tracking: var(--typography-letter-spacing-normal);
-  --type-caption-bold: 700 var(--typography-body-body-secondary)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-caption-bold: var(--typography-weight-bold) var(--typography-body-body-secondary)/var(--typography-leading-relaxed) var(--font-noto);
   --type-caption-bold-tracking: var(--typography-letter-spacing-normal);
 
   /* typography/ui/footnote → --type-footnote-* */
-  --type-footnote-regular: 400 var(--typography-ui-footnote)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-footnote-regular: var(--typography-weight-regular) var(--typography-ui-footnote)/var(--typography-leading-relaxed) var(--font-noto);
   --type-footnote-regular-tracking: var(--typography-letter-spacing-normal);
-  --type-footnote-semi-bold: 600 var(--typography-ui-footnote)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-footnote-semi-bold: var(--typography-weight-semibold) var(--typography-ui-footnote)/var(--typography-leading-relaxed) var(--font-noto);
   --type-footnote-semi-bold-tracking: var(--typography-letter-spacing-normal);
-  --type-footnote-bold: 700 var(--typography-ui-footnote)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-footnote-bold: var(--typography-weight-bold) var(--typography-ui-footnote)/var(--typography-leading-relaxed) var(--font-noto);
   --type-footnote-bold-tracking: var(--typography-letter-spacing-normal);
 
   /* typography/ui/micro → --type-micro-* */
-  --type-micro-regular: 400 var(--typography-ui-micro)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-micro-regular: var(--typography-weight-regular) var(--typography-ui-micro)/var(--typography-leading-relaxed) var(--font-noto);
   --type-micro-regular-tracking: var(--typography-letter-spacing-normal);
-  --type-micro-semi-bold: 600 var(--typography-ui-micro)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-micro-semi-bold: var(--typography-weight-semibold) var(--typography-ui-micro)/var(--typography-leading-relaxed) var(--font-noto);
   --type-micro-semi-bold-tracking: var(--typography-letter-spacing-normal);
-  --type-micro-bold: 700 var(--typography-ui-micro)/var(--typography-leading-relaxed) var(--font-noto);
+  --type-micro-bold: var(--typography-weight-bold) var(--typography-ui-micro)/var(--typography-leading-relaxed) var(--font-noto);
   --type-micro-bold-tracking: var(--typography-letter-spacing-normal);
 
 }

@@ -62,7 +62,7 @@ export const buttonLabUsage = (
         <li>
           <strong className="text-[var(--screening-text-primary)]">actionTone</strong> - remaps fill tokens to{' '}
           primary / secondary / success / error / warning action colors (disabled always uses{' '}
-          <code className="text-[var(--screening-text-primary)]">colors/action/disabled</code>)
+          <code className="text-[var(--screening-text-primary)]">color/action/disabled</code>)
         </li>
         <li>
           <strong className="text-[var(--screening-text-primary)]">buttonTypography</strong> - body-main (default) /
@@ -89,7 +89,7 @@ export const buttonLabQa = (
           {
             variant: 'primary × each actionTone',
             cover: 'default, hover, pressed, disabled (typography-driven height)',
-            pass: 'Fill/text match action tokens; pressed uses pressed-subtle; disabled uses colors/action/disabled',
+            pass: 'Fill/text match action tokens; pressed uses pressed-subtle; disabled uses color/action/disabled',
           },
           {
             variant: 'secondary × each actionTone',
@@ -251,7 +251,7 @@ export const inputLabQa = (
           {
             variant: 'error',
             cover: 'Message + field chrome',
-            pass: 'Error border/bg; helper uses colors/text/error message + footnote; announced as invalid',
+            pass: 'Error border/bg; helper uses color/text/error-message + footnote; announced as invalid',
           },
         ]}
       />
@@ -391,7 +391,7 @@ export const badgesLabQa = (
           {
             variant: 'appearance pill',
             cover: 'Each color (purple, orange, green, gray, blue, yellow, pink, teal, red)',
-            pass: 'Fill/border/label/dot tokens match colors/badges & inline messages/*; label is Caption Semi Bold',
+            pass: 'Fill/border/label/dot tokens match color/badges-and-inline-messages/*; label is Caption Semi Bold',
           },
           {
             variant: 'appearance tag',
@@ -743,12 +743,12 @@ export const stepperLabUsage = (
     </LabUsageSection>
     <LabUsageSection title="Tokens">
       <p className="m-0">
-        Shell uses <code className="text-[var(--color-text-primary)]">colors/surface/primary</code> +{' '}
-        <code className="text-[var(--color-text-primary)]">colors/border/default</code>; controls{' '}
-        <code className="text-[var(--color-text-primary)]">colors/action/primary</code> with hover{' '}
-        <code className="text-[var(--color-text-primary)]">colors/bg/brand-hover</code>. Gap / vertical pad{' '}
+        Shell uses <code className="text-[var(--color-text-primary)]">color/surface/primary</code> +{' '}
+        <code className="text-[var(--color-text-primary)]">color/border/default</code>; controls{' '}
+        <code className="text-[var(--color-text-primary)]">color/action/primary</code> with hover{' '}
+        <code className="text-[var(--color-text-primary)]">color/bg/brand-hover</code>. Gap / vertical pad{' '}
         <code className="text-[var(--color-text-primary)]">spacing/2</code>; horizontal pad{' '}
-        <code className="text-[var(--color-text-primary)]">spacing/component padding/padding-xs</code>.
+        <code className="text-[var(--color-text-primary)]">spacing/component-padding/padding-xs</code>.
       </p>
     </LabUsageSection>
     <LabUsageSection title="Accessibility">
@@ -1368,8 +1368,8 @@ export const typographyLabQa = (
 export const dropShadowsLabCode = (
   <>
     <p className="m-0 text-[var(--screening-text-muted)]">
-      Elevation tokens live in <code className="text-[var(--screening-text-primary)]">variables.css</code> as{' '}
-      <code className="text-[var(--screening-text-primary)]">--shadow-*</code> (none → xl). Apply via{' '}
+      Elevation tokens are generated from the Figma Shadows collection as{' '}
+      <code className="text-[var(--screening-text-primary)]">--shadow-*</code> (toggle-knob, xs → xl). Apply via{' '}
       <code className="text-[var(--screening-text-primary)]">box-shadow</code> or Tailwind arbitrary values.
     </p>
     <ComponentLabCode>{`.elevated-card {
@@ -1419,7 +1419,7 @@ export const dropShadowsLabUsage = (
     <LabUsageSection title="Accessibility">
       <p className="m-0">
         Shadow is decorative elevation only - never the sole focus or state cue. Pair interactive elevated surfaces with
-        borders/focus rings. Dark theme bumps shadow alpha for legibility on dark surfaces.
+        borders/focus rings. Shadow alpha comes from the token file and does not change between light and dark.
       </p>
     </LabUsageSection>
   </>
@@ -1452,8 +1452,8 @@ export const tokensLabCode = (
 }
 
 /* Figma path → CSS */
-/* colors/action/primary → --color-action-primary */
-/* spacing/component padding/md → --spacing-component-padding-md */
+/* color/action/primary → --color-action-primary */
+/* spacing/component-padding/md → --spacing-component-padding-md */
 
 /* Sources */
 /* tokens/figma/Primitives/Default.tokens.json */

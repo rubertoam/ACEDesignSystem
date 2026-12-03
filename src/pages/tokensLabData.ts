@@ -296,36 +296,6 @@ export const TOKEN_PRIMITIVE_GROUPS: TokenCatalogGroup[] = [
     ]
   },
   {
-    "id": "color/input",
-    "label": "color/input",
-    "tokens": [
-      {
-        "path": "color/input/error",
-        "cssVar": "--primitive-color-input-error",
-        "type": "color",
-        "value": "#EF4444",
-        "alias": null,
-        "group": "color/input"
-      },
-      {
-        "path": "color/input/placeholder",
-        "cssVar": "--primitive-color-input-placeholder",
-        "type": "color",
-        "value": "#BCBCCA",
-        "alias": null,
-        "group": "color/input"
-      },
-      {
-        "path": "color/input/value",
-        "cssVar": "--primitive-color-input-value",
-        "type": "color",
-        "value": "#22222B",
-        "alias": null,
-        "group": "color/input"
-      }
-    ]
-  },
-  {
     "id": "color/neutral",
     "label": "color/neutral",
     "tokens": [
@@ -408,6 +378,36 @@ export const TOKEN_PRIMITIVE_GROUPS: TokenCatalogGroup[] = [
         "value": "#121316",
         "alias": null,
         "group": "color/neutral"
+      }
+    ]
+  },
+  {
+    "id": "color/palette/input",
+    "label": "color/palette/input",
+    "tokens": [
+      {
+        "path": "color/palette/input/error",
+        "cssVar": "--color-palette-input-error",
+        "type": "color",
+        "value": "#EF4444",
+        "alias": null,
+        "group": "color/palette/input"
+      },
+      {
+        "path": "color/palette/input/placeholder",
+        "cssVar": "--color-palette-input-placeholder",
+        "type": "color",
+        "value": "#BCBCCA",
+        "alias": null,
+        "group": "color/palette/input"
+      },
+      {
+        "path": "color/palette/input/value",
+        "cssVar": "--color-palette-input-value",
+        "type": "color",
+        "value": "#22222B",
+        "alias": null,
+        "group": "color/palette/input"
       }
     ]
   },
@@ -864,88 +864,88 @@ export const TOKEN_PRIMITIVE_GROUPS: TokenCatalogGroup[] = [
     ]
   },
   {
-    "id": "color/warning 2",
-    "label": "color/warning 2",
+    "id": "color/warning-2",
+    "label": "color/warning-2",
     "tokens": [
       {
-        "path": "color/warning 2/50",
+        "path": "color/warning-2/50",
         "cssVar": "--color-warning-2-50",
         "type": "color",
         "value": "#FFFCF3",
         "alias": null,
-        "group": "color/warning 2"
+        "group": "color/warning-2"
       },
       {
-        "path": "color/warning 2/100",
+        "path": "color/warning-2/100",
         "cssVar": "--color-warning-2-100",
         "type": "color",
         "value": "#FFF2CE",
         "alias": null,
-        "group": "color/warning 2"
+        "group": "color/warning-2"
       },
       {
-        "path": "color/warning 2/200",
+        "path": "color/warning-2/200",
         "cssVar": "--color-warning-2-200",
         "type": "color",
         "value": "#FFE8AA",
         "alias": null,
-        "group": "color/warning 2"
+        "group": "color/warning-2"
       },
       {
-        "path": "color/warning 2/300",
+        "path": "color/warning-2/300",
         "cssVar": "--color-warning-2-300",
         "type": "color",
         "value": "#FFDF85",
         "alias": null,
-        "group": "color/warning 2"
+        "group": "color/warning-2"
       },
       {
-        "path": "color/warning 2/400",
+        "path": "color/warning-2/400",
         "cssVar": "--color-warning-2-400",
         "type": "color",
         "value": "#FFD560",
         "alias": null,
-        "group": "color/warning 2"
+        "group": "color/warning-2"
       },
       {
-        "path": "color/warning 2/500",
+        "path": "color/warning-2/500",
         "cssVar": "--color-warning-2-500",
         "type": "color",
         "value": "#FFBE0B",
         "alias": null,
-        "group": "color/warning 2"
+        "group": "color/warning-2"
       },
       {
-        "path": "color/warning 2/600",
+        "path": "color/warning-2/600",
         "cssVar": "--color-warning-2-600",
         "type": "color",
         "value": "#C89200",
         "alias": null,
-        "group": "color/warning 2"
+        "group": "color/warning-2"
       },
       {
-        "path": "color/warning 2/700",
+        "path": "color/warning-2/700",
         "cssVar": "--color-warning-2-700",
         "type": "color",
         "value": "#C89200",
         "alias": null,
-        "group": "color/warning 2"
+        "group": "color/warning-2"
       },
       {
-        "path": "color/warning 2/800",
+        "path": "color/warning-2/800",
         "cssVar": "--color-warning-2-800",
         "type": "color",
         "value": "#856200",
         "alias": null,
-        "group": "color/warning 2"
+        "group": "color/warning-2"
       },
       {
-        "path": "color/warning 2/900",
+        "path": "color/warning-2/900",
         "cssVar": "--color-warning-2-900",
         "type": "color",
         "value": "#423100",
         "alias": null,
-        "group": "color/warning 2"
+        "group": "color/warning-2"
       }
     ]
   },
@@ -1020,144 +1020,144 @@ export const TOKEN_PRIMITIVE_GROUPS: TokenCatalogGroup[] = [
     ]
   },
   {
-    "id": "radius",
-    "label": "radius",
+    "id": "radius/scale",
+    "label": "radius/scale",
     "tokens": [
       {
-        "path": "radius/2-5",
-        "cssVar": "--radius-2-5",
-        "type": "number",
-        "value": "2.5",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/2xl",
-        "cssVar": "--radius-2xl",
-        "type": "number",
-        "value": "16",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/3",
-        "cssVar": "--radius-3",
-        "type": "number",
-        "value": "3",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/3xl",
-        "cssVar": "--radius-3xl",
-        "type": "number",
-        "value": "24",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/10",
-        "cssVar": "--radius-10",
-        "type": "number",
-        "value": "10",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/13",
-        "cssVar": "--radius-13",
-        "type": "number",
-        "value": "13",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/15",
-        "cssVar": "--radius-15",
-        "type": "number",
-        "value": "15",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/27",
-        "cssVar": "--radius-27",
-        "type": "number",
-        "value": "27",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/30",
-        "cssVar": "--radius-30",
-        "type": "number",
-        "value": "30",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/full",
-        "cssVar": "--radius-full",
-        "type": "number",
-        "value": "9999",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/lg",
-        "cssVar": "--radius-lg",
-        "type": "number",
-        "value": "8",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/md",
-        "cssVar": "--radius-md",
-        "type": "number",
-        "value": "6",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/none",
-        "cssVar": "--radius-none",
+        "path": "radius/scale/0",
+        "cssVar": "--radius-scale-0",
         "type": "number",
         "value": "0",
         "alias": null,
-        "group": "radius"
+        "group": "radius/scale"
       },
       {
-        "path": "radius/pill",
-        "cssVar": "--radius-pill",
-        "type": "number",
-        "value": "100",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/sm",
-        "cssVar": "--radius-sm",
-        "type": "number",
-        "value": "4",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/xl",
-        "cssVar": "--radius-xl",
-        "type": "number",
-        "value": "12",
-        "alias": null,
-        "group": "radius"
-      },
-      {
-        "path": "radius/xs",
-        "cssVar": "--radius-xs",
+        "path": "radius/scale/2",
+        "cssVar": "--radius-scale-2",
         "type": "number",
         "value": "2",
         "alias": null,
-        "group": "radius"
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/2-5",
+        "cssVar": "--radius-scale-2-5",
+        "type": "number",
+        "value": "2.5",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/3",
+        "cssVar": "--radius-scale-3",
+        "type": "number",
+        "value": "3",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/4",
+        "cssVar": "--radius-scale-4",
+        "type": "number",
+        "value": "4",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/6",
+        "cssVar": "--radius-scale-6",
+        "type": "number",
+        "value": "6",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/8",
+        "cssVar": "--radius-scale-8",
+        "type": "number",
+        "value": "8",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/10",
+        "cssVar": "--radius-scale-10",
+        "type": "number",
+        "value": "10",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/12",
+        "cssVar": "--radius-scale-12",
+        "type": "number",
+        "value": "12",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/13",
+        "cssVar": "--radius-scale-13",
+        "type": "number",
+        "value": "13",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/15",
+        "cssVar": "--radius-scale-15",
+        "type": "number",
+        "value": "15",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/16",
+        "cssVar": "--radius-scale-16",
+        "type": "number",
+        "value": "16",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/24",
+        "cssVar": "--radius-scale-24",
+        "type": "number",
+        "value": "24",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/27",
+        "cssVar": "--radius-scale-27",
+        "type": "number",
+        "value": "27",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/30",
+        "cssVar": "--radius-scale-30",
+        "type": "number",
+        "value": "30",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/100",
+        "cssVar": "--radius-scale-100",
+        "type": "number",
+        "value": "100",
+        "alias": null,
+        "group": "radius/scale"
+      },
+      {
+        "path": "radius/scale/9999",
+        "cssVar": "--radius-scale-9999",
+        "type": "number",
+        "value": "9999",
+        "alias": null,
+        "group": "radius/scale"
       }
     ]
   },
@@ -1546,6 +1546,30 @@ export const TOKEN_PRIMITIVE_GROUPS: TokenCatalogGroup[] = [
         "value": "20",
         "alias": null,
         "group": "typography"
+      },
+      {
+        "path": "typography/weight/bold",
+        "cssVar": "--typography-weight-bold",
+        "type": "number",
+        "value": "700",
+        "alias": null,
+        "group": "typography"
+      },
+      {
+        "path": "typography/weight/regular",
+        "cssVar": "--typography-weight-regular",
+        "type": "number",
+        "value": "400",
+        "alias": null,
+        "group": "typography"
+      },
+      {
+        "path": "typography/weight/semibold",
+        "cssVar": "--typography-weight-semibold",
+        "type": "number",
+        "value": "600",
+        "alias": null,
+        "group": "typography"
       }
     ]
   }
@@ -1609,1050 +1633,1050 @@ export const TOKEN_SEMANTIC_GROUPS: TokenCatalogGroup[] = [
     ]
   },
   {
-    "id": "colors/action",
-    "label": "colors/action",
+    "id": "color/action",
+    "label": "color/action",
     "tokens": [
       {
-        "path": "colors/action/disabled",
+        "path": "color/action/disabled",
         "cssVar": "--color-action-disabled",
         "type": "color",
         "value": "→ color/neutral/600",
         "alias": "color/neutral/600",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/dark/300",
         "darkAlias": "color/dark/300"
       },
       {
-        "path": "colors/action/disabled-button",
+        "path": "color/action/disabled-button",
         "cssVar": "--color-action-disabled-button",
         "type": "color",
         "value": "→ color/neutral/200",
         "alias": "color/neutral/200",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/dark/500",
         "darkAlias": "color/dark/500"
       },
       {
-        "path": "colors/action/error",
+        "path": "color/action/error",
         "cssVar": "--color-action-error",
         "type": "color",
         "value": "→ color/error/500",
         "alias": "color/error/500",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/error/700",
         "darkAlias": "color/error/700"
       },
       {
-        "path": "colors/action/error-hover",
+        "path": "color/action/error-hover",
         "cssVar": "--color-action-error-hover",
         "type": "color",
         "value": "→ color/error/600",
         "alias": "color/error/600",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/error/400",
         "darkAlias": "color/error/400"
       },
       {
-        "path": "colors/action/error-pressed",
+        "path": "color/action/error-pressed",
         "cssVar": "--color-action-error-pressed",
         "type": "color",
         "value": "→ color/error/700",
         "alias": "color/error/700",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/error/200",
         "darkAlias": "color/error/200"
       },
       {
-        "path": "colors/action/icon",
+        "path": "color/action/icon",
         "cssVar": "--color-action-icon",
         "type": "color",
         "value": "→ color/neutral/900",
         "alias": "color/neutral/900",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/neutral/200",
         "darkAlias": "color/neutral/200"
       },
       {
-        "path": "colors/action/primary",
+        "path": "color/action/primary",
         "cssVar": "--color-action-primary",
         "type": "color",
         "value": "→ color/primary/400",
         "alias": "color/primary/400",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/primary/300",
         "darkAlias": "color/primary/300"
       },
       {
-        "path": "colors/action/primary - hover - subtle",
-        "cssVar": "--color-action-primary-hover-subtle",
-        "type": "color",
-        "value": "→ color/primary/100",
-        "alias": "color/primary/100",
-        "group": "colors/action",
-        "darkValue": "→ color/primary/50",
-        "darkAlias": "color/primary/50"
-      },
-      {
-        "path": "colors/action/primary - pressed - subtle",
-        "cssVar": "--color-action-primary-pressed-subtle",
-        "type": "color",
-        "value": "→ color/primary/300",
-        "alias": "color/primary/300",
-        "group": "colors/action",
-        "darkValue": "→ color/primary/200",
-        "darkAlias": "color/primary/200"
-      },
-      {
-        "path": "colors/action/primary-hover",
+        "path": "color/action/primary-hover",
         "cssVar": "--color-action-primary-hover",
         "type": "color",
         "value": "→ color/primary/600",
         "alias": "color/primary/600",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/primary/600",
         "darkAlias": "color/primary/600"
       },
       {
-        "path": "colors/action/primary-pressed",
+        "path": "color/action/primary-hover-subtle",
+        "cssVar": "--color-action-primary-hover-subtle",
+        "type": "color",
+        "value": "→ color/primary/100",
+        "alias": "color/primary/100",
+        "group": "color/action",
+        "darkValue": "→ color/primary/50",
+        "darkAlias": "color/primary/50"
+      },
+      {
+        "path": "color/action/primary-pressed",
         "cssVar": "--color-action-primary-pressed",
         "type": "color",
         "value": "→ color/primary/700",
         "alias": "color/primary/700",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/primary/500",
         "darkAlias": "color/primary/500"
       },
       {
-        "path": "colors/action/secondary",
+        "path": "color/action/primary-pressed-subtle",
+        "cssVar": "--color-action-primary-pressed-subtle",
+        "type": "color",
+        "value": "→ color/primary/300",
+        "alias": "color/primary/300",
+        "group": "color/action",
+        "darkValue": "→ color/primary/200",
+        "darkAlias": "color/primary/200"
+      },
+      {
+        "path": "color/action/secondary",
         "cssVar": "--color-action-secondary",
         "type": "color",
         "value": "→ color/secondary/500",
         "alias": "color/secondary/500",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/secondary/400",
         "darkAlias": "color/secondary/400"
       },
       {
-        "path": "colors/action/secondary-hover",
+        "path": "color/action/secondary-hover",
         "cssVar": "--color-action-secondary-hover",
         "type": "color",
         "value": "→ color/secondary/600",
         "alias": "color/secondary/600",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/secondary/300",
         "darkAlias": "color/secondary/300"
       },
       {
-        "path": "colors/action/secondary-pressed",
+        "path": "color/action/secondary-pressed",
         "cssVar": "--color-action-secondary-pressed",
         "type": "color",
         "value": "→ color/secondary/700",
         "alias": "color/secondary/700",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/secondary/200",
         "darkAlias": "color/secondary/200"
       },
       {
-        "path": "colors/action/success",
+        "path": "color/action/success",
         "cssVar": "--color-action-success",
         "type": "color",
         "value": "→ color/success/500",
         "alias": "color/success/500",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/success/700",
         "darkAlias": "color/success/700"
       },
       {
-        "path": "colors/action/success-hover",
+        "path": "color/action/success-hover",
         "cssVar": "--color-action-success-hover",
         "type": "color",
         "value": "→ color/success/600",
         "alias": "color/success/600",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/success/400",
         "darkAlias": "color/success/400"
       },
       {
-        "path": "colors/action/success-pressed",
+        "path": "color/action/success-pressed",
         "cssVar": "--color-action-success-pressed",
         "type": "color",
         "value": "→ color/success/700",
         "alias": "color/success/700",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/success/200",
         "darkAlias": "color/success/200"
       },
       {
-        "path": "colors/action/warning",
+        "path": "color/action/warning",
         "cssVar": "--color-action-warning",
         "type": "color",
         "value": "→ color/warning/500",
         "alias": "color/warning/500",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/warning/700",
         "darkAlias": "color/warning/700"
       },
       {
-        "path": "colors/action/warning 2",
+        "path": "color/action/warning-2",
         "cssVar": "--color-action-warning-2",
         "type": "color",
-        "value": "→ color/warning 2/500",
-        "alias": "color/warning 2/500",
-        "group": "colors/action",
-        "darkValue": "→ color/warning 2/700",
-        "darkAlias": "color/warning 2/700"
+        "value": "→ color/warning-2/500",
+        "alias": "color/warning-2/500",
+        "group": "color/action",
+        "darkValue": "→ color/warning-2/700",
+        "darkAlias": "color/warning-2/700"
       },
       {
-        "path": "colors/action/warning 2-hover",
+        "path": "color/action/warning-2-hover",
         "cssVar": "--color-action-warning-2-hover",
         "type": "color",
-        "value": "→ color/warning 2/600",
-        "alias": "color/warning 2/600",
-        "group": "colors/action",
-        "darkValue": "→ color/warning 2/500",
-        "darkAlias": "color/warning 2/500"
+        "value": "→ color/warning-2/600",
+        "alias": "color/warning-2/600",
+        "group": "color/action",
+        "darkValue": "→ color/warning-2/500",
+        "darkAlias": "color/warning-2/500"
       },
       {
-        "path": "colors/action/warning 2-pressed",
+        "path": "color/action/warning-2-pressed",
         "cssVar": "--color-action-warning-2-pressed",
         "type": "color",
-        "value": "→ color/warning 2/700",
-        "alias": "color/warning 2/700",
-        "group": "colors/action",
-        "darkValue": "→ color/warning 2/200",
-        "darkAlias": "color/warning 2/200"
+        "value": "→ color/warning-2/700",
+        "alias": "color/warning-2/700",
+        "group": "color/action",
+        "darkValue": "→ color/warning-2/200",
+        "darkAlias": "color/warning-2/200"
       },
       {
-        "path": "colors/action/warning-hover",
+        "path": "color/action/warning-hover",
         "cssVar": "--color-action-warning-hover",
         "type": "color",
         "value": "→ color/warning/600",
         "alias": "color/warning/600",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/warning/400",
         "darkAlias": "color/warning/400"
       },
       {
-        "path": "colors/action/warning-pressed",
+        "path": "color/action/warning-pressed",
         "cssVar": "--color-action-warning-pressed",
         "type": "color",
         "value": "→ color/warning/700",
         "alias": "color/warning/700",
-        "group": "colors/action",
+        "group": "color/action",
         "darkValue": "→ color/warning/200",
         "darkAlias": "color/warning/200"
       }
     ]
   },
   {
-    "id": "colors/badges & inline messages",
-    "label": "colors/badges & inline messages",
+    "id": "color/badges-and-inline-messages",
+    "label": "color/badges-and-inline-messages",
     "tokens": [
       {
-        "path": "colors/badges & inline messages/blue-border",
-        "cssVar": "--color-badges-inline-messages-blue-border",
+        "path": "color/badges-and-inline-messages/blue-border",
+        "cssVar": "--color-badges-and-inline-messages-blue-border",
         "type": "color",
         "value": "→ color/blue/400",
         "alias": "color/blue/400",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/blue/200",
         "darkAlias": "color/blue/200"
       },
       {
-        "path": "colors/badges & inline messages/blue-fill",
-        "cssVar": "--color-badges-inline-messages-blue-fill",
+        "path": "color/badges-and-inline-messages/blue-fill",
+        "cssVar": "--color-badges-and-inline-messages-blue-fill",
         "type": "color",
         "value": "→ color/blue/50",
         "alias": "color/blue/50",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/blue/800",
         "darkAlias": "color/blue/800"
       },
       {
-        "path": "colors/badges & inline messages/gray-border",
-        "cssVar": "--color-badges-inline-messages-gray-border",
+        "path": "color/badges-and-inline-messages/gray-border",
+        "cssVar": "--color-badges-and-inline-messages-gray-border",
         "type": "color",
         "value": "→ color/neutral/700",
         "alias": "color/neutral/700",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/neutral/300",
         "darkAlias": "color/neutral/300"
       },
       {
-        "path": "colors/badges & inline messages/gray-fill",
-        "cssVar": "--color-badges-inline-messages-gray-fill",
+        "path": "color/badges-and-inline-messages/gray-fill",
+        "cssVar": "--color-badges-and-inline-messages-gray-fill",
         "type": "color",
         "value": "→ color/neutral/200",
         "alias": "color/neutral/200",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/neutral/800",
         "darkAlias": "color/neutral/800"
       },
       {
-        "path": "colors/badges & inline messages/green-border",
-        "cssVar": "--color-badges-inline-messages-green-border",
+        "path": "color/badges-and-inline-messages/green-border",
+        "cssVar": "--color-badges-and-inline-messages-green-border",
         "type": "color",
         "value": "→ color/success/500",
         "alias": "color/success/500",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/success/200",
         "darkAlias": "color/success/200"
       },
       {
-        "path": "colors/badges & inline messages/green-fill",
-        "cssVar": "--color-badges-inline-messages-green-fill",
+        "path": "color/badges-and-inline-messages/green-fill",
+        "cssVar": "--color-badges-and-inline-messages-green-fill",
         "type": "color",
         "value": "→ color/success/50",
         "alias": "color/success/50",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/success/800",
         "darkAlias": "color/success/800"
       },
       {
-        "path": "colors/badges & inline messages/orange-border",
-        "cssVar": "--color-badges-inline-messages-orange-border",
+        "path": "color/badges-and-inline-messages/orange-border",
+        "cssVar": "--color-badges-and-inline-messages-orange-border",
         "type": "color",
         "value": "→ color/warning/500",
         "alias": "color/warning/500",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/warning/200",
         "darkAlias": "color/warning/200"
       },
       {
-        "path": "colors/badges & inline messages/orange-fill",
-        "cssVar": "--color-badges-inline-messages-orange-fill",
+        "path": "color/badges-and-inline-messages/orange-fill",
+        "cssVar": "--color-badges-and-inline-messages-orange-fill",
         "type": "color",
         "value": "→ color/warning/50",
         "alias": "color/warning/50",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/warning/800",
         "darkAlias": "color/warning/800"
       },
       {
-        "path": "colors/badges & inline messages/pink-border",
-        "cssVar": "--color-badges-inline-messages-pink-border",
+        "path": "color/badges-and-inline-messages/pink-border",
+        "cssVar": "--color-badges-and-inline-messages-pink-border",
         "type": "color",
         "value": "→ color/secondary/500",
         "alias": "color/secondary/500",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/secondary/200",
         "darkAlias": "color/secondary/200"
       },
       {
-        "path": "colors/badges & inline messages/pink-fill",
-        "cssVar": "--color-badges-inline-messages-pink-fill",
+        "path": "color/badges-and-inline-messages/pink-fill",
+        "cssVar": "--color-badges-and-inline-messages-pink-fill",
         "type": "color",
         "value": "→ color/secondary/50",
         "alias": "color/secondary/50",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/secondary/800",
         "darkAlias": "color/secondary/800"
       },
       {
-        "path": "colors/badges & inline messages/purple-border",
-        "cssVar": "--color-badges-inline-messages-purple-border",
+        "path": "color/badges-and-inline-messages/purple-border",
+        "cssVar": "--color-badges-and-inline-messages-purple-border",
         "type": "color",
         "value": "→ color/primary/400",
         "alias": "color/primary/400",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/primary/200",
         "darkAlias": "color/primary/200"
       },
       {
-        "path": "colors/badges & inline messages/purple-fill",
-        "cssVar": "--color-badges-inline-messages-purple-fill",
+        "path": "color/badges-and-inline-messages/purple-fill",
+        "cssVar": "--color-badges-and-inline-messages-purple-fill",
         "type": "color",
         "value": "→ color/primary/50",
         "alias": "color/primary/50",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/primary/800",
         "darkAlias": "color/primary/800"
       },
       {
-        "path": "colors/badges & inline messages/red-border",
-        "cssVar": "--color-badges-inline-messages-red-border",
+        "path": "color/badges-and-inline-messages/red-border",
+        "cssVar": "--color-badges-and-inline-messages-red-border",
         "type": "color",
         "value": "→ color/error/500",
         "alias": "color/error/500",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/error/200",
         "darkAlias": "color/error/200"
       },
       {
-        "path": "colors/badges & inline messages/red-fill",
-        "cssVar": "--color-badges-inline-messages-red-fill",
+        "path": "color/badges-and-inline-messages/red-fill",
+        "cssVar": "--color-badges-and-inline-messages-red-fill",
         "type": "color",
         "value": "→ color/error/50",
         "alias": "color/error/50",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/error/800",
         "darkAlias": "color/error/800"
       },
       {
-        "path": "colors/badges & inline messages/teal-border",
-        "cssVar": "--color-badges-inline-messages-teal-border",
+        "path": "color/badges-and-inline-messages/teal-border",
+        "cssVar": "--color-badges-and-inline-messages-teal-border",
         "type": "color",
         "value": "→ color/teal/500",
         "alias": "color/teal/500",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/teal/200",
         "darkAlias": "color/teal/200"
       },
       {
-        "path": "colors/badges & inline messages/teal-fill",
-        "cssVar": "--color-badges-inline-messages-teal-fill",
+        "path": "color/badges-and-inline-messages/teal-fill",
+        "cssVar": "--color-badges-and-inline-messages-teal-fill",
         "type": "color",
         "value": "→ color/teal/50",
         "alias": "color/teal/50",
-        "group": "colors/badges & inline messages",
+        "group": "color/badges-and-inline-messages",
         "darkValue": "→ color/teal/800",
         "darkAlias": "color/teal/800"
       },
       {
-        "path": "colors/badges & inline messages/yellow-border",
-        "cssVar": "--color-badges-inline-messages-yellow-border",
+        "path": "color/badges-and-inline-messages/yellow-border",
+        "cssVar": "--color-badges-and-inline-messages-yellow-border",
         "type": "color",
-        "value": "→ color/warning 2/500",
-        "alias": "color/warning 2/500",
-        "group": "colors/badges & inline messages",
-        "darkValue": "→ color/warning 2/200",
-        "darkAlias": "color/warning 2/200"
+        "value": "→ color/warning-2/500",
+        "alias": "color/warning-2/500",
+        "group": "color/badges-and-inline-messages",
+        "darkValue": "→ color/warning-2/200",
+        "darkAlias": "color/warning-2/200"
       },
       {
-        "path": "colors/badges & inline messages/yellow-fill",
-        "cssVar": "--color-badges-inline-messages-yellow-fill",
+        "path": "color/badges-and-inline-messages/yellow-fill",
+        "cssVar": "--color-badges-and-inline-messages-yellow-fill",
         "type": "color",
-        "value": "→ color/warning 2/50",
-        "alias": "color/warning 2/50",
-        "group": "colors/badges & inline messages",
-        "darkValue": "→ color/warning 2/800",
-        "darkAlias": "color/warning 2/800"
+        "value": "→ color/warning-2/50",
+        "alias": "color/warning-2/50",
+        "group": "color/badges-and-inline-messages",
+        "darkValue": "→ color/warning-2/800",
+        "darkAlias": "color/warning-2/800"
       }
     ]
   },
   {
-    "id": "colors/bg",
-    "label": "colors/bg",
+    "id": "color/bg",
+    "label": "color/bg",
     "tokens": [
       {
-        "path": "colors/bg/brand",
+        "path": "color/bg/brand",
         "cssVar": "--color-bg-brand",
         "type": "color",
         "value": "→ color/primary/400",
         "alias": "color/primary/400",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/primary/500",
         "darkAlias": "color/primary/500"
       },
       {
-        "path": "colors/bg/brand-hover",
+        "path": "color/bg/brand-hover",
         "cssVar": "--color-bg-brand-hover",
         "type": "color",
         "value": "→ color/primary/50",
         "alias": "color/primary/50",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/primary/400",
         "darkAlias": "color/primary/400"
       },
       {
-        "path": "colors/bg/brand-subtle",
+        "path": "color/bg/brand-subtle",
         "cssVar": "--color-bg-brand-subtle",
         "type": "color",
         "value": "→ color/primary/100",
         "alias": "color/primary/100",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/primary/200",
         "darkAlias": "color/primary/200"
       },
       {
-        "path": "colors/bg/disabled",
+        "path": "color/bg/disabled",
         "cssVar": "--color-bg-disabled",
         "type": "color",
         "value": "→ color/neutral/600",
         "alias": "color/neutral/600",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/neutral/500",
         "darkAlias": "color/neutral/500"
       },
       {
-        "path": "colors/bg/disabled-subtle",
+        "path": "color/bg/disabled-subtle",
         "cssVar": "--color-bg-disabled-subtle",
         "type": "color",
         "value": "→ color/neutral/100",
         "alias": "color/neutral/100",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/dark/600",
         "darkAlias": "color/dark/600"
       },
       {
-        "path": "colors/bg/error",
+        "path": "color/bg/error",
         "cssVar": "--color-bg-error",
         "type": "color",
         "value": "→ color/error/50",
         "alias": "color/error/50",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/error/900",
         "darkAlias": "color/error/900"
       },
       {
-        "path": "colors/bg/inverse",
+        "path": "color/bg/inverse",
         "cssVar": "--color-bg-inverse",
         "type": "color",
         "value": "→ color/neutral/900",
         "alias": "color/neutral/900",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/neutral/50",
         "darkAlias": "color/neutral/50"
       },
       {
-        "path": "colors/bg/primary",
+        "path": "color/bg/primary",
         "cssVar": "--color-bg-primary",
         "type": "color",
         "value": "→ color/neutral/50",
         "alias": "color/neutral/50",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/dark/950",
         "darkAlias": "color/dark/950"
       },
       {
-        "path": "colors/bg/secondary",
+        "path": "color/bg/secondary",
         "cssVar": "--color-bg-secondary",
         "type": "color",
         "value": "→ color/neutral/100",
         "alias": "color/neutral/100",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/dark/700",
         "darkAlias": "color/dark/700"
       },
       {
-        "path": "colors/bg/success",
+        "path": "color/bg/success",
         "cssVar": "--color-bg-success",
         "type": "color",
         "value": "→ color/success/50",
         "alias": "color/success/50",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/success/900",
         "darkAlias": "color/success/900"
       },
       {
-        "path": "colors/bg/tertiary",
+        "path": "color/bg/tertiary",
         "cssVar": "--color-bg-tertiary",
         "type": "color",
         "value": "→ color/neutral/200",
         "alias": "color/neutral/200",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/dark/200",
         "darkAlias": "color/dark/200"
       },
       {
-        "path": "colors/bg/warning",
+        "path": "color/bg/warning",
         "cssVar": "--color-bg-warning",
         "type": "color",
         "value": "→ color/warning/50",
         "alias": "color/warning/50",
-        "group": "colors/bg",
+        "group": "color/bg",
         "darkValue": "→ color/warning/900",
         "darkAlias": "color/warning/900"
       },
       {
-        "path": "colors/bg/warning-alternate",
+        "path": "color/bg/warning-alternate",
         "cssVar": "--color-bg-warning-alternate",
         "type": "color",
-        "value": "→ color/warning 2/50",
-        "alias": "color/warning 2/50",
-        "group": "colors/bg",
-        "darkValue": "→ color/warning 2/800",
-        "darkAlias": "color/warning 2/800"
+        "value": "→ color/warning-2/50",
+        "alias": "color/warning-2/50",
+        "group": "color/bg",
+        "darkValue": "→ color/warning-2/800",
+        "darkAlias": "color/warning-2/800"
       }
     ]
   },
   {
-    "id": "colors/border",
-    "label": "colors/border",
+    "id": "color/border",
+    "label": "color/border",
     "tokens": [
       {
-        "path": "colors/border/brand",
+        "path": "color/border/brand",
         "cssVar": "--color-border-brand",
         "type": "color",
         "value": "→ color/primary/400",
         "alias": "color/primary/400",
-        "group": "colors/border",
+        "group": "color/border",
         "darkValue": "→ color/primary/300",
         "darkAlias": "color/primary/300"
       },
       {
-        "path": "colors/border/default",
+        "path": "color/border/default",
         "cssVar": "--color-border-default",
         "type": "color",
         "value": "→ color/neutral/400",
         "alias": "color/neutral/400",
-        "group": "colors/border",
+        "group": "color/border",
         "darkValue": "→ color/dark/400",
         "darkAlias": "color/dark/400"
       },
       {
-        "path": "colors/border/disabled",
+        "path": "color/border/disabled",
         "cssVar": "--color-border-disabled",
         "type": "color",
         "value": "→ color/neutral/600",
         "alias": "color/neutral/600",
-        "group": "colors/border",
+        "group": "color/border",
         "darkValue": "→ color/neutral/500",
         "darkAlias": "color/neutral/500"
       },
       {
-        "path": "colors/border/disabled-subtle",
+        "path": "color/border/disabled-subtle",
         "cssVar": "--color-border-disabled-subtle",
         "type": "color",
         "value": "→ color/neutral/300",
         "alias": "color/neutral/300",
-        "group": "colors/border",
+        "group": "color/border",
         "darkValue": "→ color/neutral/700",
         "darkAlias": "color/neutral/700"
       },
       {
-        "path": "colors/border/error",
+        "path": "color/border/error",
         "cssVar": "--color-border-error",
         "type": "color",
         "value": "→ color/error/500",
         "alias": "color/error/500",
-        "group": "colors/border",
+        "group": "color/border",
         "darkValue": "→ color/error/400",
         "darkAlias": "color/error/400"
       },
       {
-        "path": "colors/border/focus",
+        "path": "color/border/focus",
         "cssVar": "--color-border-focus",
         "type": "color",
         "value": "→ color/primary/300",
         "alias": "color/primary/300",
-        "group": "colors/border",
+        "group": "color/border",
         "darkValue": "→ color/primary/200",
         "darkAlias": "color/primary/200"
       },
       {
-        "path": "colors/border/inverse",
+        "path": "color/border/inverse",
         "cssVar": "--color-border-inverse",
         "type": "color",
         "value": "→ color/shades/0",
         "alias": "color/shades/0",
-        "group": "colors/border",
+        "group": "color/border",
         "darkValue": "→ color/shades/100",
         "darkAlias": "color/shades/100"
       },
       {
-        "path": "colors/border/subtle",
+        "path": "color/border/subtle",
         "cssVar": "--color-border-subtle",
         "type": "color",
         "value": "→ color/neutral/200",
         "alias": "color/neutral/200",
-        "group": "colors/border",
+        "group": "color/border",
         "darkValue": "→ color/dark/500",
         "darkAlias": "color/dark/500"
       },
       {
-        "path": "colors/border/success",
+        "path": "color/border/success",
         "cssVar": "--color-border-success",
         "type": "color",
         "value": "→ color/success/500",
         "alias": "color/success/500",
-        "group": "colors/border",
+        "group": "color/border",
         "darkValue": "→ color/success/400",
         "darkAlias": "color/success/400"
       },
       {
-        "path": "colors/border/warning",
+        "path": "color/border/warning",
         "cssVar": "--color-border-warning",
         "type": "color",
         "value": "→ color/warning/500",
         "alias": "color/warning/500",
-        "group": "colors/border",
+        "group": "color/border",
         "darkValue": "→ color/warning/400",
         "darkAlias": "color/warning/400"
       }
     ]
   },
   {
-    "id": "colors/icon",
-    "label": "colors/icon",
+    "id": "color/icon",
+    "label": "color/icon",
     "tokens": [
       {
-        "path": "colors/icon/brand",
+        "path": "color/icon/brand",
         "cssVar": "--color-icon-brand",
         "type": "color",
         "value": "→ color/primary/400",
         "alias": "color/primary/400",
-        "group": "colors/icon",
+        "group": "color/icon",
         "darkValue": "→ color/primary/300",
         "darkAlias": "color/primary/300"
       },
       {
-        "path": "colors/icon/disabled",
+        "path": "color/icon/disabled",
         "cssVar": "--color-icon-disabled",
         "type": "color",
         "value": "→ color/neutral/500",
         "alias": "color/neutral/500",
-        "group": "colors/icon",
+        "group": "color/icon",
         "darkValue": "→ color/dark/200",
         "darkAlias": "color/dark/200"
       },
       {
-        "path": "colors/icon/hover",
+        "path": "color/icon/hover",
         "cssVar": "--color-icon-hover",
         "type": "color",
         "value": "→ color/primary/50",
         "alias": "color/primary/50",
-        "group": "colors/icon",
+        "group": "color/icon",
         "darkValue": "→ color/primary/700",
         "darkAlias": "color/primary/700"
       },
       {
-        "path": "colors/icon/inverse",
+        "path": "color/icon/inverse",
         "cssVar": "--color-icon-inverse",
         "type": "color",
         "value": "→ color/shades/0",
         "alias": "color/shades/0",
-        "group": "colors/icon",
+        "group": "color/icon",
         "darkValue": "→ color/neutral/900",
         "darkAlias": "color/neutral/900"
       },
       {
-        "path": "colors/icon/primary",
+        "path": "color/icon/primary",
         "cssVar": "--color-icon-primary",
         "type": "color",
         "value": "→ color/neutral/800",
         "alias": "color/neutral/800",
-        "group": "colors/icon",
+        "group": "color/icon",
         "darkValue": "→ color/neutral/50",
         "darkAlias": "color/neutral/50"
       },
       {
-        "path": "colors/icon/remove",
+        "path": "color/icon/remove",
         "cssVar": "--color-icon-remove",
         "type": "color",
         "value": "→ color/error/500",
         "alias": "color/error/500",
-        "group": "colors/icon",
+        "group": "color/icon",
         "darkValue": "→ color/error/400",
         "darkAlias": "color/error/400"
       },
       {
-        "path": "colors/icon/secondary",
+        "path": "color/icon/secondary",
         "cssVar": "--color-icon-secondary",
         "type": "color",
         "value": "→ color/neutral/600",
         "alias": "color/neutral/600",
-        "group": "colors/icon",
+        "group": "color/icon",
         "darkValue": "→ color/neutral/400",
         "darkAlias": "color/neutral/400"
       }
     ]
   },
   {
-    "id": "colors/input",
-    "label": "colors/input",
+    "id": "color/input",
+    "label": "color/input",
     "tokens": [
       {
-        "path": "colors/input/error",
+        "path": "color/input/error",
         "cssVar": "--color-input-error",
         "type": "color",
-        "value": "→ color/input/error",
-        "alias": "color/input/error",
-        "group": "colors/input",
-        "darkValue": "→ color/input/error",
-        "darkAlias": "color/input/error"
+        "value": "→ color/palette/input/error",
+        "alias": "color/palette/input/error",
+        "group": "color/input",
+        "darkValue": "→ color/palette/input/error",
+        "darkAlias": "color/palette/input/error"
       },
       {
-        "path": "colors/input/focused",
+        "path": "color/input/focused",
         "cssVar": "--color-input-focused",
         "type": "color",
         "value": "→ color/primary/50",
         "alias": "color/primary/50",
-        "group": "colors/input",
+        "group": "color/input",
         "darkValue": "→ color/primary/800",
         "darkAlias": "color/primary/800"
       },
       {
-        "path": "colors/input/placeholder",
+        "path": "color/input/placeholder",
         "cssVar": "--color-input-placeholder",
         "type": "color",
-        "value": "→ color/input/placeholder",
-        "alias": "color/input/placeholder",
-        "group": "colors/input",
-        "darkValue": "→ color/input/placeholder",
-        "darkAlias": "color/input/placeholder"
+        "value": "→ color/palette/input/placeholder",
+        "alias": "color/palette/input/placeholder",
+        "group": "color/input",
+        "darkValue": "→ color/palette/input/placeholder",
+        "darkAlias": "color/palette/input/placeholder"
       },
       {
-        "path": "colors/input/value",
+        "path": "color/input/value",
         "cssVar": "--color-input-value",
         "type": "color",
-        "value": "→ color/input/value",
-        "alias": "color/input/value",
-        "group": "colors/input",
-        "darkValue": "→ color/input/value",
-        "darkAlias": "color/input/value"
+        "value": "→ color/palette/input/value",
+        "alias": "color/palette/input/value",
+        "group": "color/input",
+        "darkValue": "→ color/palette/input/value",
+        "darkAlias": "color/palette/input/value"
       }
     ]
   },
   {
-    "id": "colors/progress",
-    "label": "colors/progress",
+    "id": "color/progress",
+    "label": "color/progress",
     "tokens": [
       {
-        "path": "colors/progress/foreground",
+        "path": "color/progress/foreground",
         "cssVar": "--color-progress-foreground",
         "type": "color",
         "value": "→ color/neutral/50",
         "alias": "color/neutral/50",
-        "group": "colors/progress",
+        "group": "color/progress",
         "darkValue": "→ color/neutral/50",
         "darkAlias": "color/neutral/50"
       }
     ]
   },
   {
-    "id": "colors/status",
-    "label": "colors/status",
+    "id": "color/status",
+    "label": "color/status",
     "tokens": [
       {
-        "path": "colors/status/error",
+        "path": "color/status/error",
         "cssVar": "--color-status-error",
         "type": "color",
         "value": "→ color/error/500",
         "alias": "color/error/500",
-        "group": "colors/status",
+        "group": "color/status",
         "darkValue": "→ color/error/400",
         "darkAlias": "color/error/400"
       },
       {
-        "path": "colors/status/error-subtle",
+        "path": "color/status/error-subtle",
         "cssVar": "--color-status-error-subtle",
         "type": "color",
         "value": "→ color/error/50",
         "alias": "color/error/50",
-        "group": "colors/status",
+        "group": "color/status",
         "darkValue": "→ color/error/900",
         "darkAlias": "color/error/900"
       },
       {
-        "path": "colors/status/info",
+        "path": "color/status/info",
         "cssVar": "--color-status-info",
         "type": "color",
         "value": "→ color/blue/500",
         "alias": "color/blue/500",
-        "group": "colors/status",
+        "group": "color/status",
         "darkValue": "→ color/blue/400",
         "darkAlias": "color/blue/400"
       },
       {
-        "path": "colors/status/info-subtle",
+        "path": "color/status/info-subtle",
         "cssVar": "--color-status-info-subtle",
         "type": "color",
         "value": "→ color/blue/50",
         "alias": "color/blue/50",
-        "group": "colors/status",
+        "group": "color/status",
         "darkValue": "→ color/blue/900",
         "darkAlias": "color/blue/900"
       },
       {
-        "path": "colors/status/success",
+        "path": "color/status/success",
         "cssVar": "--color-status-success",
         "type": "color",
         "value": "→ color/success/500",
         "alias": "color/success/500",
-        "group": "colors/status",
+        "group": "color/status",
         "darkValue": "→ color/success/400",
         "darkAlias": "color/success/400"
       },
       {
-        "path": "colors/status/success-subtle",
+        "path": "color/status/success-subtle",
         "cssVar": "--color-status-success-subtle",
         "type": "color",
         "value": "→ color/success/50",
         "alias": "color/success/50",
-        "group": "colors/status",
+        "group": "color/status",
         "darkValue": "→ color/success/900",
         "darkAlias": "color/success/900"
       },
       {
-        "path": "colors/status/warning",
+        "path": "color/status/warning",
         "cssVar": "--color-status-warning",
         "type": "color",
         "value": "→ color/warning/500",
         "alias": "color/warning/500",
-        "group": "colors/status",
+        "group": "color/status",
         "darkValue": "→ color/warning/400",
         "darkAlias": "color/warning/400"
       },
       {
-        "path": "colors/status/warning-subtle",
+        "path": "color/status/warning-subtle",
         "cssVar": "--color-status-warning-subtle",
         "type": "color",
         "value": "→ color/warning/50",
         "alias": "color/warning/50",
-        "group": "colors/status",
+        "group": "color/status",
         "darkValue": "→ color/warning/900",
         "darkAlias": "color/warning/900"
       }
     ]
   },
   {
-    "id": "colors/surface",
-    "label": "colors/surface",
+    "id": "color/surface",
+    "label": "color/surface",
     "tokens": [
       {
-        "path": "colors/surface/disabled",
+        "path": "color/surface/disabled",
         "cssVar": "--color-surface-disabled",
         "type": "color",
         "value": "→ color/neutral/100",
         "alias": "color/neutral/100",
-        "group": "colors/surface",
+        "group": "color/surface",
         "darkValue": "→ color/dark/600",
         "darkAlias": "color/dark/600"
       },
       {
-        "path": "colors/surface/elevated",
+        "path": "color/surface/elevated",
         "cssVar": "--color-surface-elevated",
         "type": "color",
         "value": "→ color/shades/0",
         "alias": "color/shades/0",
-        "group": "colors/surface",
+        "group": "color/surface",
         "darkValue": "→ color/dark/750",
         "darkAlias": "color/dark/750"
       },
       {
-        "path": "colors/surface/focused",
+        "path": "color/surface/focused",
         "cssVar": "--color-surface-focused",
         "type": "color",
         "value": "→ color/primary/50",
         "alias": "color/primary/50",
-        "group": "colors/surface",
+        "group": "color/surface",
         "darkValue": "→ color/primary/50",
         "darkAlias": "color/primary/50"
       },
       {
-        "path": "colors/surface/page-layout",
+        "path": "color/surface/page-layout",
         "cssVar": "--color-surface-page-layout",
         "type": "color",
         "value": "→ color/neutral/50",
         "alias": "color/neutral/50",
-        "group": "colors/surface",
+        "group": "color/surface",
         "darkValue": "→ color/dark/950",
         "darkAlias": "color/dark/950"
       },
       {
-        "path": "colors/surface/primary",
+        "path": "color/surface/primary",
         "cssVar": "--color-surface-primary",
         "type": "color",
         "value": "→ color/shades/0",
         "alias": "color/shades/0",
-        "group": "colors/surface",
+        "group": "color/surface",
         "darkValue": "→ color/dark/750",
         "darkAlias": "color/dark/750"
       }
     ]
   },
   {
-    "id": "colors/text",
-    "label": "colors/text",
+    "id": "color/text",
+    "label": "color/text",
     "tokens": [
       {
-        "path": "colors/text/brand",
+        "path": "color/text/brand",
         "cssVar": "--color-text-brand",
         "type": "color",
         "value": "→ color/primary/400",
         "alias": "color/primary/400",
-        "group": "colors/text",
+        "group": "color/text",
         "darkValue": "→ color/primary/300",
         "darkAlias": "color/primary/300"
       },
       {
-        "path": "colors/text/button label",
+        "path": "color/text/button-label",
         "cssVar": "--color-text-button-label",
         "type": "color",
         "value": "→ color/shades/0",
         "alias": "color/shades/0",
-        "group": "colors/text",
+        "group": "color/text",
         "darkValue": "→ color/neutral/100",
         "darkAlias": "color/neutral/100"
       },
       {
-        "path": "colors/text/button label - alt",
+        "path": "color/text/button-label-alt",
         "cssVar": "--color-text-button-label-alt",
         "type": "color",
         "value": "→ color/primary/400",
         "alias": "color/primary/400",
-        "group": "colors/text",
+        "group": "color/text",
         "darkValue": "→ color/primary/300",
         "darkAlias": "color/primary/300"
       },
       {
-        "path": "colors/text/disabled",
+        "path": "color/text/disabled",
         "cssVar": "--color-text-disabled",
         "type": "color",
         "value": "→ color/neutral/600",
         "alias": "color/neutral/600",
-        "group": "colors/text",
+        "group": "color/text",
         "darkValue": "→ color/dark/200",
         "darkAlias": "color/dark/200"
       },
       {
-        "path": "colors/text/error message",
+        "path": "color/text/error-message",
         "cssVar": "--color-text-error-message",
         "type": "color",
         "value": "→ color/error/500",
         "alias": "color/error/500",
-        "group": "colors/text",
+        "group": "color/text",
         "darkValue": "→ color/error/400",
         "darkAlias": "color/error/400"
       },
       {
-        "path": "colors/text/inverse",
+        "path": "color/text/inverse",
         "cssVar": "--color-text-inverse",
         "type": "color",
         "value": "→ color/shades/0",
         "alias": "color/shades/0",
-        "group": "colors/text",
+        "group": "color/text",
         "darkValue": "→ color/neutral/900",
         "darkAlias": "color/neutral/900"
       },
       {
-        "path": "colors/text/link",
+        "path": "color/text/link",
         "cssVar": "--color-text-link",
         "type": "color",
         "value": "→ color/blue/500",
         "alias": "color/blue/500",
-        "group": "colors/text",
+        "group": "color/text",
         "darkValue": "→ color/blue/300",
         "darkAlias": "color/blue/300"
       },
       {
-        "path": "colors/text/placeholder",
+        "path": "color/text/placeholder",
         "cssVar": "--color-text-placeholder",
         "type": "color",
         "value": "→ color/neutral/400",
         "alias": "color/neutral/400",
-        "group": "colors/text",
+        "group": "color/text",
         "darkValue": "→ color/neutral/600",
         "darkAlias": "color/neutral/600"
       },
       {
-        "path": "colors/text/primary",
+        "path": "color/text/primary",
         "cssVar": "--color-text-primary",
         "type": "color",
         "value": "→ color/neutral/800",
         "alias": "color/neutral/800",
-        "group": "colors/text",
+        "group": "color/text",
         "darkValue": "→ color/neutral/50",
         "darkAlias": "color/neutral/50"
       },
       {
-        "path": "colors/text/secondary",
+        "path": "color/text/secondary",
         "cssVar": "--color-text-secondary",
         "type": "color",
         "value": "→ color/neutral/700",
         "alias": "color/neutral/700",
-        "group": "colors/text",
+        "group": "color/text",
         "darkValue": "→ color/neutral/300",
         "darkAlias": "color/neutral/300"
       }
@@ -2666,51 +2690,51 @@ export const TOKEN_SEMANTIC_GROUPS: TokenCatalogGroup[] = [
         "path": "radius/full",
         "cssVar": "--radius-full",
         "type": "number",
-        "value": "→ radius/pill",
-        "alias": "radius/pill",
+        "value": "→ radius/scale/100",
+        "alias": "radius/scale/100",
         "group": "radius",
-        "darkValue": "→ radius/pill",
-        "darkAlias": "radius/pill"
+        "darkValue": "→ radius/scale/100",
+        "darkAlias": "radius/scale/100"
       },
       {
         "path": "radius/lg",
         "cssVar": "--radius-lg",
         "type": "number",
-        "value": "→ radius/xl",
-        "alias": "radius/xl",
+        "value": "→ radius/scale/12",
+        "alias": "radius/scale/12",
         "group": "radius",
-        "darkValue": "→ radius/xl",
-        "darkAlias": "radius/xl"
+        "darkValue": "→ radius/scale/12",
+        "darkAlias": "radius/scale/12"
       },
       {
         "path": "radius/md",
         "cssVar": "--radius-md",
         "type": "number",
-        "value": "→ radius/lg",
-        "alias": "radius/lg",
+        "value": "→ radius/scale/8",
+        "alias": "radius/scale/8",
         "group": "radius",
-        "darkValue": "→ radius/lg",
-        "darkAlias": "radius/lg"
+        "darkValue": "→ radius/scale/8",
+        "darkAlias": "radius/scale/8"
       },
       {
         "path": "radius/none",
         "cssVar": "--radius-none",
         "type": "number",
-        "value": "→ radius/none",
-        "alias": "radius/none",
+        "value": "→ radius/scale/0",
+        "alias": "radius/scale/0",
         "group": "radius",
-        "darkValue": "→ radius/none",
-        "darkAlias": "radius/none"
+        "darkValue": "→ radius/scale/0",
+        "darkAlias": "radius/scale/0"
       },
       {
         "path": "radius/sm",
         "cssVar": "--radius-sm",
         "type": "number",
-        "value": "→ radius/sm",
-        "alias": "radius/sm",
+        "value": "→ radius/scale/4",
+        "alias": "radius/scale/4",
         "group": "radius",
-        "darkValue": "→ radius/sm",
-        "darkAlias": "radius/sm"
+        "darkValue": "→ radius/scale/4",
+        "darkAlias": "radius/scale/4"
       }
     ]
   },
@@ -2853,121 +2877,121 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
         "path": "radius/component/badge",
         "cssVar": "--radius-component-badge",
         "type": "number",
-        "value": "→ radius/full",
-        "alias": "radius/full",
+        "value": "→ radius/scale/9999",
+        "alias": "radius/scale/9999",
         "group": "radius",
-        "darkValue": "→ radius/full",
-        "darkAlias": "radius/full"
+        "darkValue": "→ radius/scale/9999",
+        "darkAlias": "radius/scale/9999"
       },
       {
         "path": "radius/component/button",
         "cssVar": "--radius-component-button",
         "type": "number",
-        "value": "→ radius/sm",
-        "alias": "radius/sm",
+        "value": "→ radius/scale/4",
+        "alias": "radius/scale/4",
         "group": "radius",
-        "darkValue": "→ radius/sm",
-        "darkAlias": "radius/sm"
+        "darkValue": "→ radius/scale/4",
+        "darkAlias": "radius/scale/4"
       },
       {
         "path": "radius/component/card",
         "cssVar": "--radius-component-card",
         "type": "number",
-        "value": "→ radius/lg",
-        "alias": "radius/lg",
+        "value": "→ radius/scale/8",
+        "alias": "radius/scale/8",
         "group": "radius",
-        "darkValue": "→ radius/lg",
-        "darkAlias": "radius/lg"
+        "darkValue": "→ radius/scale/8",
+        "darkAlias": "radius/scale/8"
       },
       {
-        "path": "radius/component/inline message",
+        "path": "radius/component/inline-message",
         "cssVar": "--radius-component-inline-message",
         "type": "number",
-        "value": "→ radius/sm",
-        "alias": "radius/sm",
+        "value": "→ radius/scale/4",
+        "alias": "radius/scale/4",
         "group": "radius",
-        "darkValue": "→ radius/sm",
-        "darkAlias": "radius/sm"
+        "darkValue": "→ radius/scale/4",
+        "darkAlias": "radius/scale/4"
       },
       {
         "path": "radius/component/input",
         "cssVar": "--radius-component-input",
         "type": "number",
-        "value": "→ radius/md",
-        "alias": "radius/md",
+        "value": "→ radius/scale/6",
+        "alias": "radius/scale/6",
         "group": "radius",
-        "darkValue": "→ radius/md",
-        "darkAlias": "radius/md"
+        "darkValue": "→ radius/scale/6",
+        "darkAlias": "radius/scale/6"
       },
       {
         "path": "radius/component/modal",
         "cssVar": "--radius-component-modal",
         "type": "number",
-        "value": "→ radius/sm",
-        "alias": "radius/sm",
+        "value": "→ radius/scale/4",
+        "alias": "radius/scale/4",
         "group": "radius",
-        "darkValue": "→ radius/sm",
-        "darkAlias": "radius/sm"
+        "darkValue": "→ radius/scale/4",
+        "darkAlias": "radius/scale/4"
       },
       {
         "path": "radius/component/radio-compact",
         "cssVar": "--radius-component-radio-compact",
         "type": "number",
-        "value": "→ radius/13",
-        "alias": "radius/13",
+        "value": "→ radius/scale/13",
+        "alias": "radius/scale/13",
         "group": "radius",
-        "darkValue": "→ radius/13",
-        "darkAlias": "radius/13"
+        "darkValue": "→ radius/scale/13",
+        "darkAlias": "radius/scale/13"
       },
       {
         "path": "radius/component/radio-container",
         "cssVar": "--radius-component-radio-container",
         "type": "number",
-        "value": "→ radius/30",
-        "alias": "radius/30",
+        "value": "→ radius/scale/30",
+        "alias": "radius/scale/30",
         "group": "radius",
-        "darkValue": "→ radius/30",
-        "darkAlias": "radius/30"
+        "darkValue": "→ radius/scale/30",
+        "darkAlias": "radius/scale/30"
       },
       {
         "path": "radius/component/radio-inner",
         "cssVar": "--radius-component-radio-inner",
         "type": "number",
-        "value": "→ radius/15",
-        "alias": "radius/15",
+        "value": "→ radius/scale/15",
+        "alias": "radius/scale/15",
         "group": "radius",
-        "darkValue": "→ radius/15",
-        "darkAlias": "radius/15"
+        "darkValue": "→ radius/scale/15",
+        "darkAlias": "radius/scale/15"
       },
       {
         "path": "radius/component/radio-ring",
         "cssVar": "--radius-component-radio-ring",
         "type": "number",
-        "value": "→ radius/27",
-        "alias": "radius/27",
+        "value": "→ radius/scale/27",
+        "alias": "radius/scale/27",
         "group": "radius",
-        "darkValue": "→ radius/27",
-        "darkAlias": "radius/27"
+        "darkValue": "→ radius/scale/27",
+        "darkAlias": "radius/scale/27"
       },
       {
         "path": "radius/component/toggle-track",
         "cssVar": "--radius-component-toggle-track",
         "type": "number",
-        "value": "→ radius/10",
-        "alias": "radius/10",
+        "value": "→ radius/scale/10",
+        "alias": "radius/scale/10",
         "group": "radius",
-        "darkValue": "→ radius/10",
-        "darkAlias": "radius/10"
+        "darkValue": "→ radius/scale/10",
+        "darkAlias": "radius/scale/10"
       },
       {
         "path": "radius/component/tooltip",
         "cssVar": "--radius-component-tooltip",
         "type": "number",
-        "value": "→ radius/sm",
-        "alias": "radius/sm",
+        "value": "→ radius/scale/4",
+        "alias": "radius/scale/4",
         "group": "radius",
-        "darkValue": "→ radius/sm",
-        "darkAlias": "radius/sm"
+        "darkValue": "→ radius/scale/4",
+        "darkAlias": "radius/scale/4"
       }
     ]
   },
@@ -2976,7 +3000,7 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
     "label": "spacing",
     "tokens": [
       {
-        "path": "spacing/component padding/gap-lg",
+        "path": "spacing/component-padding/gap-lg",
         "cssVar": "--spacing-component-padding-gap-lg",
         "type": "number",
         "value": "→ spacing/16",
@@ -2986,7 +3010,7 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
         "darkAlias": "spacing/16"
       },
       {
-        "path": "spacing/component padding/gap-md",
+        "path": "spacing/component-padding/gap-md",
         "cssVar": "--spacing-component-padding-gap-md",
         "type": "number",
         "value": "→ spacing/12",
@@ -2996,7 +3020,7 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
         "darkAlias": "spacing/12"
       },
       {
-        "path": "spacing/component padding/gap-sm",
+        "path": "spacing/component-padding/gap-sm",
         "cssVar": "--spacing-component-padding-gap-sm",
         "type": "number",
         "value": "→ spacing/8",
@@ -3006,7 +3030,7 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
         "darkAlias": "spacing/8"
       },
       {
-        "path": "spacing/component padding/gap-xs",
+        "path": "spacing/component-padding/gap-xs",
         "cssVar": "--spacing-component-padding-gap-xs",
         "type": "number",
         "value": "→ spacing/4",
@@ -3016,7 +3040,7 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
         "darkAlias": "spacing/4"
       },
       {
-        "path": "spacing/component padding/padding-lg",
+        "path": "spacing/component-padding/padding-lg",
         "cssVar": "--spacing-component-padding-padding-lg",
         "type": "number",
         "value": "→ spacing/16",
@@ -3026,7 +3050,7 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
         "darkAlias": "spacing/16"
       },
       {
-        "path": "spacing/component padding/padding-md",
+        "path": "spacing/component-padding/padding-md",
         "cssVar": "--spacing-component-padding-padding-md",
         "type": "number",
         "value": "→ spacing/12",
@@ -3036,7 +3060,7 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
         "darkAlias": "spacing/12"
       },
       {
-        "path": "spacing/component padding/padding-sm",
+        "path": "spacing/component-padding/padding-sm",
         "cssVar": "--spacing-component-padding-padding-sm",
         "type": "number",
         "value": "→ spacing/8",
@@ -3046,7 +3070,7 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
         "darkAlias": "spacing/8"
       },
       {
-        "path": "spacing/component padding/padding-xl",
+        "path": "spacing/component-padding/padding-xl",
         "cssVar": "--spacing-component-padding-padding-xl",
         "type": "number",
         "value": "→ spacing/24",
@@ -3056,7 +3080,7 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
         "darkAlias": "spacing/24"
       },
       {
-        "path": "spacing/component padding/padding-xs",
+        "path": "spacing/component-padding/padding-xs",
         "cssVar": "--spacing-component-padding-padding-xs",
         "type": "number",
         "value": "→ spacing/4",
@@ -3066,7 +3090,7 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
         "darkAlias": "spacing/4"
       },
       {
-        "path": "spacing/component padding/radio-inset",
+        "path": "spacing/component-padding/radio-inset",
         "cssVar": "--spacing-component-padding-radio-inset",
         "type": "number",
         "value": "→ spacing/3",
@@ -3076,7 +3100,7 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
         "darkAlias": "spacing/3"
       },
       {
-        "path": "spacing/component padding/slider-centered-inset",
+        "path": "spacing/component-padding/slider-centered-inset",
         "cssVar": "--spacing-component-padding-slider-centered-inset",
         "type": "number",
         "value": "→ spacing/36",
@@ -3165,8 +3189,258 @@ export const TOKEN_COMPONENT_GROUPS: TokenCatalogGroup[] = [
   }
 ]
 
+export const TOKEN_SHADOW_GROUPS: TokenCatalogGroup[] = [
+  {
+    "id": "shadow",
+    "label": "shadow",
+    "tokens": [
+      {
+        "path": "shadow/lg/blur",
+        "cssVar": "--shadow-lg-blur",
+        "type": "number",
+        "value": "20",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/lg/color",
+        "cssVar": "--shadow-lg-color",
+        "type": "color",
+        "value": "#000000 / 10%",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/lg/spread",
+        "cssVar": "--shadow-lg-spread",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/lg/x",
+        "cssVar": "--shadow-lg-x",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/lg/y",
+        "cssVar": "--shadow-lg-y",
+        "type": "number",
+        "value": "10",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/md/blur",
+        "cssVar": "--shadow-md-blur",
+        "type": "number",
+        "value": "16",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/md/color",
+        "cssVar": "--shadow-md-color",
+        "type": "color",
+        "value": "#000000 / 10%",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/md/spread",
+        "cssVar": "--shadow-md-spread",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/md/x",
+        "cssVar": "--shadow-md-x",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/md/y",
+        "cssVar": "--shadow-md-y",
+        "type": "number",
+        "value": "8",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/sm/blur",
+        "cssVar": "--shadow-sm-blur",
+        "type": "number",
+        "value": "12",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/sm/color",
+        "cssVar": "--shadow-sm-color",
+        "type": "color",
+        "value": "#000000 / 10%",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/sm/spread",
+        "cssVar": "--shadow-sm-spread",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/sm/x",
+        "cssVar": "--shadow-sm-x",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/sm/y",
+        "cssVar": "--shadow-sm-y",
+        "type": "number",
+        "value": "6",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/toggle-knob/blur",
+        "cssVar": "--shadow-toggle-knob-blur",
+        "type": "number",
+        "value": "2",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/toggle-knob/color",
+        "cssVar": "--shadow-toggle-knob-color",
+        "type": "color",
+        "value": "#23262C / 12%",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/toggle-knob/spread",
+        "cssVar": "--shadow-toggle-knob-spread",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/toggle-knob/x",
+        "cssVar": "--shadow-toggle-knob-x",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/toggle-knob/y",
+        "cssVar": "--shadow-toggle-knob-y",
+        "type": "number",
+        "value": "1",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/xl/blur",
+        "cssVar": "--shadow-xl-blur",
+        "type": "number",
+        "value": "24",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/xl/color",
+        "cssVar": "--shadow-xl-color",
+        "type": "color",
+        "value": "#000000 / 10%",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/xl/spread",
+        "cssVar": "--shadow-xl-spread",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/xl/x",
+        "cssVar": "--shadow-xl-x",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/xl/y",
+        "cssVar": "--shadow-xl-y",
+        "type": "number",
+        "value": "12",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/xs/blur",
+        "cssVar": "--shadow-xs-blur",
+        "type": "number",
+        "value": "8",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/xs/color",
+        "cssVar": "--shadow-xs-color",
+        "type": "color",
+        "value": "#000000 / 10%",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/xs/spread",
+        "cssVar": "--shadow-xs-spread",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/xs/x",
+        "cssVar": "--shadow-xs-x",
+        "type": "number",
+        "value": "0",
+        "alias": null,
+        "group": "shadow"
+      },
+      {
+        "path": "shadow/xs/y",
+        "cssVar": "--shadow-xs-y",
+        "type": "number",
+        "value": "4",
+        "alias": null,
+        "group": "shadow"
+      }
+    ]
+  }
+]
+
 export const TOKEN_CATALOG_COUNTS = {
-  primitive: 179,
+  primitive: 182,
   semantic: 116,
   component: 34,
+  shadow: 30,
 } as const

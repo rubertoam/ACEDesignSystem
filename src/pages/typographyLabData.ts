@@ -38,7 +38,7 @@ export type TypographyTokenStyle = {
   /** Semantic size CSS var from Desktop JSON */
   sizeCssVar: string
   trackingCss: string
-  weights: Array<{ weight: TypeWeight; label: string; weightValue: number }>
+  weights: Array<{ weight: TypeWeight; label: string; weightValue: number; cssVar: string }>
 }
 
 export type TypographyTokenGroup = {
@@ -81,10 +81,10 @@ export type SemanticTypeGroup = {
   tokens: SemanticTypeToken[]
 }
 
-const WEIGHTS: Array<{ weight: TypeWeight; label: string; weightValue: number }> = [
-  { weight: 'regular', label: 'Regular', weightValue: 400 },
-  { weight: 'semiBold', label: 'Semi Bold', weightValue: 600 },
-  { weight: 'bold', label: 'Bold', weightValue: 700 },
+const WEIGHTS: Array<{ weight: TypeWeight; label: string; weightValue: number; cssVar: string }> = [
+  { weight: 'regular', label: 'Regular', weightValue: 400, cssVar: '--typography-weight-regular' },
+  { weight: 'semiBold', label: 'Semi Bold', weightValue: 600, cssVar: '--typography-weight-semibold' },
+  { weight: 'bold', label: 'Bold', weightValue: 700, cssVar: '--typography-weight-bold' },
 ]
 
 /** JSON letter-spacing primitives: tight = -4%, normal = 0% */
@@ -339,6 +339,32 @@ export const TYPE_PRIMITIVE_GROUPS: PrimitiveTypeGroup[] = [
         cssVar: '--typography-letter-spacing-normal',
         value: '0%',
         cssValue: '0em',
+      },
+    ],
+  },
+  {
+    id: 'font-weight',
+    title: 'Font Weight',
+    description:
+      'Unitless font weights (typography/weight/*). Regular 400, Semi Bold 600, Bold 700. Also exposed as --font-weight-regular, --font-weight-semibold, and --font-weight-bold.',
+    tokens: [
+      {
+        tokenPath: 'typography/weight/regular',
+        cssVar: '--typography-weight-regular',
+        value: '400',
+        cssValue: '400',
+      },
+      {
+        tokenPath: 'typography/weight/semibold',
+        cssVar: '--typography-weight-semibold',
+        value: '600',
+        cssValue: '600',
+      },
+      {
+        tokenPath: 'typography/weight/bold',
+        cssVar: '--typography-weight-bold',
+        value: '700',
+        cssValue: '700',
       },
     ],
   },
